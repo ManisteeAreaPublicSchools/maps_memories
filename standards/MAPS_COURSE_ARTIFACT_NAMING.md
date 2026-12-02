@@ -74,3 +74,21 @@ must include verified Drive PDF IDs either in the course catalog or in
 IDs before Google Drive processes them, verify those IDs after syncing and
 register them before claiming that the lesson automatically appears in the
 Planner. A generic filename is never an acceptable workaround.
+
+
+## December 1, 2026 — delivery and Planner index alignment
+
+All three courses must use the existing canonical Drive sync aliases:
+`algebra1_lessons_drive`, `apcalc_lessons_drive`, and `physics_lessons_drive`.
+The path within each alias is `ch_NN/<descriptive-lesson-folder>/<CoursePrefix>_<lesson-or-date>_<resource>_Student.pdf`.
+Teacher counterparts use `_Teacher.pdf` and belong in the folder's `teacher/`
+subfolder. Keep relative HTML links matched to the actual filenames. Supports
+(stations, task cards, worksheets, projection sets, reviews) have descriptive
+course-first filenames and are indexed separately for optional agenda rows.
+
+The Local Only installer rejects ambiguous new PDF names and unsupported Drive
+layouts. It now also requires a verifiable Planner registration for every new
+student PDF—or an explicit **pending Drive ID** declaration, which is reported
+clearly rather than pretending the lesson is selectable. File placement and Planner
+registration are separate checks; both are required to call delivery complete.
+Never fabricate a Drive file ID or infer one from a local filename.

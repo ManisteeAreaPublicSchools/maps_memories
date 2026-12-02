@@ -1,16 +1,19 @@
-"""MAPS Planner verified lesson source index (offline, no OAuth or file scanning).
+"""MAPS Planner verified source index plus additive local Google Drive discovery.
 
 One authoritative index at maps_memories/shared_ui/agenda/course_sources.json.
 The source index is updated as part of a lesson-building transfer AFTER ChatGPT
 verifies the real Google Drive file IDs. All three Planners read it on request.
-Never reads protected Mac Drive folders, performs Google authentication, or writes.
+The explicit local scan reads Finder-visible file ID metadata. No Google authentication.
+The source index remains immutable; only a per-user local cache is updated.
 The pre-OAuth local approved files are read as legacy fallbacks only, preserving
 previous teacher approvals without requiring a migration or calendar reset.
 """
 from __future__ import annotations
 
+import importlib.util
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -47,6 +50,42 @@ def _source_data(course):
             'supports': data.get('supports', []) if isinstance(data.get('supports'), list) else []}
 
 
+@lru_cache(maxsize=1)
+def _local_scanner():
+    location = ROOT / 'local_drive_sources.py'
+    try:
+        spec = importlib.util.spec_from_file_location('maps_local_drive_scanner', location)
+        if not spec or not spec.loader:
+            return None
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+    except (OSError, ValueError, TypeError, ImportError, AttributeError):
+        return None
+
+
+def _local_cached(course):
+    scanner = _local_scanner()
+    return scanner.read_cache(course) if scanner else {'lessons': [], 'supports': []}
+
+
+def scan_local(course):
+    scanner = _local_scanner()
+    if not scanner:
+        return {'ok': False, 'status': 'error', 'error': 'Local Drive scanner not installed'}
+    return scanner.scan(course)
+
+
+def begin_terminal_scan(course):
+    scanner = _local_scanner()
+    return scanner.begin_terminal_scan(course) if scanner else {'ok': False, 'error': 'Shared scanner missing'}
+
+
+def terminal_scan_status(course, token):
+    scanner = _local_scanner()
+    return scanner.terminal_scan_status(course, token) if scanner else {'ok': False, 'error': 'Shared scanner missing'}
+
+
 def _legacy_approved(course):
     # Read old approved records if an OAuth pilot was actually used. Keep them
     # available offline; neither credentials nor tokens are read or written.
@@ -77,6 +116,11 @@ def _clean_lesson(course, item):
     teacher = item.get('teacher_url') or ''
     if isinstance(teacher, str) and DRIVE_URL.fullmatch(teacher):
         result['teacher_url'] = teacher
+    chapter = item.get('chapter')
+    if (isinstance(chapter, int) and not isinstance(chapter, bool) and 1 <= chapter <= 99):
+        result['chapter'] = chapter
+    elif isinstance(chapter, str) and chapter.isdecimal() and 1 <= int(chapter) <= 99:
+        result['chapter'] = int(chapter)
     if name:
         result['student_filename'] = name
     teacher_name = item.get('teacher_filename', '')
@@ -88,21 +132,31 @@ def _clean_lesson(course, item):
 def approved_lessons(course):
     if course not in COURSES:
         return []
-    rows = _source_data(course)['lessons'] + _legacy_approved(course)['lessons']
-    result, ids, urls = [], set(), set()
+    rows = (_source_data(course)['lessons'] + _legacy_approved(course)['lessons']
+            + _local_cached(course)['lessons'])
+    result, ids, urls = [], set(), {}
     for item in rows:
         clean = _clean_lesson(course, item)
-        if clean and clean['id'] not in ids and clean['student_url'] not in urls:
+        if not clean:
+            continue
+        if clean['student_url'] in urls:
+            # The verified index retains its labels/IDs, while a local scan
+            # supplies the actual containing chapter (e.g. dated Monday work).
+            if clean.get('chapter'):
+                result[urls[clean['student_url']]]['chapter'] = clean['chapter']
+            continue
+        if clean['id'] not in ids:
             result.append(clean)
             ids.add(clean['id'])
-            urls.add(clean['student_url'])
+            urls[clean['student_url']] = len(result)-1
     return result
 
 
 def approved_supports(course):
     if course not in COURSES:
         return []
-    rows = _source_data(course)['supports'] + _legacy_approved(course)['supports']
+    rows = (_source_data(course)['supports'] + _legacy_approved(course)['supports']
+            + _local_cached(course)['supports'])
     result, ids, urls = [], set(), set()
     for item in rows:
         if not isinstance(item, dict):
@@ -131,10 +185,14 @@ def merge_lessons(course, existing):
     """Existing teacher catalog always wins; verified entries are additive."""
     result = list(existing)
     ids = {x.get('id') for x in result if isinstance(x, dict)}
-    urls = {x.get('student_url') for x in result if isinstance(x, dict)}
+    urls = {x.get('student_url'): x for x in result if isinstance(x, dict)}
     for item in approved_lessons(course):
-        if item['id'] not in ids and item['student_url'] not in urls:
+        if item['student_url'] in urls:
+            if item.get('chapter'):
+                urls[item['student_url']]['chapter'] = item['chapter']
+            continue
+        if item['id'] not in ids:
             result.append(item)
             ids.add(item['id'])
-            urls.add(item['student_url'])
+            urls[item['student_url']] = item
     return result

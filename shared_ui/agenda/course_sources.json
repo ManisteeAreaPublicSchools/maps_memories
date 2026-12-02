@@ -1,6 +1,6 @@
 {
   "schema": "maps-course-sources/1",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-01",
   "source_of_truth": "verified Google Drive metadata, recorded by Curriculum Build lesson transfers",
   "courses": {
     "physics": {
@@ -34,6 +34,16 @@
           "student_url": "https://drive.google.com/file/d/1n6J2EKpqM3Av06A3w5KAqV-mVrIXm2LY/view",
           "teacher_filename": "Phy_5.3.M3_Modeling_Teacher.pdf",
           "teacher_url": "https://drive.google.com/file/d/105bHtZzH73YrjA01pz0MY5X1Vj6b8ygu/view"
+        },
+        {
+          "id": "5.3.1_HitStick",
+          "label": "5.3.1 Hit-and-Stick Simulation",
+          "short_name": "5.3.1 Hit-and-Stick Simulation",
+          "agenda_label": "5.3.1 Hit-and-Stick Simulation PDF",
+          "student_filename": "Phy_5.3.1_Lesson_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/1GC2SsJLI3l8vocf7zHNTOnAQxGFHS9g9/view",
+          "teacher_filename": "Phy_5.3.1_Lesson_Teacher.pdf",
+          "teacher_url": "https://drive.google.com/file/d/1dPYFB4oed0t-i97_sMWhDOajxO-vxldn/view"
         }
       ],
       "supports": []
@@ -49,12 +59,61 @@
           "student_url": "https://drive.google.com/file/d/1WrUbKC1F2A9NDnTeBEUR2DZqGCeK2mu_/view",
           "teacher_filename": "APCalc_Ch03_AntiderivativesIntro_20261125_Teacher.pdf",
           "teacher_url": "https://drive.google.com/file/d/1U2_P5IuEj7n7hNd3OWt3vr8j6ttu72A9/view"
+        },
+        {
+          "id": "Ch04_Kickoff_20261130",
+          "label": "Ch. 4 Kickoff — Extrema and Concavity",
+          "short_name": "Ch. 4 Kickoff — Extrema and Concavity",
+          "agenda_label": "Ch. 4 Kickoff — Extrema and Concavity PDF",
+          "student_filename": "APCalc_Ch04_ExtremaConcavity_20261130_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/1c4MaZV3IFI22o7IRCbcidok_Jxa5p9w3/view",
+          "teacher_filename": "APCalc_Ch04_ExtremaConcavity_20261130_Teacher.pdf",
+          "teacher_url": "https://drive.google.com/file/d/1YttKi8ZarSePXPDaIFevaSQ1QHnZQl7v/view"
+        },
+        {
+          "id": "4.1_ExtremeValues_Day1",
+          "label": "4.1 Extreme Values — Day 1",
+          "short_name": "4.1 Extreme Values — Day 1",
+          "agenda_label": "4.1 Extreme Values — Day 1 PDF",
+          "student_filename": "APCalc_4.1_ExtremeValues_Lesson1_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/1COtvvI5ZaEgRPqda2heUO6BizutI9vWF/view",
+          "teacher_filename": "APCalc_4.1_ExtremeValues_Lesson1_Teacher.pdf",
+          "teacher_url": "https://drive.google.com/file/d/1gedmItImoTjkdiKrks9M2nLNozs60Ojy/view"
+        },
+        {
+          "id": "4.1_ExtremeValues_Day2",
+          "label": "4.1 Extreme Values — Day 2",
+          "short_name": "4.1 Extreme Values — Day 2",
+          "agenda_label": "4.1 Extreme Values — Day 2 PDF",
+          "student_filename": "APCalc_4.1_ExtremeValues_Lesson2_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/1vtwwJxZzx76myJg47Vdns8hV0D7n6iEv/view",
+          "teacher_filename": "APCalc_4.1_ExtremeValues_Lesson2_Teacher.pdf",
+          "teacher_url": "https://drive.google.com/file/d/1IWf73a1Qsebzm7c8cOF8RRKgkQj8VYHx/view"
         }
       ],
       "supports": []
     },
     "algebra1": {
-      "lessons": [],
+      "lessons": [
+        {
+          "id": "3.3.1_Lesson",
+          "label": "3.3.1 Lesson — Generic Rectangles",
+          "short_name": "3.3.1 Lesson — Generic Rectangles",
+          "agenda_label": "3.3.1 Lesson — Generic Rectangles PDF",
+          "student_filename": "Alg1_3.3.1_Lesson_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/10QsOWC39gxqksLGH6CmWG2e7SftatKKB/view"
+        },
+        {
+          "id": "20261130_MondayReview",
+          "label": "Nov 30 Monday Review",
+          "short_name": "Nov 30 Monday Review",
+          "agenda_label": "Nov 30 Monday Review PDF",
+          "student_filename": "Alg1_20261130_MondayReview_Student.pdf",
+          "student_url": "https://drive.google.com/file/d/1DrOHF_7Tin3-ldBzUN5Q_DzS7MlrEbmj/view",
+          "teacher_filename": "Alg1_20261130_MondayReview_Teacher.pdf",
+          "teacher_url": "https://drive.google.com/file/d/1XYwPm1Z2Z6N_td5cwRvwbbInzqiYLIHk/view"
+        }
+      ],
       "supports": []
     }
   }
