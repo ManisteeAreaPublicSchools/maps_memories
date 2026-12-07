@@ -1,0 +1,14 @@
+{
+  "version": "QUESTION-ROLLING-25-20-15-20261205-v1",
+  "source_transfer": "CPM_Tools_2_Rolling_25_20_15_Semester_Simulator_20261205_GITHUB_TRANSFER.zip",
+  "source_transfer_package_id": "cpm-tools-2-rolling-25-20-15-20261205-v1",
+  "sha256": {
+    "static/semester.js": "a2d5772afcf9765cb2b06fa8e518314b6c797c8cd4ed6fb1dcd15c31aff68b14",
+    "pilot/rolling.py": "627278de3fd65d4b4d018aaff1f1a7b9d0050407cf2984b81a54c9f679fa27d1",
+    "pilot/semester.py": "108761a1e94b4d623b54e564967be9dcbdf12712cc36e76f10be003b6eca4e03",
+    "pilot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pilot/grading.py": "7374406ab483d88eab0c409ffce4c8b084f921cabaf1cef5b3934aed8581df8b",
+    "tests/test_rolling.py": "4c53713471dc49ebc9ebc18639a8a5ab27baffff29b6a3bb394eaaec206f8f4e",
+    "tests/test_semester.py": "eb932cc9aaeb5611a866b24f4fc4b1665964e258698a8631025689b5417bf3db"
+  }
+}
