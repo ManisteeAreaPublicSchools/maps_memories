@@ -94,10 +94,7 @@ approved root aliases. The teacher places that **output** in
 Do not confuse the uploaded AI Request ZIP with the returned installer ZIP.
 
 The teacher's final Approve decision never needs to be repeated merely because
-content was exported. The browser review filter may show pending installation
-until the reviewed transfer is applied and the page is reloaded. `Pending
-installation` is a reversible local review state, not proof that a transfer
-was installed; hide it when empty but preserve access when it is populated.
+content was exported. **CURRENT (superseding the earlier local-only review-pending instructions):** The browser now saves ordinary **Approve** directly to the installed Assessment bank and scope via a checked same-origin local API, so an ordinary approval does NOT require an AI Request or a transfer. Filters are Needs approval, Approved and All / archive; there is no Pending installation filter. AI Request ZIP is only for Needs Changes, Reject, Move to Practice and new-family requests. A corrected family returns to Needs approval, never automatically teacher-approved. Legacy uninstalled browser approvals are preserved until explicitly saved or reconciled; do not hide them as if installed.
 
 **QA for every subsequent update:** browser-generate a real AI Request ZIP,
 verify the ZIP can be opened by a standard ZIP library, confirm all source
@@ -127,3 +124,9 @@ assessment questions, approvals, grading and source maps were not changed.
 - For Chapter 4a, `Algebra1_Ch4a_Assessment_AI_Request.zip` is the same single-file portable request as the Chapter 3 ZIP: review JSON, AI task, README, six current source snapshots, exact SHA-256. The AI returns one separate installable `curriculum_transfer/3` ZIP. The export by itself never changes installed bank data.
 
 **Teacher-specific LG 4a.1 replacement:** The teacher explicitly chose the 24 MathGPT question anchors as the new bank. Earlier active LG 4a.1 core, optional Extensions, and unapproved legacy MC families are placed in non-selectable historical archive rather than kept as competing live questions. This is a local explicit choice, not authority to archive other goals or earlier approved material automatically. 4a.2 is unchanged.
+
+## 2026-12-12 current direct-approval handoff rule
+
+- An AI export is not required for ordinary teacher approval. Once the local bank/scope save succeeds, the family is available to the existing future Quick Check core selector if it meets all its gates. Optional Extensions remain excluded from automatic selection.
+- AI corrections retain family and variant identities; after installation, remove the old browser Needs Changes comment/selection and return the corrected family to Needs Approval. Do NOT auto-approve revised content.
+- Any AI-produced transfer that changes the bank must rebase on the latest mirror AFTER direct approvals. SHA preconditions are mandatory. Do not restore stale `Pending installation` controls or request another approval for teacher-approved content.
