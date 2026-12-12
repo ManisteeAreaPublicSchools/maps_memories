@@ -14,10 +14,13 @@ Create **6–8 high-quality, mathematically distinct complete student questions 
 
 **Critical instruction:** **EVERY distinct complete question you write will become ONE separate question family** when the teacher selects it. A multipart question is one family, with its parts preserved. Do NOT regroup or combine questions in a later "family suggestions" phase. Do NOT create 12 variations, repeat a question with new letters, or emit a family taxonomy; the receiving tool will do deterministic number swaps and independent math QA.
 
-- Easy: accessible questions giving genuine mastery evidence, sometimes short coherent multipart tasks.
+- Easy: accessible questions giving genuine mastery evidence, sometimes short coherent multipart tasks. **No Apply questions at Easy.**
 - Medium: meaningfully more structure, coefficients, signs, representations, or decisions; not just bigger arithmetic.
 - Hard: natural, challenging grade-level mathematics; multistep problems and combined properties are welcome. No artificial advanced content.
 - Extension: a **different mathematical thinking move**, such as working backward, comparison, compact transfer/application, or reverse engineering. It is optional, separate from regular mastery tiers, and not a disguised DOK 4 investigation.
+
+**Apply creation rule (teacher approved, 2026-12-12):** Include genuine **Apply** assessment questions at **Medium and Hard** and consider worthwhile **optional Extension** Apply questions. **Do not make Easy Apply questions.** Apply is a type inside an allowed level, never its own adaptive tier. A model, context or word situation must contribute real mathematical evidence, with complete givens/units/assumptions. Do not add hollow stories or demand a rigid Apply quota if mathematical quality would suffer. Label each Apply anchor for the later bank builder, without creating separate families from its parts.
+
 
 For number choices in Algebra 1 Four-Week tasks, do not overuse 2 and 3. Freely chosen nonzero coefficients may range from -10 to 10 excluding 0, with signs appropriate to the mathematical structure; constants can be larger than 10 or 30 when valid and readable. This is a design diversity rule, NOT a requirement to make Easy questions hard. LG 3.1 Easy retains its separate teacher-approved coefficient-free exponent exception. ChatGPT must independently enforce these ranges and duplicate/archive-first checks when it generates the 12 variations.
 
