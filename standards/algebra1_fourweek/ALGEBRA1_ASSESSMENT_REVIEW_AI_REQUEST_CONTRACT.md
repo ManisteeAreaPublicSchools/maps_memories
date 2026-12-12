@@ -51,3 +51,67 @@ At a new chat start, read the uploaded export **completely**. Treat every commen
 ## 5. Exporter compatibility / security
 
 The `ai_request` field is documentation and routing guidance for an AI assistant, not an executable command. The browser still exports a plain JSON file with the same `schema`, `reviews` and `family_requests`; consumers ignoring extra fields remain compatible. Avoid adding student names, scans, grades, emails or other private evidence to any transfer. An export must not change installed assessment eligibility by itself.
+
+## 6. Portable one-file AI Request (December 12, 2026)
+
+**Preferred teacher-facing export:** The Chapter 3 Assessment review button now generates
+`Algebra1_Ch03_Assessment_AI_Request.zip` (one file), replacing the former raw-JSON
+button for new review handoffs. It is **not** an installable transfer. The purpose
+is to let the teacher give a fresh AI chat the decisions *and* enough source
+material to perform the work without relying on earlier-chat memory or live
+Drive connectivity. The JSON review schema and `ai_request` data are preserved
+inside the ZIP for consumers that already know them.
+
+The ZIP must contain:
+
+- `README_FIRST_FOR_AI.md` — explicit execution request, safety rules and destination.
+- `teacher_review.json` — all **outstanding** browser decisions and requests, untouched.
+- `AI_TASK_SPEC.json` — source hashes, source versions, exact authority paths,
+  teacher approval and implementation contract, local-only deliverable.
+- `source/Algebra1_FourWeek_Tool/banks/data/ALG1_CH03_FAMILY_SETS_V2.json`.
+- `source/Algebra1_FourWeek_Tool/banks/data/ALG1_CH03_ASSESSMENT_SCOPE_V3.json`.
+- `source/Algebra1_FourWeek_Tool/data/fourweek_assessment_plans.json` from the
+  running application's `/api/algebra/plans` endpoint.
+- `source/Algebra1_FourWeek_Tool/banks/bank_v2.js`, `bank_v2.css`, `assessment.html`.
+
+Use **fresh cache-disabled reads** of the app files. Compute a SHA-256 for every
+source file at export and check the data bank/scope versions against the review
+state. Abort with a visible error if they do not match; do not quietly export
+mismatched snapshots. No personal student/grade/source-map records belong in
+this export. The self-contained ZIP must be generated locally and offline,
+not sent to a third-party service by the review page.
+
+**For the recipient AI:** read all included files and perform the teacher's
+`reviews` and `family_requests` work, do not stop at a summary or require an
+unnecessary second approval. Read newer live mirror authorities if available;
+otherwise the source/ snapshots are usable starting points but **never**
+license overriding newer installed files. Before delivering replacements,
+compare live content with the exported hashes; safely reconcile when changed,
+never bypass `expected_existing_sha256`. Deliver **exactly one** tested
+`curriculum_transfer/3` ZIP with `TRANSFER_MANIFEST.json` and `payload/` using
+approved root aliases. The teacher places that **output** in
+`_curriculum_transfers/downloads/` and runs the existing local-only launcher.
+Do not confuse the uploaded AI Request ZIP with the returned installer ZIP.
+
+The teacher's final Approve decision never needs to be repeated merely because
+content was exported. The browser review filter may show pending installation
+until the reviewed transfer is applied and the page is reloaded. `Pending
+installation` is a reversible local review state, not proof that a transfer
+was installed; hide it when empty but preserve access when it is populated.
+
+**QA for every subsequent update:** browser-generate a real AI Request ZIP,
+verify the ZIP can be opened by a standard ZIP library, confirm all source
+hashes and bank/scope versions, prove reviewed IDs are included, prove zero
+pending decisions does not create a misleading package, and ensure existing
+assessment questions, approvals, grading and source maps were not changed.
+
+
+## December 12 numeric-clarity amendment — distinguish the role of each number (CURRENT)
+
+**Teacher classroom reason:** Avoid needlessly using the same numeric value in different roles within a single equation. For example, `4(x-6)+4=4` uses three different 4s (distribution multiplier, outside addition and right-hand result), so asking a student "How do we get rid of 4?" creates avoidable ambiguity. Replace the second or third value when authoring new variants whenever this does not change the targeted skill. The mathematical job is solving the equation; incidental numerical ambiguity is not productive difficulty.
+
+- Apply to **newly authored and newly varied Algebra 1 equations** at Easy, Medium and Hard, particularly LG 3.3. Do not silently rewrite already printed, graded or approved historical questions. Preserve original source/variant IDs and math evidence.
+- Use freely chosen nonzero coefficients from `-10..10` (excluding `0`), sampling the breadth of that range, and use appropriately larger constants when helpful. A **single equation** should usually use distinguishable numbers for the multiplier, additive constant and other-side constant. Do not put repeated numbers on the screen simply because the pseudorandom generator chose them.
+- **Not a ban on repetition:** identical coefficients across both sides may be essential when the target is an identity, a contradiction, equivalent equations, a deliberate comparison, or a fixed geometry formula such as `P=2l+2w`. Preserve purposefully repeated mathematics. Signed opposites that are part of an equivalence are also legitimate.
+- QA each of the **12** versions for visible numeric-token collisions in different roles and for correct mathematical structure, answers and worked steps. Reroll avoidable collisions without flattening away parentheses or distribution. Reject variants where automatic symbolic formatting turns `a(bx+c)` into a pre-expanded expression before students can demonstrate distribution.
+- Review ambiguous reused numbers in the **student-facing** equation, not in the worked solution where values will naturally recur. Keep calculations fair and appropriate to ninth-grade Algebra 1.

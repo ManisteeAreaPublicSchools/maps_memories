@@ -56,3 +56,55 @@ The first review-workflow transfer failed atomically on a stale browser-test has
 **Required behavior in every future build:** Preserve explicit Learning Goal deep links. Whenever the user enters a Learning Goal, choose the first nonempty review state in this order: Needs approval, Changes to export, Approved, All / archive. Do not silently change a filter the user explicitly clicked within that goal. When opening Chapter 3 Assessment without a `goal` query parameter, choose the first goal with an unfinished review; otherwise keep the first goal and choose a nonempty review state. Never treat a zero-count filter as missing bank data.
 
 **Regression requirement:** Test deep-link LG 3.1 (0 pending / 24 approved), LG 3.2 pending (6 drafts), default chapter entry, goal switching, explicitly selected zero-result filters, export counts, and immutable IDs. Preserve all bank/approval/grade/source-map bytes.
+
+## Portable review-to-AI-to-install workflow (December 12, 2026)
+
+**Teacher intent:** Click ONE export control, hand the resulting file to any AI
+chat, receive ONE tested local-only Curriculum Transfer ZIP back, put it in the
+normal transfer inbox, install once, and see applied review decisions. The
+teacher does NOT repeatedly approve already-approved content.
+
+**Root issue:** A plain review JSON contained useful `ai_request` guidance, but
+an AI chat without the connected Drive mirror did not have the bank/HTML/source
+bytes necessary for safe edits. Exporting decisions was mistakenly described as
+publishing them, causing repeated approval and export confusion.
+
+**Permanent behavior:** The Chapter 3 Assessment button exports a self-contained
+`Algebra1_Ch03_Assessment_AI_Request.zip` containing the teacher's original JSON,
+current bank/scope/plan/UI snapshots, source checksums, and explicit AI task and
+installer instructions. The AI Request ZIP is NOT an installer ZIP. The recipient
+AI must produce a separate `curriculum_transfer/3` ZIP with exact SHA-256 checks.
+The teacher installs only the returned transfer. New approval decisions are
+final; after installation the UI reads the installed bank, not old pending notes.
+
+**UI:** Keep Needs approval prominent, Approved accessible, All / archive last.
+Only show Pending installation (formerly Changes to export) if nonempty. The
+exporter must not fabricate an action when there are no pending changes.
+
+**Regression:** Generate and inspect an actual ZIP in Chromium; verify all six
+source files and SHA-256, teacher decision/variant IDs and original bank/scope
+version, output instructions and destination. Test empty queue and checksum
+mismatch paths. Source data, approvals, IDs, source maps and grades remain intact.
+
+## LG 3.3 repeat-number and pre-expanded-expression prevention (December 12, 2026)
+
+
+## December 12 numeric-clarity amendment — distinguish the role of each number (CURRENT)
+
+**Teacher classroom reason:** Avoid needlessly using the same numeric value in different roles within a single equation. For example, `4(x-6)+4=4` uses three different 4s (distribution multiplier, outside addition and right-hand result), so asking a student "How do we get rid of 4?" creates avoidable ambiguity. Replace the second or third value when authoring new variants whenever this does not change the targeted skill. The mathematical job is solving the equation; incidental numerical ambiguity is not productive difficulty.
+
+- Apply to **newly authored and newly varied Algebra 1 equations** at Easy, Medium and Hard, particularly LG 3.3. Do not silently rewrite already printed, graded or approved historical questions. Preserve original source/variant IDs and math evidence.
+- Use freely chosen nonzero coefficients from `-10..10` (excluding `0`), sampling the breadth of that range, and use appropriately larger constants when helpful. A **single equation** should usually use distinguishable numbers for the multiplier, additive constant and other-side constant. Do not put repeated numbers on the screen simply because the pseudorandom generator chose them.
+- **Not a ban on repetition:** identical coefficients across both sides may be essential when the target is an identity, a contradiction, equivalent equations, a deliberate comparison, or a fixed geometry formula such as `P=2l+2w`. Preserve purposefully repeated mathematics. Signed opposites that are part of an equivalence are also legitimate.
+- QA each of the **12** versions for visible numeric-token collisions in different roles and for correct mathematical structure, answers and worked steps. Reroll avoidable collisions without flattening away parentheses or distribution. Reject variants where automatic symbolic formatting turns `a(bx+c)` into a pre-expanded expression before students can demonstrate distribution.
+- Review ambiguous reused numbers in the **student-facing** equation, not in the worked solution where values will naturally recur. Keep calculations fair and appropriate to ninth-grade Algebra 1.
+
+**Anchor correction:** The MathGPT LG33-H03(b) was originally `7-2(3m-1)=9-6m`, which is another identity, not a contradiction. The new teacher-review draft corrects the right side to `10-6m`. All LG 3.3 drafts require teacher approval, including this repaired anchor. Earlier unapproved LG 3.3 core/optional Extension families were archived before adding the 26 distinct anchors; original historical questions, answers, solutions and IDs remain untouched.
+
+## Offline Assessment AI export regression (December 12, 2026)
+
+**Failure:** The deployed `Export AI Change Request ZIP` button stopped at `Offline AI ZIP writer or checksum support is unavailable.` The earlier browser smoke exercised the review UI but **did not click the actual export button**. The exporter depended on the separately loaded helper script and on browser `crypto.subtle`, neither of which was assured.
+
+**Durable correction:** The Chapter 3 Assessment ZIP writer is packaged with its existing bank script and does not depend on an additional script URL. Integrity hashes still use SHA-256; where WebCrypto is unavailable, the code uses an independently verified offline SHA-256 fallback. **Never skip source hashes or weaken installer preconditions.**
+
+**Required QA before every exporter release:** Open Assessment on the actual loopback HTTP origin, choose a teacher decision, click Export, capture the resulting ZIP, verify it opens and all source SHA-256 values match the bytes included. Repeat with WebCrypto disabled and with the legacy helper absent. Also verify empty exports are blocked and existing Approve/Needs changes state is not lost. A page render alone is not export QA.
