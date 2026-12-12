@@ -1,0 +1,505 @@
+{
+  "schema": "algebra1-lg32-20261212-review2-implementation/1",
+  "installed_source_version": "20261212-lg32-curation-coeff-contract-v2",
+  "new_version": "20261212-lg32-review2-decisions-implemented-v3",
+  "review_source_sha256": "621f6a51f068e82c4a9fa30162a1931fed39175f4210e91ba026fb0382286c5b",
+  "all_reviews": 76,
+  "lg32_review_count": 51,
+  "changed_families": [
+    "ALG1-CH03-V5-32-EXTENSION-07",
+    "ALG1-CH03-V5-32-EXTENSION-08",
+    "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+    "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+    "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+    "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+    "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+    "ALG1-FW3-ADAPT-AS-3.2-SK03-EASY-N01-WIDE-NZ10-20261212",
+    "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212",
+    "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+    "ALG1-NEW-ASSESSMENT-3.2.2-F09",
+    "ALG1-NEW-ASSESSMENT-3.2.2-F10",
+    "ALG1-NEW-ASSESSMENT-3.2.3-F09",
+    "ALG1-NEW-ASSESSMENT-3.2.3-F10",
+    "ALG1-NEW-ASSESSMENT-3.2.4-F09",
+    "ALG1-NEW-ASSESSMENT-3.2.4-F10",
+    "LG32-MATHGPT-E02",
+    "LG32-MATHGPT-E03",
+    "LG32-MATHGPT-E04",
+    "LG32-MATHGPT-E06",
+    "LG32-MATHGPT-E07",
+    "LG32-MATHGPT-H01",
+    "LG32-MATHGPT-H02",
+    "LG32-MATHGPT-H03",
+    "LG32-MATHGPT-H04",
+    "LG32-MATHGPT-H05",
+    "LG32-MATHGPT-H06",
+    "LG32-MATHGPT-H07",
+    "LG32-MATHGPT-M02",
+    "LG32-MATHGPT-M03",
+    "LG32-MATHGPT-M04",
+    "LG32-MATHGPT-M05",
+    "LG32-MATHGPT-M06",
+    "LG32-MATHGPT-M07",
+    "LG32-MATHGPT-X01",
+    "LG32-MATHGPT-X02",
+    "LG32-MATHGPT-X03"
+  ],
+  "ledger": [
+    {
+      "family_id": "LG31-ANCHOR-E-A01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A05",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A06",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-E-A07",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A05",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A06",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-H-A07",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A05",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A06",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-M-A07",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-X01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-X02",
+      "decision": "retire",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-X03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "LG31-ANCHOR-X04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "previously installed LG3.1 decisions preserved without changes"
+    },
+    {
+      "family_id": "ALG1-CH03-V5-32-EXTENSION-07",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-CH03-V5-32-EXTENSION-08",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-FW3-ADAPT-AS-3.2-SK03-EASY-N01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FW3-ADAPT-AS-3.2-SK03-EASY-N01-WIDE-NZ10-20261212",
+      "decision": "retire",
+      "comment": "",
+      "outcome": "new retirement applied; original 12 prompts, answers and solutions preserved"
+    },
+    {
+      "family_id": "ALG1-FW3-ADAPT-AS-3.2-SK03-MEDIUM-N01",
+      "decision": "retire",
+      "comment": "",
+      "outcome": "already archived, original question and history retained"
+    },
+    {
+      "family_id": "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F01",
+      "decision": "retire",
+      "comment": "same as easy",
+      "outcome": "already archived, original question and history retained"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F02",
+      "decision": "retire",
+      "comment": "I just had you move a similar here",
+      "outcome": "already archived, original question and history retained"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F05",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "archived historical original retained; existing active replacement carries approval"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F06",
+      "decision": "revise",
+      "comment": "this applies to all of these. stop limiting coefficients to the numbers 2 and 3. you can use from -10 to 10",
+      "outcome": "archived original remains immutable; broad-number authoring correction already installed"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F09",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.2-F10",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.3-F09",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.3-F10",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.4-F09",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "ALG1-NEW-ASSESSMENT-3.2.4-F10",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E01",
+      "decision": "retire",
+      "comment": "",
+      "outcome": "already archived, original question and history retained"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E04",
+      "decision": "revise",
+      "comment": "move to med",
+      "outcome": "reclassified to medium; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E05",
+      "decision": "move_to_practice",
+      "comment": "",
+      "outcome": "already archived in assessment; existing separate Practice draft preserved"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E06",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-E07",
+      "decision": "revise",
+      "comment": "move to med",
+      "outcome": "reclassified to medium; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H05",
+      "decision": "revise",
+      "comment": "extension",
+      "outcome": "reclassified to extension; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H06",
+      "decision": "revise",
+      "comment": "extension",
+      "outcome": "reclassified to extension; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-H07",
+      "decision": "revise",
+      "comment": "extension",
+      "outcome": "reclassified to extension; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M04",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M05",
+      "decision": "revise",
+      "comment": "move to hard",
+      "outcome": "reclassified to hard; awaiting final teacher approval; no Quick Check eligibility"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M06",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-M07",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved core for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-X01",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-X02",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    },
+    {
+      "family_id": "LG32-MATHGPT-X03",
+      "decision": "keep_assessment",
+      "comment": "",
+      "outcome": "approved optional extension for future eligible selection (extension remains outside core adaptive)"
+    }
+  ]
+}
