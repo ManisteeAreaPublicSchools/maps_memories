@@ -5,11 +5,12 @@ Scope: Algebra 1 Four-Week Assessment Bank, Chapter 3 and Chapter 4a now; all ne
 
 ## Stable teacher interface
 
-- Use the same review card controls and order in every Assessment Learning Goal: **Approve**, **Needs changes**, **Reject**, **Move to Practice**, **Clear**, and **+ Add Family**.
+- Use the same review card controls and order in every Assessment Learning Goal: **Approve**, **Needs changes**, **Reject**, **Move to Practice**, and **Clear**.
 - Keep **Approve at difficulty** below the decision row: Easy / Medium / Hard / Optional Extension. The source immutable family ID never changes when a teacher changes the reviewed tier.
 - Keep **Changes / comments** beneath the decision and tier controls, with a reference to the selected numerical version and optional additional instructions. Do not put approval-policy paragraphs or generated provenance metadata on the card.
 - Keep global filters and ordering: **Needs approval**, **Pending installation** (only when populated), **Approved**, **All / archive** (last). Preserve the teacher's manually chosen filter. An empty default queue must not obscure a populated queue.
-- Place **+ Add Family** in the visible review card and at the end of each difficulty section. Both controls must open a way to record a descriptive new-family request at the current goal/tier, including optional Extension. The request must be included in AI export; it is not auto-approved.
+- Place exactly ONE **+ Add Family** control at the **bottom of each assessment difficulty section**, including Optional Extensions. Do NOT put Add Family inside individual question/review cards. The tier-bottom control opens a teacher-authored family request for that goal/tier, included in AI export but never auto-approved.
+- The review controls for all Assessment Goals are implemented by the same `banks/bank_v2.js` markup and one owned stylesheet, `banks/bank_v2.css`. Do not create one-off per-goal button variants, inline style patches, new CSS layers, or parallel event handlers. A change to controls requires explicit teacher direction and regression tests across Chapter 3 and 4a.
 - The **Export AI Change Request ZIP** button is the same throughout, providing teacher decisions, new-family requests, current source snapshots and SHA-256 hashes, and explicit instructions to produce ONE curriculum_transfer/3 ZIP. The exported input is never itself an installation package.
 
 ## Final approval semantics
@@ -22,7 +23,7 @@ Scope: Algebra 1 Four-Week Assessment Bank, Chapter 3 and Chapter 4a now; all ne
 
 ## Review/transfer regression gate
 
-- Run tests for all five decisions; tier changes and approval atomicity; card and tier Add Family; new-family export; non-duplicate pending queues; approval/archival and current-tier labels; source/variant ID invariance; optional Extensions selection exclusion; actual one-click browser ZIP and integrity hashes (including WebCrypto fallback) when the browser test environment permits.
+- Run tests for all five decisions; tier changes and approval atomicity; tier-bottom Add Family only (none on cards); new-family export; non-duplicate pending queues; approval/archival and current-tier labels; source/variant ID invariance; optional Extensions selection exclusion; actual one-click browser ZIP and integrity hashes (including WebCrypto fallback) when the browser test environment permits.
 - Compare transfer precondition SHA-256 against the **latest installed mirror bytes** of every replacement and fail closed on mismatch. Do not write GitHub or Drive automatically. Teacher installs the one local transfer and uses GitHub Desktop.
 - Preserve all existing student Quick Check source maps, scans, teacher-reviewed evidence, grades, and last-eight calculation. A bank UI change is not authorization to modify them.
 - Bank content rebuilds must **never redesign the teacher review UI**. UI changes require their own explicit approval and regression pass.
@@ -30,4 +31,4 @@ Scope: Algebra 1 Four-Week Assessment Bank, Chapter 3 and Chapter 4a now; all ne
 ## Graph authority
 
 - A student-facing line graph showing a full linear relationship must display the **line continuing across the plotting window with exit arrows**, not stop at two selected sample points as a misleading finite segment.
-- Generate assessment graph images through the currently registered district Graph Tool in `memories/Tools/MANIFEST.json` (`tools.graph_tool`), not custom per-question SVG Cartesian renderers. Preserve point coordinates, grids and labels accurately and retain original printed question identities/historical evidence. The local server may offer a restricted graph endpoint that calls the registered tool; do not expose arbitrary file paths or unverified graphics.
+- Generate assessment graph images through the currently registered district Graph Tool in `memories/Tools/MANIFEST.json` (`tools.graph_tool`), not custom per-question SVG Cartesian renderers. Preserve point coordinates, grids and labels accurately and retain original printed question identities/historical evidence. The classroom viewer MUST use **static, pre-rendered and mathematically verified SVG graph assets** generated under the current registered district Graph Tool styling. Do not require runtime matplotlib/numpy merely to display a bank question. Keep one explicit static whitelist of vetted graph assets with bounded IDs, and remove obsolete competing dynamic plotting endpoints. Do not expose arbitrary file paths. The original question/variant/answer/solution source IDs remain immutable. If the source plotting tool is unavailable at build time, fail the graph build; do not silently ship blank images.
