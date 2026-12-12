@@ -46,7 +46,7 @@ These are the initial **assessment-design blueprints**, not exclusive problem li
 
 **I can rewrite and simplify exponential expressions using exponent properties.**
 
-- **Easy:** One exponent rule at a time: `x^2*x^5`, `(x^3)^5`, `x^8/x^3`, `x^0`, `x^-3`.
+- **Easy (teacher-calibrated 2026-12-12):** Exponent properties without non-unit numerical coefficients: `x^2*x^5`, `(x^3)^5`, `x^8/x^3`, `x^0`, `x^-3`, `(xy)^3`. Short two-step structures can still be Easy if arithmetic remains unobtrusive. Numerical bases used as powers (e.g. `2^-3`) are acceptable; the restriction concerns numerical coefficients attached to algebraic factors, not numerical bases. This is **LG 3.1-specific**, not a universal Algebra 1 level rule.
 - **Medium:** Coefficients with exponent rules: `(2x^3)(4x^5)`, `(6x^5)/(3x^2)`, `(3x^2)^3`.
 - **Hard:** Multiple variables or multiple properties: `(3xy^3)(5x^2y^6)`, `(6x^4y^-2)/(3xy^3)`.
 - **Apply:** Area/volume with monomial dimensions, or other legitimate geometry uses of exponent properties, tagged Medium/Hard by actual demand.
