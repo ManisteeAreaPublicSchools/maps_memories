@@ -19,6 +19,8 @@ Create **6–8 high-quality, mathematically distinct complete student questions 
 - Hard: natural, challenging grade-level mathematics; multistep problems and combined properties are welcome. No artificial advanced content.
 - Extension: a **different mathematical thinking move**, such as working backward, comparison, compact transfer/application, or reverse engineering. It is optional, separate from regular mastery tiers, and not a disguised DOK 4 investigation.
 
+For number choices in Algebra 1 Four-Week tasks, do not overuse 2 and 3. Freely chosen nonzero coefficients may range from -10 to 10 excluding 0, with signs appropriate to the mathematical structure; constants can be larger than 10 or 30 when valid and readable. This is a design diversity rule, NOT a requirement to make Easy questions hard. LG 3.1 Easy retains its separate teacher-approved coefficient-free exponent exception. ChatGPT must independently enforce these ranges and duplicate/archive-first checks when it generates the 12 variations.
+
 Use accurate mathematical assumptions, valid operations and grade-appropriate numbers. Do not name the rule students should use, add routine essay/proof requirements, or reproduce publisher questions. No placeholders, missing givens, off-topic advanced prerequisites, or tricks. If two individual questions are mathematically the same except for coefficients, keep the stronger one, since the other would only be a variation. If one question needs more than one part to be fair and adequately assess a related target, write a single complete multipart question.
 
 ## Output
