@@ -1,0 +1,54 @@
+{
+  "scope": "Global two-question-per-page print fitting in the Algebra 1 Four-Week Student Practice Builder",
+  "date": "2026-12-13",
+  "teacher_reported_reproduction": {
+    "chapter": "4a",
+    "goal": "ALG1-S4a.1",
+    "level": "medium",
+    "first_question": "LG4A1-P-L3-02-V20 Undefined Slope (2,-5) and (2,8)",
+    "second_question": "LG4A1-M04-V23 Match Three Representations, three stacked tables",
+    "before": "Fixed equal half-page grid left unused first-question space and clipped the tall second question in Chrome print preview",
+    "after": "All three tables displayed in corrected isolated Chromium PDF, with content-aware row sizing and normal text size"
+  },
+  "modified_files": [
+    {
+      "root": "algebra",
+      "path": "student_practice_builder/index.html",
+      "original_sha256": "339d1ef72fa4ba10002380b2740f6b2a529002fe1975b06c52c55ff097ed326f",
+      "replacement_sha256": "50227bf55dc729f25a0e8f6bf49faa5d836bbc06d1e737ba52601d7d3113a454"
+    }
+  ],
+  "fix": [
+    "Before printing, measure the actual height of both questions on each page and allocate space accordingly; taller questions receive more space",
+    "Preserve the standard 2 questions per US Letter page including page numbering",
+    "Compact paragraph, list and table vertical spacing only in the print stylesheet",
+    "If two questions together exceed the page, reduce unused reserved workspace first, then apply CSS layout-aware zoom if necessary",
+    "Restore preview styles after printing"
+  ],
+  "preservation": [
+    "No question pool files, prompts, answers, solutions, graphs or published bank data modified",
+    "Chapter dropdown, compact LG rows, levels, selected work queue and four-question-group behavior unchanged",
+    "1 Practice plus 3 separate Assessment-family Practice-reserved versions per LG-Level selection remains unchanged",
+    "New Version, New Family, Solution, Print and Notability buttons retained",
+    "No teacher approvals, assessments V01-V12, Quick Checks, M&E or historical evidence modified"
+  ],
+  "testing": {
+    "static_regression": "7 unit tests passed",
+    "node_js_syntax": "PASS",
+    "isolated_chromium": {
+      "original_screenshot_pair": "PASS: full Tables 1, 2, 3 visible on one physical letter page",
+      "five_tables_pair": "PASS: 2 + 3 tables across two questions, one page, no clipping",
+      "six_stress_pairs": "PASS: two questions per page and last printed content within assigned question slot, across Chapters 3, 4a, 5a",
+      "cross_chapter_multipage": "PASS: 16 selected questions render as eight pages; all 16 question bodies/tails within allocated boundaries",
+      "javascript_runtime_errors": 0
+    },
+    "simulated_curriculum_transfer": "PASS: three verified actions, replacement SHA check, seven post-install tests"
+  },
+  "limitations": [
+    "Not a complete exhaustive print test of every possible paired question version; unusually complex paired graph images may still require classroom validation",
+    "Offline QA could not confirm every external graph HTTP asset in the deployed GitHub Pages environment; source graph URLs were not edited",
+    "No live iPad/Notability or physical printer test was performed"
+  ],
+  "installation": "Curriculum Transfer Local Only; install, then review and push algebra through GitHub Desktop. No automatic writes.",
+  "github_writes_performed": false
+}
