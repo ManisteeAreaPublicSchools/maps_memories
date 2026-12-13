@@ -1,0 +1,51 @@
+{
+  "scope": "Student Practice Builder Option B compact per-learning-goal level selection",
+  "date": "2026-12-13",
+  "source": {
+    "root": "algebra",
+    "path": "student_practice_builder/index.html",
+    "verified_live_mirror_sha256": "8223c3d2481669f7350aeac2b09910d07b12fd1b377c17f2e0fdaf41292ce9e5",
+    "replacement_sha256": "339d1ef72fa4ba10002380b2740f6b2a529002fe1975b06c52c55ff097ed326f"
+  },
+  "user_approved_design": {
+    "chapter": "Chapter dropdown shows concise learning goal rows using approved I Can statements",
+    "levels": [
+      "Level 1",
+      "Level 2",
+      "Level 3",
+      "Extensions"
+    ],
+    "selection": "Click an LG-specific level button to add a 4-question group; repeated clicks are idempotent",
+    "summary": "My Practice displays each selected LG-level, total question count and individual Remove and Clear all",
+    "cross_chapter": "Multiple LGs, multiple levels, and selections made in different chapters are retained",
+    "question_sources": "Each group includes 1 approved Practice family version + 3 different Assessment-family Practice-reserved V13-V24 versions",
+    "print": "2 questions per printed page, with the original Print/Notability mechanism unchanged"
+  },
+  "preservation": [
+    "Question bank source files and published public question_pool JSON unchanged",
+    "Automatic publishing workflow, CSS files, district SVG assets unchanged",
+    "New Version, New Family, Solution remain scoped to each question source/goal/level",
+    "No original Assessment V01-V12 released to Student Practice",
+    "Existing teacher approvals, Quick Checks, M&E and evidence unchanged"
+  ],
+  "tests": {
+    "javascript_syntax": "PASS - Node.js syntax parse",
+    "portable_unittest": "PASS - 6 tests",
+    "browser": "PASS - isolated Chromium tests with existing offline MathJax and live-mirror-published pool content",
+    "browser_regression_cases": [
+      "Option B compact rows and four buttons for each LG",
+      "Repeated click adds no duplicate group",
+      "3 unique LG-level combinations -> 12 questions and 6 pages",
+      "1 Practice + 3 distinct Assessment-reserved families and protected version IDs per group",
+      "New Version and New Family remain in same source, goal and difficulty",
+      "Cross-chapter selections persist and create 20-question worksheet",
+      "Remove and Clear all reset the queue",
+      "Phone viewport 390px does not overflow"
+    ],
+    "chromium_pdf": "PASS - 20-question representative worksheet renders exactly 10 pages, 2 question containers per page",
+    "simulated_curriculum_transfer": "PASS - exact SHA guards, 3 actions, post-apply verification, 6 in-place regression tests",
+    "limitations": "No on-device Notability or post-deployment GitHub Pages test; isolated about:blank QA cannot verify image HTTP delivery. Original asset URLs and publisher left unchanged."
+  },
+  "installation": "Apply once via Curriculum Transfer Local Only; review and push algebra repository manually using GitHub Desktop.",
+  "github_writes_performed": false
+}
