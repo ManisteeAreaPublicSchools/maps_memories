@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "assertions": 2217,
+  "source_sha256": "d093a74ffbbd6ddad1280b0853321ad7b5faa76c605881ab1bfcd6c2fe2e4368",
+  "output_sha256": "e95704fa62520736c117de39cf6e0e960739cac993ecbb6648e319a4bd9f0b6e",
+  "approved_families": 25,
+  "assessment_originals_preserved": 300,
+  "already_installed_practice_records_preserved": 252,
+  "new_graph_family_records": 48,
+  "total_practice_reserve_versions": 300,
+  "teacher_visible_version_total": 600,
+  "graph_assets_created": 84,
+  "graph_renderer": "district-graph-tool/1.1-unified make_window_graph",
+  "graph_family_kinds": {
+    "direction_graph": 12,
+    "graph_sign": 12,
+    "graph_slope_fraction": 12,
+    "matching_graphs": 12
+  },
+  "H05_correct_choice_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 3
+  },
+  "student_practice_builder_modified": false,
+  "quickcheck_eligibility_modified": false,
+  "original_family_count_preserved": 360,
+  "graph_assets_sha256_verified": 84,
+  "limitations": [
+    "No Mac-local printer or student practice session was invoked. Rendering was sampled using local Chromium/MathJax with production bank CSS; actual school printer output remains a teacher follow-up.",
+    "Graph-only questions retain conventional x/y coordinates and axes, rather than inventing unnecessary algebraic variable labels. The 252 earlier nongraph versions rotate all preferred variable letters."
+  ],
+  "errors": []
+}

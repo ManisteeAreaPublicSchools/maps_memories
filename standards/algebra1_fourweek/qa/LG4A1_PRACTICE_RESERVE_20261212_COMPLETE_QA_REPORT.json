@@ -1,0 +1,68 @@
+{
+  "status": "PASS_COMPLETE_FULL_300_OF_300",
+  "scope": "LG 4a.1 teacher-approved 20 core + 5 Extensions only; extension approvals remain optional, no Quick Check selection change",
+  "source_rebase": "The previous 252/300 partial transfer is already mirrored as live. Rebased on that installed state; older original-252 baseline SHA must NOT be used for this package.",
+  "current_sha256_preconditions": {
+    "Algebra1_FourWeek_Tool/banks/data/ALG1_CH4A_FAMILY_SETS_V1.json": "d093a74ffbbd6ddad1280b0853321ad7b5faa76c605881ab1bfcd6c2fe2e4368",
+    "Algebra1_FourWeek_Tool/banks/bank_v2.js": "2b6a77b5c4aa466b2f0b42ee8b3bf108ffeec2b45dbc678c96387c78e9be56dc",
+    "Algebra1_FourWeek_Tool/banks/assessment.html": "6e4c37d2a64aa3060dc8a9b5810c8631204bb4e81e7adffe11ca0928842fb78e"
+  },
+  "renderer": {
+    "registry": "memories/Tools/MANIFEST.json",
+    "version": "district-graph-tool/1.1-unified",
+    "entrypoint": "Tools/graph_tool.py",
+    "function": "make_window_graph",
+    "registry_sha256": "20a10238b652df46d2a39fc651c13f942dbeb230c7b1bc866c2188000d4fa989",
+    "module_sha256": "a90a2e01552a940aec579a09d41cf6d5ae11fb2e59efe2a0bc286dfefea52e25"
+  },
+  "content": {
+    "approved_families": 25,
+    "core": 20,
+    "extensions": 5,
+    "Assessment_variants_per_family": 12,
+    "Practice_reserve_variants_per_family": 12,
+    "original_assessment_preserved": 300,
+    "existing_practice_reserves_preserved": 252,
+    "new_graph_versions": 48,
+    "total_practice_reserve_versions": 300,
+    "total_teacher_visible_versions": 600,
+    "graphs_created": 84,
+    "new_chapter3_changes": 0,
+    "new_other_LG_changes": 0
+  },
+  "QA": {
+    "math_and_graph_independent_assertions": 2217,
+    "viewer_regression_assertions": 114,
+    "mathjax_compiled_expressions": 2424,
+    "mathjax_errors": 0,
+    "browser_production_css": true,
+    "browser_sample_cards": 8,
+    "browser_sample_svgs_loaded": 14,
+    "browser_mathjax_nodes": 104,
+    "desktop_and_narrow_overflow": false,
+    "H05_choice_key_balanced_A_B_C_D": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+    },
+    "canonical_svg_sha_validated": 84
+  },
+  "delivery": {
+    "transfer_schema": 3,
+    "root_aliases": [
+      "algebra1_fourweek_tool",
+      "maps_memories"
+    ],
+    "Quick_Check_eligibility": "unchanged",
+    "student_Practice_Builder": "unchanged/unpublished",
+    "teacher_approvals": "unchanged",
+    "chapter3_teacher_view": "unchanged and regressed",
+    "future_approval": "no second approval required for existing teacher-approved Assessment families"
+  },
+  "limitations": [
+    "No Mac-local printer or student practice session was invoked. Rendering was sampled using local Chromium/MathJax with production bank CSS; actual school printer output remains a teacher follow-up.",
+    "Graph-only questions retain conventional x/y coordinates and axes, rather than inventing unnecessary algebraic variable labels. The 252 earlier nongraph versions rotate all preferred variable letters."
+  ],
+  "visual_evidence": "Four graph contact sheets, desktop and 390px narrow Chromium screenshots, actual live bank_v2.css and question-content.css used"
+}

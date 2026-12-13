@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "browser": "Chromium headless",
+  "prod_bank_css": true,
+  "prod_question_content_css": true,
+  "cards": 8,
+  "images": 14,
+  "loaded_images": 14,
+  "mathjax_nodes": 104,
+  "mathjax_errors": 0,
+  "raw_math_delimiters": 0,
+  "desktop_overflows": [],
+  "narrow_overflows": [],
+  "browser_errors": [],
+  "desktop_width": 1330,
+  "narrow_width": 390,
+  "reference_assets_rendered": [
+    "LG4A1-E03-V13",
+    "LG4A1-E03-V24",
+    "LG4A1-E04-V13",
+    "LG4A1-E04-V24",
+    "LG4A1-M05-V13",
+    "LG4A1-M05-V24",
+    "LG4A1-H05-V13",
+    "LG4A1-H05-V24"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "status": "PASS_ROUTE_FIX_READY_FOR_INSTALL",
+  "issue": "Actual app/server.py has an explicit graph route whitelist limited to V01-V12; LG4a.1 Practice V13-V24 graph asset paths return HTTP 404 despite successful file installation.",
+  "source": "Connected Google Drive mirror, live on 2026-12-13 UTC",
+  "exact_live_precondition": {
+    "Algebra1_FourWeek_Tool/app/server.py": "e38fe2530bac8f5930fcea0e74da55ca0eddfcddc585f4bbc1bce25001ad895b"
+  },
+  "new_server_sha256": "8c57b217213c34db9ad80656f93dfe61f358d3399da4c10bc013ea626ec4de1f",
+  "installed_bank_sha256_unchanged": "e95704fa62520736c117de39cf6e0e960739cac993ecbb6648e319a4bd9f0b6e",
+  "mirror_84_graph_files_verified": 84,
+  "changed_files": [
+    "Algebra1_FourWeek_Tool/app/server.py"
+  ],
+  "added_tests": [
+    "Algebra1_FourWeek_Tool/app/test_fourweek_lg4a1_graph_routes.py"
+  ],
+  "public_path_format": "/banks/assets/review_graphs/LG4A1-E03-V13.svg",
+  "preserved": [
+    "All Assessment V01-V12 graph whitelist entries",
+    "All LG 4a.2 graph whitelist entries V01-V12",
+    "All LG 4a.3 existing graph whitelist entries",
+    "All teacher-reviewed question content, variant IDs, answers, solutions, approvals",
+    "Quick Check selection",
+    "Student Practice Builder and Portfolio logic"
+  ],
+  "assertions": {
+    "legacy_registered_routes": 120,
+    "new_registered_routes": 204,
+    "strictly_new_routes": 84,
+    "previous_routes_changed": 0,
+    "new_svg_assets_http_200": 84,
+    "missing_and_unapproved_urls_http_404": true,
+    "all_84_svg_xml_valid": true,
+    "all_bank_graph_src_paths_in_whitelist": true,
+    "script_compiles": true,
+    "unit_regression_tests": 5,
+    "browser_real_url_interception_images_render": 14,
+    "browser_graph_errors": 0,
+    "browser_desktop_mobile_overflow": 0
+  },
+  "browser_limitation": "Chromium environment blocks direct navigation to localhost. Browser QA intercepts original root-relative /banks/assets URLs using the actual server.py route AST and real SVG content/MIME; separate Python localhost HTTP tests confirm all 84 GETs return 200.",
+  "installation": "Install after 300-of-300 complete Practice reserve ZIP (verified already present in connected mirror). Then QUIT AND RESTART Algebra 1 Four Week application/server and refresh Assessment Bank. Existing app process has old in-memory STATIC whitelist.",
+  "distribution": "Local only; no GitHub or Google Drive writes"
+}
