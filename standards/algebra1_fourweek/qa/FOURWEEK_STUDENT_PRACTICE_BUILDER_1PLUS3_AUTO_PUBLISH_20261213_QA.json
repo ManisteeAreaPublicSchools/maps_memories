@@ -1,0 +1,59 @@
+{
+  "task": "Student Practice Builder 1+3 fixed-level workflow with locally automatic GitHub Pages export",
+  "date": "2026-12-13",
+  "scope": "public tnezki/algebra/student_practice_builder plus canonical Four-Week bank publish hooks",
+  "approved_source_banks": {
+    "3": "43628ba7b8f6e75b659a515f1e335b121df11c592a3f8c04cdffef3899b0399f",
+    "4a": "c0982b0bc02da60acbea5b643ed9c3514d441dd4401e04232d7149960c7ca65b",
+    "5a": "fe73a6fb96aad4ed7d8fe215bbbb5f7d51dbbc35aed408db1c50f17b8f31b783"
+  },
+  "publication_rule": "Canonical local Four-Week banks remain the only editable source. After bank approval, local Four-Week app start, and subsequent bank-containing transfers, a read-only exporter refreshes public JSON and exact local SVG copies in the algebra GitHub Desktop working tree. Teacher alone commits and pushes the algebra repository. GitHub Pages updates after its usual deployment delay.",
+  "verified_mock_full_export": {
+    "chapters": 3,
+    "learning_goals": 8,
+    "levels_per_goal": 4,
+    "approved_practice_families": 192,
+    "approved_assessment_families_with_complete_practice_reserves": 200,
+    "original_quickcheck_variants_exported": 0,
+    "missing_or_excluded_graph_families": 0,
+    "mock_student_svg_references": 1300,
+    "note": "The fixture uses test-only SVG placeholders to verify file-copy and URL logic. No placeholder SVGs are included in the transfer; the installed exporter uses exact canonical SVG bytes. Representative original blank district grid was independently rendered in Chromium."
+  },
+  "browser_visual_qa": {
+    "method": "isolated Chromium DOM with canonical offline MathJax and approved representative coordinate SVG",
+    "regular_question_pdf_pages": 2,
+    "graph_question_pdf_pages": 2,
+    "question_count_each": 4,
+    "question_sources": [
+      "practice",
+      "assessment",
+      "assessment",
+      "assessment"
+    ],
+    "buttons": [
+      "New Version",
+      "New Family",
+      "Solution"
+    ],
+    "errors": 0,
+    "limitations": [
+      "Local server navigation blocked by test environment policy; used isolated Chromium harness",
+      "iPad native share was not physically tested",
+      "All 1300 real approved local SVG assets must be verified by the installed exporter on the teacher Mac before GitHub Desktop push",
+      "Initial install's already-running transfer helper cannot invoke the newly installed helper hook; the regular Four-Week app start automatically performs the first export"
+    ]
+  },
+  "preserved": [
+    "all original Assessment V01-V12 and Quick Check eligibility",
+    "all canonical family/variant identities",
+    "all bank approvals and historical teacher archives",
+    "all student private records, M&E grading, Portfolio scans and source maps",
+    "no GitHub or Drive writes performed"
+  ],
+  "regression_verification": {
+    "unittest_cases_passed": 4,
+    "simulated_local_curriculum_transfer": "PASS: 8 actions, SHA preconditions, local post-apply public export, 1300 mock copied SVGs, no Git operations",
+    "representative_real_svg_checks": "Original district blank coordinate grid and LG5a.2 reading graph both passed standalone SVG structure tests",
+    "browser_chromium": "PASS: four questions, distinct families, New Version, New Family, Solution, 2 printed PDF pages for regular and graphing samples"
+  }
+}
