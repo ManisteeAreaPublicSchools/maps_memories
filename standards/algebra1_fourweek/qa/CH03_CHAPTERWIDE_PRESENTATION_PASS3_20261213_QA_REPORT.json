@@ -1,0 +1,92 @@
+{
+  "schema": "algebra1-chapterwide-quality-pass3/1",
+  "date": "2026-12-13",
+  "scope": "Chapter 3 all nine lessons, canonical three-pass quality standard, plus specifically requested Assessment Bank and Assessment Plans UI across available goals",
+  "source_snapshot": {
+    "assessment_plans_js_sha256": "52b49eec1f039e93575ec9bea73ab7cf97c9065c3d73dce3066a38d063347457",
+    "assessment_plans_css_sha256": "3ddeddb246444c6ef5455680a78f6571a2b12fa091c47cef436f9848aacb7d43",
+    "bank_viewer_js_sha256": "471d0984683b80e477701d845a585607ffa42b2fbc70e7d6a59c679ab1736c8b",
+    "assessment_page_html_sha256": "d57e18912dd6a8e0a4fad10f3e9a33654f34867c321184cd6d21b34b706b27c3",
+    "chapter3_after_pass2_bank_sha256": "43628ba7b8f6e75b659a515f1e335b121df11c592a3f8c04cdffef3899b0399f",
+    "assessment_plan_json_sha256": "e91f7a3bd435683fbdafc9dd0ffaa679c10432d808f4742aedf267d9093a04c6"
+  },
+  "scope_checks": {
+    "families_extension": 35,
+    "variants_extension": 420,
+    "families_multiple_choice": 18,
+    "variants_multiple_choice": 216,
+    "families_assessment": 64,
+    "variants_assessment": 768,
+    "assessment_reserves": 936,
+    "families_practice": 81,
+    "variants_practice": 1620,
+    "launch_lessons": 9,
+    "launch_options": 27,
+    "exyti_lessons": 9,
+    "exyti_options": 27,
+    "smarty_lessons": 9,
+    "smarty_options": 27,
+    "notes_cpm": 9,
+    "notes_fourweek": 9,
+    "canonical_cpm_source_families": 171,
+    "warmup_spiral_families": 18,
+    "warmup_spiral_instances": 144
+  },
+  "review_results": {
+    "full_structural_scan": {
+      "issues": 0,
+      "unique_version_ids": 3960,
+      "notes_both_installed_copies_identical": true,
+      "math_delimiter_and_required_content": "passed on in-scope versions, worked answers and reserves"
+    },
+    "independent_mathjax_chromium_sample": {
+      "actual_question_cards": 75,
+      "exyti": 9,
+      "launch": 9,
+      "smarty": 9,
+      "notes": 9,
+      "mathjax_errors": 0,
+      "rendered_math_nodes": 1058,
+      "desktop_horizontal_overflow": false,
+      "mobile_horizontal_overflow": false,
+      "js_errors": []
+    },
+    "assessment_plan_chromium": {
+      "chapter3_and_chapter5a_sections_all_closed_by_default": true,
+      "5a2_methods_count": 9,
+      "third_panel_manual_toggle": "passed",
+      "print_expand_restore": "passed",
+      "print_pages": 2,
+      "result": "passed"
+    },
+    "source_js_syntax": "node --check passed for patched bank_v2.js and assessment_plans.js",
+    "bank_browser_ui": "static JavaScript + regression test; full bank SPA local server browser test blocked by environment access policy and standalone mock delayed; requires teacher installed-app smoke test"
+  },
+  "changes": [
+    "Assessment Bank: Easy/Medium/Hard and optional Extension, Multiple Choice and archive closed on initial page load; user expansion retained within chapter/goal during review-filter redraw.",
+    "Other Assessment categories closed on initial load, including legacy sections.",
+    "Assessment Plans: Demonstrations of Mastery and Lessons start closed across approved chapters; print forces temporary expansion then restores.",
+    "Assessment Plans: full-width third details dropdown Skills and Methods for the Practice Bank below existing two, populated from approved goal practice_skills_methods; closed on screen, printed expanded.",
+    "Assessment page JavaScript query cache updated."
+  ],
+  "preservation": {
+    "assessment_bank_json_modified": false,
+    "practice_bank_json_modified": false,
+    "warmup_launch_exyti_smarty_or_notes_json_modified": false,
+    "assessment_grades_or_quickchecks_modified": false,
+    "teacher_approvals_modified": false,
+    "source_map_modified": false,
+    "historical_records_modified": false
+  },
+  "limitations": [
+    "Physical printer/duplex output not checked. Print CSS browser test and two-page Assessment Plans print PDF performed.",
+    "The full installed application was not reachable from this environment for end-to-end SPA checks; a sampled offline MathJax harness was used.",
+    "Only 75 representative question and instructional cards were rendered with MathJax; all available in-scope numeric versions received static syntax/content checks, not individual end-to-end browser visual proof.",
+    "The district Graph Tool executable was not run; no external student graph image references were found in the active Chapter 3 bank variants. Canonical CPM originals not redrawn."
+  ],
+  "teacher_install_acceptance": [
+    "Open Assessment Plans 3 and 5a: the two top panels and new third panel are initially closed. Click to open, and print to verify all contents print.",
+    "Open Chapter 3 Assessment Bank LG3.1/3.2/3.3: Easy, Medium, Hard, Extensions, MC and archive are initially closed; open one and switch review filter; expansion stays.",
+    "Confirm Teacher review inputs, Answer / solution, practice 5-tier collapsed behavior, MathJax and existing Quick Checks remain unchanged."
+  ]
+}
