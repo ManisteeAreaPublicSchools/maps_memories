@@ -1,0 +1,53 @@
+{
+  "scope": "Student Practice Builder global adaptive one-or-two questions per printed page",
+  "date": "2026-12-13",
+  "issue": "The rigid two-question page design clipped tall tables, questions, and graphs in Chrome print preview.",
+  "teacher_request": "A question too large for roughly half of a printable page must print alone on its own page.",
+  "source": {
+    "repository": "tnezki/algebra",
+    "path": "student_practice_builder/index.html",
+    "verified_github_blob_sha1": "9eb69ec5034523b6afc78d18809d4e8453953eca",
+    "precondition_sha256": "50227bf55dc729f25a0e8f6bf49faa5d836bbc06d1e737ba52601d7d3113a454",
+    "replacement_sha256": "8e52df5dc59411dc98f8a29439d13eabc6f7dae689f42d520ec940b5080b9bc1",
+    "reference": "Latest committed GitHub Pages source from December 13 09:43 Eastern; newer than lagging Google Drive mirror"
+  },
+  "changes": [
+    "After MathJax and image loading, measure every question at the actual US Letter print width and print typography",
+    "If content plus a standard writing area exceeds one half the printable page, give the entire question a solo page",
+    "Pair consecutive short questions when both fit naturally; preserve source order and all question identifiers",
+    "Print each solo question at normal readable type size with its own writing space",
+    "Dynamically update page labels and My Practice count to match the new number of pages",
+    "Use the same precomputed pagination for Chrome Print and Notability PDF",
+    "Preserve existing content-aware row sizing only when two short questions share a page"
+  ],
+  "preserved": [
+    "No question pools, canonical banks, questions, answers, solutions, graphs, SVG files, or student-safe bank publisher are modified",
+    "No changes to teacher approvals, Assessment V01-V12, Quick Check eligibility, M&E, or history",
+    "Multiple LG and level buttons, four questions per selection, New Version, New Family, Solution, and the compact Option B layout are unchanged",
+    "The student Practice 1+3 contract and the three distinct Assessment-reserved family requirements remain intact"
+  ],
+  "browser_checks": {
+    "short_short": "PASS: two short questions together on 1 page",
+    "short_three_tables": "PASS: short slope task on its own page, three-table representation task on its own page; all 3 tables visible",
+    "four_questions": "PASS: 4 questions on 3 pages, numbering updated, no clipping",
+    "mixed_sixteen": "PASS: 16 questions across Chapters 3, 4a, and 5a printed on 10 pages; no clipped text at measured boundaries",
+    "mathjax": "Real offline MathJax SVG renderer used in Chromium test",
+    "javascript_errors": 0
+  },
+  "regression": {
+    "python_unittest": "8 tests passed",
+    "node_syntax": "PASS",
+    "actual_page_grouping_javascript": "PASS",
+    "simulated_curriculum_transfer": "PASS: three validated actions, source SHA256 precondition and 8 post-install tests"
+  },
+  "limits": [
+    "Browser/PDF tests cover representative question types, not every one of the thousands of bank versions",
+    "A question larger than an entire physical page may still require compact fitting or teacher review; extreme cases are not guaranteed to fit at the standard font size",
+    "Print-ready data were tested in isolated Chromium, not the live user Mac, Notability device, or physical printer",
+    "The public GitHub Pages site will change only after the user manually installs, commits and pushes this ZIP through GitHub Desktop"
+  ],
+  "writes_performed": {
+    "github": false,
+    "google_drive": false
+  }
+}
