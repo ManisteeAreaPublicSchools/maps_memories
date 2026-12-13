@@ -1,0 +1,46 @@
+{
+  "audit_id": "student-practice-builder-multi-lg-multi-level-20261213-v1",
+  "scope": "Student Practice Builder checkbox selection only; original bank publishing and source assets unchanged",
+  "source": {
+    "repository": "algebra",
+    "path": "student_practice_builder/index.html",
+    "source_sha256": "74ede69f02069a33a3ffc4c70dff8ab7f252e00c97e1ecb5d1d29279d8743e16",
+    "replacement_sha256": "8223c3d2481669f7350aeac2b09910d07b12fd1b377c17f2e0fdaf41292ce9e5",
+    "mirrored_source_verified_date": "2026-12-13"
+  },
+  "user_directed_behavior": {
+    "goal_selector": "Multiple teacher/student Learning Goal checkboxes",
+    "level_selector": "Multiple level checkboxes: Level 1, Level 2, Level 3, Extensions",
+    "question_count": "Exactly 4 questions PER selected Learning Goal, irrespective of how many levels are checked",
+    "question_sources": "One Practice Bank + three different Assessment-family Practice-reserved questions per Learning Goal",
+    "level_distribution": "Selected levels are distributed across the four questions in each Learning Goal; each selected level appears at least once when up to four levels are selected",
+    "question_actions": "New Version, New Family, Solution unchanged, scoped to original Learning Goal/level/source",
+    "print": "Two questions per page; additional Learning Goals add two printed pages each"
+  },
+  "preservation": [
+    "All public question-pool JSON files unchanged",
+    "Automatic bank publishing and SVG assets unchanged",
+    "Assessment original V01–V12 never used for Practice, preserving existing export rules",
+    "Notability, Print, CSS library, question rendering and original question records unchanged"
+  ],
+  "qa": {
+    "javascript_syntax": "PASS (node new Function on inline Builder script)",
+    "unittest": "PASS: 7 tests using standard-library unittest",
+    "browser": "PASS: Playwright/Chromium isolated offline harness using current published pool exports and offline MathJax",
+    "regression_cases": [
+      "1 LG x 1 level: 4 questions, 2 pages",
+      "2 LGs x 2 levels: 8 questions, 4 pages and distinct Assessment families",
+      "3 LGs x 4 levels: 12 questions, 6 print-page containers",
+      "New Version changes version only, New Family retains LG and level, Solution shows answer",
+      "Selecting zero levels disables Create; reselecting enables it",
+      "Chapter 4a graph references remain valid local published SVG paths",
+      "Chapter 5a 2 LGs x 4 levels: 8 questions, 4 pages",
+      "Phone-width 390px: no horizontal overflow"
+    ],
+    "chrome_pdf_print": "PASS: 2 LGs, 8 questions, actual Chromium 4-page PDF",
+    "physical_notability_test": "Not performed on real student iPad; underlying Notability mechanism unchanged",
+    "github_pages_live_test": "Not performed; requires teacher to install then commit/push using GitHub Desktop"
+  },
+  "installation": "Place this ZIP in _curriculum_transfers/downloads and run Curriculum Transfer (Local Only); review, commit, push algebra via GitHub Desktop. An exact SHA-256 guard prevents replacing another revision.",
+  "automatic_git_actions": false
+}
