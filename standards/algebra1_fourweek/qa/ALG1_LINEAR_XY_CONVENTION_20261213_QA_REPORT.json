@@ -1,0 +1,63 @@
+{
+  "schema": "algebra1-fourweek-linear-xy-notation-correction-qa/1",
+  "status": "PASS",
+  "scope": "Correct LG 4a.1 and LG 4a.2 unpublished Practice V13-V24 only; preserve Assessment V01-V12, teacher approvals and all other banks.",
+  "live_installed_bank_source_sha256": "66aba0137baf0891b984bbaf07b757900ef16c0dde7174e1658af69ec331d6e8",
+  "corrected_bank_sha256": "a1abdf080f6da30fd53f80add10696aae4f65eb0c7a76a18e2c77553495a8893",
+  "bank_source_audit": {
+    "files_examined": 12,
+    "family_records_inventoried": 2458,
+    "question_records_inventoried_including_history": 34896,
+    "method": "Source-structure inventory plus targeted variable phrase scan, NOT independent mathematical regrading of every legacy question.",
+    "other_source_files_changed": 0
+  },
+  "practice_corrections": {
+    "approved_families": 50,
+    "practice_reserve_versions_inspected": 600,
+    "changed_variants": 551,
+    "changed_families": 46,
+    "by_goal": {
+      "4a.1": 251,
+      "4a.2": 300
+    },
+    "numeric_duplicates_after_letter_normalization_corrected": 3,
+    "canonical_symbols": "x = input/horizontal, y = output/vertical; y_A and y_B for two linear models; k for missing ordinate",
+    "worked_explanations": "MathJax and non-MathJax prose, including coefficient-adjacent expressions, were corrected.",
+    "example": "LG4A2-E08 V13: points (5,0) and (7,-8), equation y = -4x + 20."
+  },
+  "preservation": {
+    "family_ids_unchanged": true,
+    "original_assessment_version_records_unchanged": true,
+    "original_assessment_variant_records_in_entire_ch4a_bank": 2292,
+    "all_ch4a_families_unchanged_outside_practice_reserve": true,
+    "graph_assets_unchanged": true,
+    "quick_check_eligibility_unchanged": true,
+    "student_practice_builder_unpublished": true,
+    "teacher_reviews_and_approvals_unchanged": true,
+    "source_maps_grades_scans_not_accessed_or_modified": true
+  },
+  "independent_math": {
+    "lg41_non_graph_variants": 252,
+    "lg42_variants": 300,
+    "lg42_math_checks": 5065,
+    "lg41_graph_practice_variants": "48 preserved; no graph geometry or asset changes in this transfer",
+    "lg42_graph_assets": "36 preserved; no graph geometry or asset changes in this transfer"
+  },
+  "automated_qa": {
+    "semantic_preservation_notation_checks": 17781,
+    "compiled_mathjax_expressions": 5052,
+    "regression_tests": 7,
+    "browser_sample_cards": 20,
+    "browser_mathjax_nodes": 292,
+    "browser_svg_images_loaded_http200": 6,
+    "desktop_overflow_count": 0,
+    "mobile_overflow_count": 0
+  },
+  "limitations": [
+    "Historical teacher-approved Assessment V01-V12 retained without retroactive variable renaming or a complete fresh math audit.",
+    "Older legacy/archived source bank content scanned for this variable policy issue, not comprehensively regraded.",
+    "This correction does not publish new Practice reserves to students or change any student-facing app consumer."
+  ],
+  "local_only_transfer": true,
+  "automatic_git_actions": false
+}

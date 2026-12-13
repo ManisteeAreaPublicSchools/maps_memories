@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "LG 4a.2 25 teacher-approved Assessment families",
+  "checks": 5401,
+  "approved_families": 25,
+  "new_practice_reserve_versions": 300,
+  "preserved_original_assessment_variants": 300,
+  "preserved_original_families": 360,
+  "graph_files": 36,
+  "graph_families": [
+    "LG4A2-E04",
+    "LG4A2-M02",
+    "LG4A2-H06"
+  ],
+  "new_records_not_eligible_for_quick_checks": true,
+  "new_records_not_yet_in_student_practice_builder": true,
+  "teacher_review_fields_unchanged": true,
+  "difficulty_reclassifications_preserved": true,
+  "independent_equation_check": "SymPy parses every displayed math answer, verifies exact rational equivalence over multiple input/output substitutions, separately recomputes table/point/context/MC constraints",
+  "kinds": {
+    "context_decreasing_two_points": 12,
+    "context_depletion": 12,
+    "context_fee_visits": 12,
+    "context_two_points_cost": 12,
+    "convert_point_slope": 12,
+    "direct_slope_intercept": 12,
+    "direct_slope_intercept_positive_b": 12,
+    "extension_constrained_construct": 12,
+    "extension_missing_coordinate": 12,
+    "extension_two_delivery_equations": 12,
+    "graph_equation_direct": 12,
+    "graph_equation_two_points": 12,
+    "graph_fractional_equation": 12,
+    "horizontal": 12,
+    "multiple_choice_two_points": 12,
+    "point_slope_direct": 12,
+    "point_slope_then_intercept": 12,
+    "slope_point_to_slope_intercept": 12,
+    "table_no_zero": 12,
+    "two_nonintercept_points_fractional": 12,
+    "two_points_fractional": 12,
+    "two_points_one_intercept": 12,
+    "two_points_one_x_intercept_integer_slope": 12,
+    "unequal_intervals_fractional": 12,
+    "zero_input_table": 12
+  },
+  "MC_correct_key_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 3,
+    "D": 3
+  },
+  "variable_letters_per_nongraph_family": 11,
+  "renderer": "district-graph-tool/1.1-unified make_window_graph",
+  "limitations": [
+    "Original V01-V12 were preserved without re-grading their existing historical worked solutions.",
+    "New Practice V13-V24 are teacher-preview-only, not student-published."
+  ]
+}

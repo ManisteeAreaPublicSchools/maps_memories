@@ -1,0 +1,75 @@
+{
+  "status": "PASS_COMPLETE_300_OF_300",
+  "scope": "LG4a.2 25 approved Assessment families (21 core +4 Extensions)",
+  "source_baseline": "Live Google Drive mirror bank and viewer after LG4a.1 300/300 installed and 4a.1 filled markers fix; source hashes verified before packaging.",
+  "preconditions": {
+    "banks/data/ALG1_CH4A_FAMILY_SETS_V1.json": "e95704fa62520736c117de39cf6e0e960739cac993ecbb6648e319a4bd9f0b6e",
+    "banks/bank_v2.js": "2b6a77b5c4aa466b2f0b42ee8b3bf108ffeec2b45dbc678c96387c78e9be56dc",
+    "banks/assessment.html": "6e4c37d2a64aa3060dc8a9b5810c8631204bb4e81e7adffe11ca0928842fb78e",
+    "app/server.py": "8c57b217213c34db9ad80656f93dfe61f358d3399da4c10bc013ea626ec4de1f",
+    "app/test_fourweek_lg4a1_graph_routes.py": "82536f41a04bcd2f434d69dc5e8256bb159ea64bb53b9de0a32bcc68c110f1f2"
+  },
+  "original_bank_sha256": "e95704fa62520736c117de39cf6e0e960739cac993ecbb6648e319a4bd9f0b6e",
+  "new_bank_sha256": "66aba0137baf0891b984bbaf07b757900ef16c0dde7174e1658af69ec331d6e8",
+  "preservation": {
+    "all_existing_360_families_and_originals_semantically_unchanged": true,
+    "existing_LG4a1_300_reserve_variants_preserved": true,
+    "original_4a2_300_assessment_variants_preserved": true,
+    "approved_difficulty_tiers_and_teacher_reclassifications_preserved": true,
+    "quick_check_eligibility_unchanged": true,
+    "student_practice_unpublished": true,
+    "portfolio_and_private_student_data_not_modified": true
+  },
+  "built": {
+    "approved_families": 25,
+    "core_families": 21,
+    "extension_families": 4,
+    "new_practice_variants": 300,
+    "assessment_variants_per_family": 12,
+    "practice_reserved_variants_per_family": 12,
+    "total_teacher_visible_variants_for_LG4a2": 600,
+    "canonical_graph_SVGs_created": 36,
+    "graph_families": [
+      "LG4A2-E04",
+      "LG4A2-M02",
+      "LG4A2-H06"
+    ],
+    "graph_markers": "filled",
+    "graph_standard": "district-graph-tool/1.1-unified",
+    "graph_registry_sha256": "20a10238b652df46d2a39fc651c13f942dbeb230c7b1bc866c2188000d4fa989",
+    "graph_tool_sha256": "a90a2e01552a940aec579a09d41cf6d5ae11fb2e59efe2a0bc286dfefea52e25",
+    "graph_server_whitelist_exact_new_routes": 36,
+    "existing_4a1_graph_routes_preserved": 84,
+    "new_quick_check_variants": 0,
+    "new_published_student_practice_variants": 0
+  },
+  "qa": {
+    "math_assertions": 5401,
+    "browser_graphs_loaded": 6,
+    "browser_cards": 16,
+    "browser_mathjax_nodes": 316,
+    "mathjax_compiled": 2556,
+    "teacher_viewer_assertions": 257,
+    "run_regression": "6 new tests +5 previous LG4a.1 route regression tests",
+    "graph_assets": 36,
+    "svg_sha_manifest": "LG4A2_PRACTICE_RESERVE_20261213_GRAPH_ASSET_SHA256.json",
+    "browser_method": "Playwright exact production STATIC whitelist interception (Chromium loopback navigation restricted by runner); separate actual Python HTTP GET regression suite",
+    "browser_desktop_mobile_overflow": false
+  },
+  "limits": [
+    "Original Assessment 01–12 preserved, not freshly regraded.",
+    "New Practice variants not yet published to Student Practice Builder.",
+    "Browser local HTTP navigation sandbox blocked: actual local HTTP responses independently tested; Chromium uses exact approved route map with real SVG bytes to verify graphical presentation."
+  ],
+  "changes": [
+    "banks/data/ALG1_CH4A_FAMILY_SETS_V1.json",
+    "banks/bank_v2.js",
+    "banks/assessment.html",
+    "app/server.py",
+    "app/test_fourweek_lg4a1_graph_routes.py",
+    "app/test_fourweek_lg4a2_practice_reserve.py",
+    "36 new graphs",
+    "10 QA artifacts"
+  ],
+  "transfer": "curriculum_transfer/3 local only, teacher-managed GitHub Desktop, no commits/pushes/pulls or Google Drive writes"
+}

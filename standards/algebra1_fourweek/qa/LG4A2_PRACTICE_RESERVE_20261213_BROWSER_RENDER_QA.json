@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "browser": "Chromium",
+  "sample_cards": 16,
+  "sample_graphs": 6,
+  "mathjax_nodes": 316,
+  "mathjax_errors": 0,
+  "browser_errors": [],
+  "desktop_overflow": [],
+  "mobile_overflow": [],
+  "mobile_width": 390,
+  "image_natural_widths": [
+    257,
+    257,
+    257,
+    257,
+    257,
+    257
+  ],
+  "image_route_statuses": [
+    [
+      "/banks/assets/review_graphs/LG4A2-E04-V13.svg",
+      200
+    ],
+    [
+      "/banks/assets/review_graphs/LG4A2-E04-V24.svg",
+      200
+    ],
+    [
+      "/banks/assets/review_graphs/LG4A2-M02-V13.svg",
+      200
+    ],
+    [
+      "/banks/assets/review_graphs/LG4A2-M02-V24.svg",
+      200
+    ],
+    [
+      "/banks/assets/review_graphs/LG4A2-H06-V13.svg",
+      200
+    ],
+    [
+      "/banks/assets/review_graphs/LG4A2-H06-V24.svg",
+      200
+    ]
+  ],
+  "routing_method": "Playwright exact production STATIC whitelist interception (Chromium loopback navigation restricted by runner); separate actual Python HTTP GET regression suite",
+  "current_bank_v2_css_used": true,
+  "shared_question_css_used": true,
+  "desktop_screenshot": "BROWSER_DESKTOP_LG42.png",
+  "mobile_screenshot": "BROWSER_MOBILE_LG42.png"
+}

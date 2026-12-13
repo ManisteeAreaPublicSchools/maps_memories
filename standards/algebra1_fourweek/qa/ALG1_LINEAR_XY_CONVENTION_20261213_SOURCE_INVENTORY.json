@@ -1,0 +1,170 @@
+{
+  "schema": "algebra1-linear-variable-full-bank-inventory/1",
+  "files_read": 12,
+  "family_records_seen": 2458,
+  "question_records_seen_including_exemplars": 34896,
+  "scope": "Every current 12 named local family-bank source; includes legacy and archive records; no changes outside Chapter 4a approved Practice reserve V13-V24",
+  "all_banks_read_only_except": "ALG1_CH4A_FAMILY_SETS_V1.json",
+  "files": [
+    {
+      "file": "ALG1_CH03_FAMILY_SETS_V2.json",
+      "sha256": "ed95fa8f11c1177a1131d4374495790039ce15f865f2df72636b5ffa0b9d8a87",
+      "families": 490,
+      "question_records": 6765,
+      "lanes": {
+        "variants": 5829,
+        "practice_variants": 936
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "ALG1_CH4A_FAMILY_SETS_V1.json",
+      "sha256": "66aba0137baf0891b984bbaf07b757900ef16c0dde7174e1658af69ec331d6e8",
+      "families": 360,
+      "question_records": 4751,
+      "lanes": {
+        "variants": 4151,
+        "practice_variants": 600
+      },
+      "arbitrary_var_phrase_matches": 132,
+      "notable_samples": [
+        {
+          "family": "LG4A2-E03",
+          "variant": "LG4A2-E03-V13",
+          "sample": "<p>The table represents a linear relationship. Write an equation for \\(m\\) in terms of \\(w\\) in slope-intercept form.</p><table class=\"bk-ma"
+        },
+        {
+          "family": "LG4A2-E03",
+          "variant": "LG4A2-E03-V14",
+          "sample": "<p>The table represents a linear relationship. Write an equation for \\(n\\) in terms of \\(v\\) in slope-intercept form.</p><table class=\"bk-ma"
+        }
+      ],
+      "read_only": true
+    },
+    {
+      "file": "ALG1_CH5A_FAMILY_SETS_V1.json",
+      "sha256": "9cf735ffd0d631885b8ac7cea7f73432f09909ed2c6e0fc11f3cc5d24ca0720b",
+      "families": 214,
+      "question_records": 2568,
+      "lanes": {
+        "variants": 2568
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "ALG1_CH01_CH02_CH04_CURATED_V6.json",
+      "sha256": "ad3d2a8831b404ffc78c90a719e0312d319c86d353a1d8fcbd0b4fe19133ce5f",
+      "families": 410,
+      "question_records": 4533,
+      "lanes": {
+        "variants": 4533
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "CH01.json",
+      "sha256": "ff056852174804d9d2e343aa9bd0276936bc975d8f35acef74b739ab9d27dc60",
+      "families": 100,
+      "question_records": 1688,
+      "lanes": {
+        "candidates": 1588,
+        "exemplars": 100
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "CH02.json",
+      "sha256": "b294e621a98dc5f1eec8a4a6ddf8eb41a94846c98dd3877ad926f5553ccdf028",
+      "families": 262,
+      "question_records": 8430,
+      "lanes": {
+        "candidates": 8168,
+        "exemplars": 262
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "CH03.json",
+      "sha256": "7ab5bf6fab76f176d9cc2e8cc2af6b628c35ab23065b4cfd4cfb7d75a550ebf2",
+      "families": 171,
+      "question_records": 5710,
+      "lanes": {
+        "candidates": 5539,
+        "exemplars": 171
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "CH04.json",
+      "sha256": "266ae63af06ea4d9c907e95a2789dbe41ba6493383a1c70d18c06e1b979b41b8",
+      "families": 139,
+      "question_records": 139,
+      "lanes": {
+        "exemplars": 139
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "AP1.json",
+      "sha256": "d2937dbfc53b767a313e2636f45067fa5696cb890cc5a0bc9bcd657f6a5302b6",
+      "families": 135,
+      "question_records": 135,
+      "lanes": {
+        "exemplars": 135
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "AP2.json",
+      "sha256": "8514d972dec52a4852c09291d0219eb43a3c208a78db9945962a30654cfeedef",
+      "families": 99,
+      "question_records": 99,
+      "lanes": {
+        "exemplars": 99
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "AP1_MC.json",
+      "sha256": "97266553fcf9a3a1679387634269a5d5a0b77467200ed1fbe99a8e6ceacedb10",
+      "families": 45,
+      "question_records": 45,
+      "lanes": {
+        "exemplars": 45
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    },
+    {
+      "file": "AP2_MC.json",
+      "sha256": "e45d11ad29ab840399cd62ffce3ae4df8fdbd96995df83eea3c9841df92cd864",
+      "families": 33,
+      "question_records": 33,
+      "lanes": {
+        "exemplars": 33
+      },
+      "arbitrary_var_phrase_matches": 0,
+      "notable_samples": [],
+      "read_only": true
+    }
+  ]
+}

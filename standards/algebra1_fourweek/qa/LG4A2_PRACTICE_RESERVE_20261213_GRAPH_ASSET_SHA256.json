@@ -1,0 +1,833 @@
+{
+  "renderer": "memories/Tools/MANIFEST.json -> tools.graph_tool -> make_window_graph",
+  "assets": [
+    {
+      "name": "LG4A2-E04-V13.svg",
+      "slope": "2",
+      "intercept": "0",
+      "points": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "c52fec11a32c51ea4929360d460446f6a76fe4609ef035684bc23e3f4ff12815",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V14.svg",
+      "slope": "2",
+      "intercept": "-3",
+      "points": [
+        [
+          "0",
+          "-3"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "9f1949c3ba38924209dffd5bd7fa6175819b0edf773df253247087f8ff5437b8",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V15.svg",
+      "slope": "1",
+      "intercept": "-2",
+      "points": [
+        [
+          "0",
+          "-2"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "5133bf2da9668b9e04cb951b12527aa9de37b2fd60d7e667f4ce902e5baf6485",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V16.svg",
+      "slope": "-1",
+      "intercept": "0",
+      "points": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "7b1c7a1e19818928efca3897d38731c7169b6c3467fe0bbc7228ef28a0d96ddf",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V17.svg",
+      "slope": "3",
+      "intercept": "-4",
+      "points": [
+        [
+          "0",
+          "-4"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "95ca281047c10b1bfd461e996fa1152c4a1142053213a993e4c6a0e50a70e66f",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V18.svg",
+      "slope": "-2",
+      "intercept": "-2",
+      "points": [
+        [
+          "0",
+          "-2"
+        ],
+        [
+          "1",
+          "-4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "cb4f759130ca4e0e641035f2d20808dc233733d87e090c66580f8c488de5daf9",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V19.svg",
+      "slope": "2",
+      "intercept": "1",
+      "points": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "3"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "8997f7c7826391e9852ae5633ef0b34b89a6e7c5f27ab139d80584fb2f5b6cb8",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V20.svg",
+      "slope": "-3",
+      "intercept": "2",
+      "points": [
+        [
+          "0",
+          "2"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "5c8e9210d18960fbe41c59e5c5a3bd2f56c21509e31ba61841b6136a07fdf16c",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V21.svg",
+      "slope": "2",
+      "intercept": "3",
+      "points": [
+        [
+          "0",
+          "3"
+        ],
+        [
+          "1",
+          "5"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "fc3414af95e56febd0aeef4549a436ad34f6fa37a45a6a9d48a0b8403df99056",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V22.svg",
+      "slope": "3",
+      "intercept": "-4",
+      "points": [
+        [
+          "0",
+          "-4"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "36cb281cf90c2a798f4a3e838750da6429db4009f135d14a9ea0e600cf69bc05",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V23.svg",
+      "slope": "2",
+      "intercept": "-1",
+      "points": [
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "b8a26d280f13f9e276c699f854a00de3fc9919ee704ded3b7375e7b2898192d0",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-E04-V24.svg",
+      "slope": "-2",
+      "intercept": "-2",
+      "points": [
+        [
+          "0",
+          "-2"
+        ],
+        [
+          "1",
+          "-4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "f4cf6f490523d75be542b3fec944febc9768bd9ac9d2a66d1119179939d391b0",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V13.svg",
+      "slope": "-2",
+      "intercept": "-2",
+      "points": [
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "2",
+          "-6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "1618a83fe7c9c368c3a95aafbfcec8c05a44b352527336f05607124074349681",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V14.svg",
+      "slope": "-1",
+      "intercept": "-2",
+      "points": [
+        [
+          "-2",
+          "0"
+        ],
+        [
+          "2",
+          "-4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "59029131cbb9dacbc804c169d9f4f5c031f80177d82cfed0751df131ac04974f",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V15.svg",
+      "slope": "-1",
+      "intercept": "2",
+      "points": [
+        [
+          "-2",
+          "4"
+        ],
+        [
+          "2",
+          "0"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "b713acffbb9d9f0cc35bc70dc0b43ad6da69d91a79323065ff83cd3f3040b4f0",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V16.svg",
+      "slope": "3",
+      "intercept": "0",
+      "points": [
+        [
+          "-2",
+          "-6"
+        ],
+        [
+          "2",
+          "6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "dec17d28ab69b1160361cdcf677fec89babbd27c187af098a36bbaafe3b28fac",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V17.svg",
+      "slope": "3",
+      "intercept": "-1",
+      "points": [
+        [
+          "-2",
+          "-7"
+        ],
+        [
+          "2",
+          "5"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "28ca4f8f89788cc29f11fb211f970e5408212eaeae8b320873eb3fc75ce6fe31",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V18.svg",
+      "slope": "2",
+      "intercept": "2",
+      "points": [
+        [
+          "-2",
+          "-2"
+        ],
+        [
+          "2",
+          "6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "311aa321d7d7cad65f42e1b60f526c682d19930245ac6e5cb138b00bad6c904d",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V19.svg",
+      "slope": "-1",
+      "intercept": "0",
+      "points": [
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "2",
+          "-2"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "9f15e1cb16210a7aca4eabce6891477e17fcb8ab894da64d0e3d38b1ee20def4",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V20.svg",
+      "slope": "-1",
+      "intercept": "-2",
+      "points": [
+        [
+          "-2",
+          "0"
+        ],
+        [
+          "2",
+          "-4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "7c365f29b2505258ab85109e228d8df7e5e9ffed47b0bfef0b51405022f7dc54",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V21.svg",
+      "slope": "-1",
+      "intercept": "-4",
+      "points": [
+        [
+          "-2",
+          "-2"
+        ],
+        [
+          "2",
+          "-6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "e8d9900dab465dc345b648c9e6730e861b2f641a9c41c116ef78e69aa0961b1c",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V22.svg",
+      "slope": "1",
+      "intercept": "1",
+      "points": [
+        [
+          "-2",
+          "-1"
+        ],
+        [
+          "2",
+          "3"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "c3163266606db3e2146f8d616c52b92a69a18ad3fbe490f51d6d378995b855c4",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V23.svg",
+      "slope": "2",
+      "intercept": "0",
+      "points": [
+        [
+          "-2",
+          "-4"
+        ],
+        [
+          "2",
+          "4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "9da2c798bb2dd46c4cf3e468e283ff22524c7fa0f929b1a89ec2c7e5f10e92e9",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-M02-V24.svg",
+      "slope": "1",
+      "intercept": "-2",
+      "points": [
+        [
+          "-2",
+          "-4"
+        ],
+        [
+          "2",
+          "0"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "984fb590e3be18d8b254571887da4d0ea2c391dda6bd934d073f4098c9bb989b",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V13.svg",
+      "slope": "-\\frac{7}{5}",
+      "intercept": "-\\frac{7}{5}",
+      "points": [
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "4",
+          "-7"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "897019fee42641ca390f94524d3368edd3c4394338bb647d39272e74b85b05d9",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V14.svg",
+      "slope": "-\\frac{5}{2}",
+      "intercept": "-\\frac{7}{2}",
+      "points": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "-6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "4dd9bb9cffb818bd29b2d3f6077b2d3cfb48b1df234f2b61368af948512c7ee4",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V15.svg",
+      "slope": "\\frac{1}{3}",
+      "intercept": "\\frac{2}{3}",
+      "points": [
+        [
+          "-2",
+          "0"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "286f721c6010d72963141c1af5368c455e386258414ca4c6b988d116eeb3d5b3",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V16.svg",
+      "slope": "-\\frac{2}{5}",
+      "intercept": "-\\frac{18}{5}",
+      "points": [
+        [
+          "-4",
+          "-2"
+        ],
+        [
+          "1",
+          "-4"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "e34d309ba55d6428ce2334f2180f7db22c648ee29660d69f3fd6fe0439514f65",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V17.svg",
+      "slope": "\\frac{5}{2}",
+      "intercept": "\\frac{1}{2}",
+      "points": [
+        [
+          "-1",
+          "-2"
+        ],
+        [
+          "1",
+          "3"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "b306f87004c28c0e1c31184d0b4c0194ba09be9c41a84f1d2c5225c19fa5de49",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V18.svg",
+      "slope": "\\frac{4}{5}",
+      "intercept": "\\frac{22}{5}",
+      "points": [
+        [
+          "-3",
+          "2"
+        ],
+        [
+          "2",
+          "6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "47ab28bf0bedd3585d997e135a17f964d462daf668238d16ce69599955b240ed",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V19.svg",
+      "slope": "-\\frac{5}{2}",
+      "intercept": "-\\frac{9}{2}",
+      "points": [
+        [
+          "-1",
+          "-2"
+        ],
+        [
+          "1",
+          "-7"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "f5bb22a315ca5beda830ea9bb20d17b8665b01d997ee46d550f26e5222010fda",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V20.svg",
+      "slope": "-\\frac{3}{2}",
+      "intercept": "-\\frac{7}{2}",
+      "points": [
+        [
+          "-1",
+          "-2"
+        ],
+        [
+          "1",
+          "-5"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "2be688076b323e78bc91200c7d22044e1fa8732381854bd5f1176c73b652f0b5",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V21.svg",
+      "slope": "-\\frac{3}{2}",
+      "intercept": "\\frac{5}{2}",
+      "points": [
+        [
+          "-1",
+          "4"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "916804d3aaa185c416713e8530e96b3ae5664331d281c1c10519a22b0adde6b6",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V22.svg",
+      "slope": "-\\frac{5}{2}",
+      "intercept": "-\\frac{7}{2}",
+      "points": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "-6"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "2856bd489d63dcf0e26d5810ad47b06e1095c69a80f77dad9be8e5e55fc92533",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V23.svg",
+      "slope": "\\frac{1}{2}",
+      "intercept": "-\\frac{3}{2}",
+      "points": [
+        [
+          "-1",
+          "-2"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "7c83247b820c57c128d3a23b117d2fe8d747c8d6faf41e41db248e9223d5d705",
+      "markers": "filled"
+    },
+    {
+      "name": "LG4A2-H06-V24.svg",
+      "slope": "\\frac{5}{4}",
+      "intercept": "-\\frac{1}{2}",
+      "points": [
+        [
+          "-2",
+          "-3"
+        ],
+        [
+          "2",
+          "2"
+        ]
+      ],
+      "window": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "sha256": "e41b1095f588f8a51596b9a47b633a41538d51cb267ca3b56d52e4db8dd25ea1",
+      "markers": "filled"
+    }
+  ]
+}

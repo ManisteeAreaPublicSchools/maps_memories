@@ -1,0 +1,11 @@
+test_25_approved_families_original_assessment_eligibility (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_25_approved_families_original_assessment_eligibility) ... ok
+test_all_svg_geometry_valid_and_markers_filled (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_all_svg_geometry_valid_and_markers_filled) ... ok
+test_bank_references_exactly_expected_new_graphs (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_bank_references_exactly_expected_new_graphs) ... ok
+test_http_get_36_graphs_returns_200_and_v25_404 (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_http_get_36_graphs_returns_200_and_v25_404) ... ok
+test_old_routes_and_static_allowlist_security_remain (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_old_routes_and_static_allowlist_security_remain) ... ok
+test_thirty_six_new_graphs_present_and_registered (test_fourweek_lg4a2_practice_reserve.PracticeReserveTest.test_thirty_six_new_graphs_present_and_registered) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.702s
+
+OK
