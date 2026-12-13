@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "filters": [
+    "Needs approval (27)",
+    "Approved (0)",
+    "All / archive (71)"
+  ],
+  "initial_levels_closed": [
+    {
+      "level": "easy",
+      "open": false
+    },
+    {
+      "level": "medium",
+      "open": false
+    },
+    {
+      "level": "hard",
+      "open": false
+    },
+    {
+      "level": "explore",
+      "open": false
+    },
+    {
+      "level": "extension",
+      "open": false
+    }
+  ],
+  "levels_open_after_approval": [
+    "medium",
+    "hard",
+    "explore"
+  ],
+  "desktop": {
+    "overflow": 0,
+    "mathjax": 270,
+    "merror": 0,
+    "graph_loaded": 5
+  },
+  "mobile": {
+    "overflow": 0,
+    "mathjax": 270,
+    "merror": 0
+  },
+  "page_errors": [],
+  "teacher_key_and_question_graphs_loaded": true,
+  "approval_api": "browser mock; real module tested separately"
+}

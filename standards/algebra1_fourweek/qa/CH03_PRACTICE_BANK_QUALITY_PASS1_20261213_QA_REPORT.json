@@ -1,0 +1,76 @@
+{
+  "schema": "algebra1-fourweek-practice-quality-pass1-qa/1",
+  "source_file": "Algebra1_FourWeek_Tool/banks/data/ALG1_CH03_FAMILY_SETS_V2.json",
+  "source_sha256": "de1d6e3d0b8ee678918f49853f5a6607b907f55f34e8d3f48e6cd7b68c0d33c2",
+  "output_sha256": "1091a8fde43fe6f7732a66fb908825eead964bf2de94643cbac894bd36a2027d",
+  "quality_stage": "Chapter 3 independent editorial Pass 1 targeted teacher-directed repairs; not Pass 2/3 certification",
+  "families_total_unchanged": 571,
+  "mathgpt_active_practice_families": 81,
+  "mathgpt_active_practice_versions": 1620,
+  "active_approvals_preserved": 81,
+  "families_byte_semantically_unchanged": 565,
+  "modified_family_count": 6,
+  "student_questions_changed": 60,
+  "answers_changed": 60,
+  "worked_solutions_changed": 60,
+  "family_ids_changed": [
+    "LG31-P-L3-05",
+    "LG32-P-L3-03",
+    "LG32-P-L3-07",
+    "LG33-P-EXP-03",
+    "LG33-P-L3-05",
+    "LG33-P-L3-06"
+  ],
+  "current_level_counts": {
+    "ALG1-S3.1": {
+      "easy": 7,
+      "medium": 8,
+      "hard": 6,
+      "explore": 3,
+      "extension": 3
+    },
+    "ALG1-S3.2": {
+      "easy": 7,
+      "medium": 7,
+      "hard": 7,
+      "explore": 3,
+      "extension": 3
+    },
+    "ALG1-S3.3": {
+      "easy": 7,
+      "medium": 9,
+      "hard": 5,
+      "explore": 3,
+      "extension": 3
+    }
+  },
+  "reclassifications_to_level2": [
+    "LG33-P-L3-06",
+    "LG31-P-L3-05",
+    "LG33-P-L3-05"
+  ],
+  "physical_rectangle_rewrite": "LG32-P-L3-03; four positive actual areas in full sheet and removed strip; symbolic net polynomial unchanged",
+  "level3_diagnostic_rewrite": "LG32-P-L3-07; 20 variants, four distinct algebraic error types, all sympy verified, x=1 substitution discriminates wrong vs correct",
+  "explore_claim_rewrite": "LG33-P-EXP-03; 10 correct + 10 incorrect student claims, original equation and true root preserved",
+  "teacher_maintained_level1": [
+    "LG33-P-L1-07"
+  ],
+  "optional_issue_not_applied": [
+    "LG33-P-L3-07"
+  ],
+  "protected_assessment_and_archive_families": "All 565 non-target families exact semantic equality to source, including V13–V24 practice reserves; no changes to approved assessment variants or printed source maps.",
+  "protected_original_mathgpt_anchors": "All 6 edited families have identical source_anchor_student_markdown and source_anchor_notes; 20 stable variant IDs per family.",
+  "checks": {
+    "before_after_strict_family_diff": "PASS",
+    "unittest_regressions": 7,
+    "sympy_recomputation_on_edited_expansion_and_cut_strip_variants": "PASS (20+20)",
+    "original_equation_substitution_on_20_explore_variants": "PASS",
+    "variant_id_and_teacher_approval_freeze": "PASS",
+    "mathjax_delimiter_balancing_for_81x20": "PASS",
+    "duplicate_question_html_per_active_family": "PASS",
+    "actual_local_app_runtime": "NOT INSPECTED",
+    "browser_visual_and_print_qa": "NOT VISUALLY VERIFIED",
+    "chapter3_complete_1620_variant_independent_pass2": "NOT CLAIMED"
+  },
+  "deployment": "Local Curriculum Transfer schema/3; replace with exact SHA; no GitHub/Drive writes performed."
+}

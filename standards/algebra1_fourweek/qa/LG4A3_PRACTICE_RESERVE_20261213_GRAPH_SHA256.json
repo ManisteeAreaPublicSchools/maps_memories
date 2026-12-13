@@ -1,0 +1,2309 @@
+{
+  "schema": "lg4a3-practice-graph-assets/1",
+  "files": {
+    "LG4A3-E01-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V13-key.svg": {
+      "sha256": "e1fa64c2e2a8d8bde58fb7abc08fb692721c8b6a627abe5eff9dabaf31d8691b",
+      "bytes": 13228
+    },
+    "LG4A3-E01-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V14-key.svg": {
+      "sha256": "679389340bed689aab452f2de68e1e7097f9a26b0f6026e166657e0d06391633",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V15-key.svg": {
+      "sha256": "0d45d6283b6f58e7c79e3d7652869743ce25c894c43a94ef26ec0d40ab8a67ed",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V16-key.svg": {
+      "sha256": "d31870cbf7bed0ebac3aa83f860b8a539fe0b45bf1d6e39e7e8b7eb2a9e95e32",
+      "bytes": 13224
+    },
+    "LG4A3-E01-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V17-key.svg": {
+      "sha256": "3768da8c1d97f3bee1e15ebca929290217f0270d53712d8082d99026a5fa075b",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V18-key.svg": {
+      "sha256": "833fef5e680bad2f3e13f6ef3995092a64fe0b786943e020296194e67139f57f",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V19-key.svg": {
+      "sha256": "ceb1cb5d30a7b134978bb5321e70f7f8cd1d8ca859cd550444483f0dc6ca6a4e",
+      "bytes": 13224
+    },
+    "LG4A3-E01-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V20-key.svg": {
+      "sha256": "2c6b3e09446c65f023fb54baf9420e208e57d8087a898f16a024f10e8951bc50",
+      "bytes": 13222
+    },
+    "LG4A3-E01-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V21-key.svg": {
+      "sha256": "66cb390a0b98be4ecd301cd0a36067af860f1f36c8d3778b040afef35afb99d4",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V22-key.svg": {
+      "sha256": "2a806e623f4b8f67fbe671b9aa3d5a48a5685a11809d1abe4810b9fa274f4ea7",
+      "bytes": 13227
+    },
+    "LG4A3-E01-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V23-key.svg": {
+      "sha256": "7c26233f91e8177de3468a8617fb240e2bf7fab1586684972df3589a7fdfdac2",
+      "bytes": 13225
+    },
+    "LG4A3-E01-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E01-V24-key.svg": {
+      "sha256": "e2c281fea530a8a5e4e52fe73af263b7439336a2451fe7fe6eacaeb0aa69611f",
+      "bytes": 13221
+    },
+    "LG4A3-E02-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V13-key.svg": {
+      "sha256": "1132570fcc24909736e392247c09d48686090e236fdb61585b5d3a9df5edc576",
+      "bytes": 13224
+    },
+    "LG4A3-E02-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V14-key.svg": {
+      "sha256": "43a5c08b356ade30656896e75cdf4a670b9151f8d79f14dbb28330f1a2f2dba7",
+      "bytes": 13226
+    },
+    "LG4A3-E02-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V15-key.svg": {
+      "sha256": "19e975782dd86f3ed7037b7f7fbb9509e9c82933067916eb2a93a34663402f9d",
+      "bytes": 13226
+    },
+    "LG4A3-E02-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V16-key.svg": {
+      "sha256": "91a6e5db61339b55af8a9f692d8255f36cd4d4e8eaf75d872e07a9e09944b24d",
+      "bytes": 13226
+    },
+    "LG4A3-E02-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V17-key.svg": {
+      "sha256": "695783b09d20b562ba4315a23b3e7a083ebf3d41da08e15efc4d5fe58c89ff5f",
+      "bytes": 13223
+    },
+    "LG4A3-E02-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V18-key.svg": {
+      "sha256": "620f272e520791538e5be3cf798a6bf5922ecfbfd72fb553a0cf76b98d69a793",
+      "bytes": 13228
+    },
+    "LG4A3-E02-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V19-key.svg": {
+      "sha256": "14223c8727ae0dd11d71665951c6c23777853b9c5978b6f09922b2c7652096a5",
+      "bytes": 13223
+    },
+    "LG4A3-E02-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V20-key.svg": {
+      "sha256": "eaf9e8452a6881bcf7a01f213f66f9350c6fc4ce92e5c09a9d57a6e4d30dc4fe",
+      "bytes": 13229
+    },
+    "LG4A3-E02-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V21-key.svg": {
+      "sha256": "36785fe808f446446c913b68eebdc3c1861d2b5b3d544696049ce8eaf1610aa7",
+      "bytes": 13226
+    },
+    "LG4A3-E02-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V22-key.svg": {
+      "sha256": "6303133871592f3e618075885bc629468a0a5d56a048b0fde6e039a3bf1552b1",
+      "bytes": 13228
+    },
+    "LG4A3-E02-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V23-key.svg": {
+      "sha256": "900efe7f79fbb424a631f45185812304009828f9c1f5728ca3fbfd24384e4210",
+      "bytes": 13228
+    },
+    "LG4A3-E02-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E02-V24-key.svg": {
+      "sha256": "def204e6afb1dc6b82fc5dc4c3ccb63c391e56492edc83adf121ef7c4d64f494",
+      "bytes": 13228
+    },
+    "LG4A3-E03-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V13-key.svg": {
+      "sha256": "ce0b9ab5a52a168b0e0b95fece1a62c4072deda0e28218ad26e185c0d9c5351b",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V14-key.svg": {
+      "sha256": "1763524b49cb5c9b15ac9266518e43b0b10b469879a0f5a1de328cf3cedc8c1e",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V15-key.svg": {
+      "sha256": "e9f72ecec48024e3e11c6bcb86b5983f264fc902cf8f1185ed39f233e578594b",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V16-key.svg": {
+      "sha256": "879cc5d881461bf364c9042cbd349305a1c05bafc7640ccaf6765e65139afcec",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V17-key.svg": {
+      "sha256": "0e3c2004f406b4d93824b5b45377a939d75d9da4ae1df2e5182ad88ab7c17895",
+      "bytes": 13228
+    },
+    "LG4A3-E03-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V18-key.svg": {
+      "sha256": "aa298f980a94b63da564e4b4baf635e91e589f24275fb3613ce65a82c716d397",
+      "bytes": 13228
+    },
+    "LG4A3-E03-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V19-key.svg": {
+      "sha256": "a7a87cc12ca851c2c3fd68e4e0030ea6e3690ba5ae6ffd41f2801d2435708856",
+      "bytes": 13228
+    },
+    "LG4A3-E03-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V20-key.svg": {
+      "sha256": "3db98ca768e67ede57072cab85836df6d21e0f41fc522d4c5c17d57edb3d2755",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V21-key.svg": {
+      "sha256": "4d36c3863c9477e901d4de2d86680765f0ae162346b12ebac0b3f2934bfd7f3c",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V22-key.svg": {
+      "sha256": "3771893e8dc0f16be69142fe66045e179144fd64e209d12a8685f3e6ac8651ee",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V23-key.svg": {
+      "sha256": "fc2265b3d3fdd3354dd3f30aefcc5c5081bcd4b16eb8c159559eb4dbc0f1258c",
+      "bytes": 13213
+    },
+    "LG4A3-E03-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E03-V24-key.svg": {
+      "sha256": "af404694d5cd1aaa93eeeeb03983b35bf4000c0021a70fd1460c419a19742619",
+      "bytes": 13228
+    },
+    "LG4A3-E04-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V13-key.svg": {
+      "sha256": "56124e2e22e09839b9355f34f5e498367790fb76926ffb51f1f98d7b627ae2d4",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V14-key.svg": {
+      "sha256": "4d56cb118889c580ee5186abd3c788c02b0538709806d16fd455cd8bde7393f4",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V15-key.svg": {
+      "sha256": "4d6504f8374f83c2f43cb168ff8c08da647a88701be4fd9e94f107c05e9f4e3b",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V16-key.svg": {
+      "sha256": "3dd9c6943b05e04c5c99121e94e0631144ea939f989e5245375b645204cc4df7",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V17-key.svg": {
+      "sha256": "b3399975c3e915874d668f9c701ad17bc183b7b37246dec8aa7b006c74ecd85b",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V18-key.svg": {
+      "sha256": "cb164160a28072c96163554079059b0aab60b282a35fef7968a9320cc6dd5d4a",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V19-key.svg": {
+      "sha256": "fb8ba91869af5c4b188bbaf9e859bce9282f45359d1cbbd065b6c67af6b299be",
+      "bytes": 13192
+    },
+    "LG4A3-E04-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V20-key.svg": {
+      "sha256": "d9fdf0379a87a35e43951b30612add76174add4ad1fc1fa6d4b2e22b4e29075b",
+      "bytes": 13192
+    },
+    "LG4A3-E04-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V21-key.svg": {
+      "sha256": "0451596d4e36d0606c16f13d24324bad100e6996961433d93432086638473de0",
+      "bytes": 13164
+    },
+    "LG4A3-E04-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V22-key.svg": {
+      "sha256": "96108df931841f1901c6f2f9199be8436c6fa43991b026776fc7fe8a855aeada",
+      "bytes": 13192
+    },
+    "LG4A3-E04-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V23-key.svg": {
+      "sha256": "2d1b8c6f0e30e355960a217838d825cea087ccef14146e2348065dd6c22a4885",
+      "bytes": 13206
+    },
+    "LG4A3-E04-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E04-V24-key.svg": {
+      "sha256": "4723684108b69dfe9131259aaf03dc26ec48636abd50360031131c8377c42322",
+      "bytes": 13150
+    },
+    "LG4A3-E05-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V13-key.svg": {
+      "sha256": "eb8bf3ee462403df062578f6bcbfef2f23712e3a8b48cea1ba0c1b9ccaa56ca6",
+      "bytes": 14024
+    },
+    "LG4A3-E05-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V14-key.svg": {
+      "sha256": "cf62f582b1aafb339c8202c4bdcb98230bfe211f67f0e6665fd30e03ec81bc2a",
+      "bytes": 14022
+    },
+    "LG4A3-E05-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V15-key.svg": {
+      "sha256": "4dabdc1f9ed4965df5eccb76c34486df83ec7344065b8b97b8eb05d004d419a5",
+      "bytes": 14013
+    },
+    "LG4A3-E05-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V16-key.svg": {
+      "sha256": "bf6a17dfa32660dd4a11a87993fea8f20a6b8a9151f179356d9da264b377c56a",
+      "bytes": 14011
+    },
+    "LG4A3-E05-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V17-key.svg": {
+      "sha256": "3cfc93bd10c41e5c5087c11154aeed923ec89db6665ad791167fc994fe6befd5",
+      "bytes": 14014
+    },
+    "LG4A3-E05-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V18-key.svg": {
+      "sha256": "f1b2db5427cd43ecc21ab4b3ce7dadb8dd8aecdc40339edfd0790b9b3495121f",
+      "bytes": 14023
+    },
+    "LG4A3-E05-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V19-key.svg": {
+      "sha256": "82c75fe18e73d84bd994cb5bd90a160f208a7727c22f5f91fb568362602bde66",
+      "bytes": 14012
+    },
+    "LG4A3-E05-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V20-key.svg": {
+      "sha256": "8bfdc507d9007e18a9fb65cbf96c3efbca419c1ba0efffdd11fe5abf9e14e4cb",
+      "bytes": 14022
+    },
+    "LG4A3-E05-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V21-key.svg": {
+      "sha256": "59dea50b840e62125d356b6f758f86baad92e5f9327e836dead1aa1729bab02a",
+      "bytes": 14021
+    },
+    "LG4A3-E05-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V22-key.svg": {
+      "sha256": "59034aef4b5f36ae344b54c11565ec4f8880b384d63efd43ce259379d6105138",
+      "bytes": 14022
+    },
+    "LG4A3-E05-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V23-key.svg": {
+      "sha256": "51034835d429217fbf39c7c3fdc776b76b9b53660d7d2e432fc3b6ca9144796b",
+      "bytes": 14017
+    },
+    "LG4A3-E05-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E05-V24-key.svg": {
+      "sha256": "f2e9d4c8f38106b5ba046802e2fb341bdda6c1f589b94c696d9760e3859caa61",
+      "bytes": 14020
+    },
+    "LG4A3-E06-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V13-key.svg": {
+      "sha256": "221ac043cff46637e4bd7c31b378be36be7f0b27ad6f8ceb93aa42c07a5bd876",
+      "bytes": 14018
+    },
+    "LG4A3-E06-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V14-key.svg": {
+      "sha256": "ed34ee85df11883eb1121349a509fa97532e90bf967452f4acf1bd2059c1cf89",
+      "bytes": 14013
+    },
+    "LG4A3-E06-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V15-key.svg": {
+      "sha256": "7747f6b9fb79ebe88dc17c3074b48415ad048ae0ed88ee667d72933564847005",
+      "bytes": 14017
+    },
+    "LG4A3-E06-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V16-key.svg": {
+      "sha256": "ae32da04a5ee8d60b17297e3759cd5afb543e84605c8f75ca48fc0a2b1546e38",
+      "bytes": 14017
+    },
+    "LG4A3-E06-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V17-key.svg": {
+      "sha256": "8b14035ac815d636596b11b5143fbd4fae78986dd33c9813c14405c4a03cd6a0",
+      "bytes": 14018
+    },
+    "LG4A3-E06-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V18-key.svg": {
+      "sha256": "41bc74468545fe7107c541d64cda620979fd189b231ad62ee8e311498ee4e8c8",
+      "bytes": 14016
+    },
+    "LG4A3-E06-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V19-key.svg": {
+      "sha256": "844ad64a629ac3df6836bb8e4ca95b74e81962c2aee003edb487a6ba8d537abf",
+      "bytes": 14016
+    },
+    "LG4A3-E06-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V20-key.svg": {
+      "sha256": "4afe9778e947bbe41cf486b3a68b9e5a0b0aa4a87dc0c9a924b5eece29f1a9c3",
+      "bytes": 14019
+    },
+    "LG4A3-E06-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V21-key.svg": {
+      "sha256": "d780531df49a56235420f6f7c56b8a0afc70cb383b47596fc897c7d2884713ce",
+      "bytes": 14015
+    },
+    "LG4A3-E06-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V22-key.svg": {
+      "sha256": "29120b563317c3c8af83454d196108e39629e289cfa6009d35fe70cee0681efb",
+      "bytes": 14017
+    },
+    "LG4A3-E06-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V23-key.svg": {
+      "sha256": "b68a8f8318579439cb2c4fe86692f09d77f8791a7cb34d6a023817e74dacc809",
+      "bytes": 14015
+    },
+    "LG4A3-E06-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E06-V24-key.svg": {
+      "sha256": "c9945490506f9110526ea916ba49850c6bbeb5d2d31ae377565c096782773623",
+      "bytes": 14017
+    },
+    "LG4A3-E07-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V13-key.svg": {
+      "sha256": "8d825a689b7c66a9c41f873b411b718afa4e08b6675c90d6e4fb1812eb0fbef8",
+      "bytes": 14137
+    },
+    "LG4A3-E07-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V14-key.svg": {
+      "sha256": "32dbe36cd316ab10b141c5e6244388f753b1d9329dc454f7adfeb41a6a404a07",
+      "bytes": 14145
+    },
+    "LG4A3-E07-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V15-key.svg": {
+      "sha256": "e879685356dea4f86cf23cecff74e4e7a4b81758e0606bfa59541016304abd72",
+      "bytes": 14145
+    },
+    "LG4A3-E07-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V16-key.svg": {
+      "sha256": "a04b1af66e44651a6cb0505c380c80a79a5413593fe815dfd3f33467ecb02a17",
+      "bytes": 14152
+    },
+    "LG4A3-E07-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V17-key.svg": {
+      "sha256": "985dcb9a8778e0ef85b4433030a03acc86493b8c12ce1e1b40e45cc670cade52",
+      "bytes": 14143
+    },
+    "LG4A3-E07-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V18-key.svg": {
+      "sha256": "48c4d62447eb967aa41f8e5395825ca8a87948805a7059a7f45ffb2c0fdd82ad",
+      "bytes": 14141
+    },
+    "LG4A3-E07-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V19-key.svg": {
+      "sha256": "f576cbdd95ead9f73e5801533da9a6f126c8ddc6a12468726ef55d396d54061f",
+      "bytes": 14147
+    },
+    "LG4A3-E07-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V20-key.svg": {
+      "sha256": "7eb61e3b42f34a4f15dccc6a285e843cd060f80501bb94f523884787237b366f",
+      "bytes": 14141
+    },
+    "LG4A3-E07-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V21-key.svg": {
+      "sha256": "cbd065e3b0622c53077f34b5ad07ca251eb05beaeae30027d01c614e86c6fce4",
+      "bytes": 14133
+    },
+    "LG4A3-E07-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V22-key.svg": {
+      "sha256": "01dff631fa264295e534d402a3d49183158f1f36a25d261e663c0a5b67346cc1",
+      "bytes": 14143
+    },
+    "LG4A3-E07-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V23-key.svg": {
+      "sha256": "7f7ce6008c2509c7dc9111cc2480ff28f15a2c1c2e331bf61c726ef26600bc47",
+      "bytes": 14134
+    },
+    "LG4A3-E07-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-E07-V24-key.svg": {
+      "sha256": "160d1e12a84bc2167ec4b269bf94e37eb9bd6b221c964bbb98e788929f13b02e",
+      "bytes": 14142
+    },
+    "LG4A3-H01-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V13-key.svg": {
+      "sha256": "6cfe716c97ae28434800185eb5313bff09d1f50bd2bb85c4e7a7dece339d1829",
+      "bytes": 14016
+    },
+    "LG4A3-H01-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V14-key.svg": {
+      "sha256": "7dc504e0d556f1f7a9d2bf88d737af6251b3dc21c65e996e30be08516ee59393",
+      "bytes": 14012
+    },
+    "LG4A3-H01-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V15-key.svg": {
+      "sha256": "3eac29666bf2c1ec5bce98a7ca3cb8bca6af00028fc2beb28a93aea56053a4c8",
+      "bytes": 14013
+    },
+    "LG4A3-H01-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V16-key.svg": {
+      "sha256": "e9e963ed83a023d8e84343b0724e0cd9abee799ad4486a257f705750274df821",
+      "bytes": 14010
+    },
+    "LG4A3-H01-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V17-key.svg": {
+      "sha256": "969aa58deb8fb465d52b38c1dd17a3dd4c86125efd05d4635d6eecbeb8a30b7f",
+      "bytes": 14016
+    },
+    "LG4A3-H01-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V18-key.svg": {
+      "sha256": "3e5f1d161d4fe27768a83a05f893536166551bc1704373feb97779fa4f645192",
+      "bytes": 14014
+    },
+    "LG4A3-H01-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V19-key.svg": {
+      "sha256": "e04ec29bba64a5e215ba4aed1ba7303afdcf08492a789004d4cbfec761585703",
+      "bytes": 14017
+    },
+    "LG4A3-H01-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V20-key.svg": {
+      "sha256": "d84f94334b01f473addd025ac8e3abd37ef7d7c9e87670063cf437097d73da55",
+      "bytes": 14012
+    },
+    "LG4A3-H01-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V21-key.svg": {
+      "sha256": "4e21472051867193072e94738056a8c89b382e86eb4179c90c6b0dc82dd98d4e",
+      "bytes": 14012
+    },
+    "LG4A3-H01-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V22-key.svg": {
+      "sha256": "22a66f66db248dced79f0a398a2ecdad93545ef031ba157e45eadac08b3f3db5",
+      "bytes": 14016
+    },
+    "LG4A3-H01-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V23-key.svg": {
+      "sha256": "ebcaa2d84e290b2481fed8e223a1af1e884619e2d8cfc6324f9bda9af3fd96c3",
+      "bytes": 14017
+    },
+    "LG4A3-H01-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H01-V24-key.svg": {
+      "sha256": "a7117262c23ba4ac652f759afa10fb98b6b4efb9b85fba0abded15093f56a1f2",
+      "bytes": 14016
+    },
+    "LG4A3-H02-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V13-key.svg": {
+      "sha256": "8d4f98f346548058e07abd147f226c47baaa1eb525dacab547db729b9b7df512",
+      "bytes": 14134
+    },
+    "LG4A3-H02-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V14-key.svg": {
+      "sha256": "f2132790d39b3b0d4b58be9bc4da1c3f9f965576139e666815ed7bc061cc5c28",
+      "bytes": 14144
+    },
+    "LG4A3-H02-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V15-key.svg": {
+      "sha256": "aec901a21758c3ff0893e42e842ce8a6a783b9260f833412b149e9dd8955fdcf",
+      "bytes": 14131
+    },
+    "LG4A3-H02-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V16-key.svg": {
+      "sha256": "c49adf683ee8b2bd13a40f286d6237b0f9e7dc38ab2b3d49cc335bc59bb659a9",
+      "bytes": 14142
+    },
+    "LG4A3-H02-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V17-key.svg": {
+      "sha256": "972f3d924f47f2e987a5aeb12de01db8039535b2b50cc940be9fc62e746d3bf8",
+      "bytes": 14132
+    },
+    "LG4A3-H02-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V18-key.svg": {
+      "sha256": "f170cae08219ad2bfb206ea5372994c344a969abac1c5e8aea60a3cd455d27f8",
+      "bytes": 14140
+    },
+    "LG4A3-H02-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V19-key.svg": {
+      "sha256": "8a7fe600f98671c2640ae30446f1b728578da3d106e8157f657bfa9eee19b99f",
+      "bytes": 14141
+    },
+    "LG4A3-H02-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V20-key.svg": {
+      "sha256": "efeb9e337e9406ed5031ebddf2cbcb027ecd1e6c563e0223e45aa875fd9816ef",
+      "bytes": 14139
+    },
+    "LG4A3-H02-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V21-key.svg": {
+      "sha256": "387f0c8b5996c76cf95ea30382ec1b1e87f985cc6c07c2c6df461cea2dd64347",
+      "bytes": 14140
+    },
+    "LG4A3-H02-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V22-key.svg": {
+      "sha256": "d771c7c3609ce1334d4d1a97ae5200e509fec3e0c4308402efe9d3b24926ffe0",
+      "bytes": 14140
+    },
+    "LG4A3-H02-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V23-key.svg": {
+      "sha256": "099947d9587cc545db658fcc4b70a3b082b424bafc8ba5ac269127049e653ddc",
+      "bytes": 14131
+    },
+    "LG4A3-H02-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H02-V24-key.svg": {
+      "sha256": "ef8ad4c1c7c789a02fd824250f8d88e3a9c08c152275cac6341995903b3f7eb6",
+      "bytes": 14144
+    },
+    "LG4A3-H03-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V13-key.svg": {
+      "sha256": "c10e8614ef76332d94f10fc806cc994d217d55137f5a52b6709ebc2918a38f46",
+      "bytes": 17149
+    },
+    "LG4A3-H03-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V14-key.svg": {
+      "sha256": "fef7d5e79df75c48b1eb5abfd3afdaf859c3fc83b8a49abfcc278d877a116295",
+      "bytes": 17050
+    },
+    "LG4A3-H03-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V15-key.svg": {
+      "sha256": "c01da5c1197d1c7d1999783d5742524fe8c0e55f434d6e83ca921e0415f69344",
+      "bytes": 17141
+    },
+    "LG4A3-H03-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V16-key.svg": {
+      "sha256": "133d0b85841c17bea52719a4ca6034b86542171de3296084732990f026776462",
+      "bytes": 17088
+    },
+    "LG4A3-H03-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V17-key.svg": {
+      "sha256": "9d119f0834e44e44a7b91a1250d31ace7707f186d6fb07154db144533c1198a1",
+      "bytes": 17149
+    },
+    "LG4A3-H03-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V18-key.svg": {
+      "sha256": "45238f2085e28ceed4f993314f6aaa8286de556d25bbf26b4cfbfb1d2244643e",
+      "bytes": 17056
+    },
+    "LG4A3-H03-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V19-key.svg": {
+      "sha256": "c92e3cacd005e8a93c08336b893a86af9a5a451506719b2024d367fc632871b1",
+      "bytes": 17081
+    },
+    "LG4A3-H03-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V20-key.svg": {
+      "sha256": "883f1843e4b3a056be5705a141e7d48dcfbfb706a257e59fbe4b7d1a22bbc887",
+      "bytes": 17423
+    },
+    "LG4A3-H03-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V21-key.svg": {
+      "sha256": "3a3efabee4d359a9ad80b12891acb0364662a7c3e8dad986aadd830d553a3ceb",
+      "bytes": 17149
+    },
+    "LG4A3-H03-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V22-key.svg": {
+      "sha256": "5c6b0a5ea9d87728f02be964f7297ab50a563631ccd43c5744a736f8a7264cd3",
+      "bytes": 17054
+    },
+    "LG4A3-H03-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V23-key.svg": {
+      "sha256": "b312c9064aeed878490058e79518d65b1c3ae6718800a09fc5483c6726924180",
+      "bytes": 17081
+    },
+    "LG4A3-H03-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H03-V24-key.svg": {
+      "sha256": "12a061a9a726d87ed5b9f5c6ebc5870623dc437640c8ecd62c00ca2105e479f5",
+      "bytes": 17150
+    },
+    "LG4A3-H04-V13-blank.svg": {
+      "sha256": "10a22315cdd166b91ca55512f62e35955c29bec07a87b4c92c4f3a66942a6187",
+      "bytes": 18650
+    },
+    "LG4A3-H04-V13-key.svg": {
+      "sha256": "33eea9356348386ca3eb7cc79742be9cbeaca2f460dceb42af31bd48b432f104",
+      "bytes": 19644
+    },
+    "LG4A3-H04-V14-blank.svg": {
+      "sha256": "11288143a1b63525403065acbdf77bbdb6f31f48ed985d37e855c5fd35fea272",
+      "bytes": 20730
+    },
+    "LG4A3-H04-V14-key.svg": {
+      "sha256": "fd6d62f4fbc81221722be5b3428e8bfd4c0199c60264fe7e31eab8b8b5f2841d",
+      "bytes": 21718
+    },
+    "LG4A3-H04-V15-blank.svg": {
+      "sha256": "9c4cb3e7c0c9f974ca2e873bc5cc9e751f45ab4fb0ebbd807caf9d5e9e14ea2f",
+      "bytes": 18685
+    },
+    "LG4A3-H04-V15-key.svg": {
+      "sha256": "fe72fe23d8fa03bd59d94534745bdca0998d2e398a2143fba33806f937fa5fe9",
+      "bytes": 19669
+    },
+    "LG4A3-H04-V16-blank.svg": {
+      "sha256": "92d08516e418bf95f63e45f71df3082ad2e67383efacb014cefdd8a2c9c6e2a5",
+      "bytes": 20885
+    },
+    "LG4A3-H04-V16-key.svg": {
+      "sha256": "2c864b04910cf6da191ba90b83f611de9f89671332857b7cc76cb79dba6082b1",
+      "bytes": 21881
+    },
+    "LG4A3-H04-V17-blank.svg": {
+      "sha256": "1531608567ef080613c309bf40e242e53e24f6fcb9de731fd8ccbb060ee92fb6",
+      "bytes": 19402
+    },
+    "LG4A3-H04-V17-key.svg": {
+      "sha256": "14ac1d1aeb596f0c391cfc59fe6fba9578d42c0de275ee1db39c151ee207697c",
+      "bytes": 20398
+    },
+    "LG4A3-H04-V18-blank.svg": {
+      "sha256": "9ab7be4d3313a394b155a9f745fad6bb487b241ee2a3f0dfae290a073c601851",
+      "bytes": 19197
+    },
+    "LG4A3-H04-V18-key.svg": {
+      "sha256": "de5105fd0333eb41c96caa185c484cd9135879553dba36db27d4781861459a4d",
+      "bytes": 20193
+    },
+    "LG4A3-H04-V19-blank.svg": {
+      "sha256": "c209db1269f1fc23274dc6bf35eb856d9fc14a8691e70a350e4e28bed3b5ba26",
+      "bytes": 20958
+    },
+    "LG4A3-H04-V19-key.svg": {
+      "sha256": "7866920c9c21f94dca1c0d820db8e845c81043c59e4e5d7e61f24c369c8f1e43",
+      "bytes": 21952
+    },
+    "LG4A3-H04-V20-blank.svg": {
+      "sha256": "b8b32546f3a35cad3ec0d35e23936890b2a0e11934cd7ce049919027fa8e1c56",
+      "bytes": 22070
+    },
+    "LG4A3-H04-V20-key.svg": {
+      "sha256": "4510891a935ae606f0142bb8a91c55e7aa99019c7f0533de94fd7b21b5aaa1d7",
+      "bytes": 23066
+    },
+    "LG4A3-H04-V21-blank.svg": {
+      "sha256": "c01e0cdfe1849e026f051bb46fb33829b99ec82a7521b47ace9a648717f23cb5",
+      "bytes": 17994
+    },
+    "LG4A3-H04-V21-key.svg": {
+      "sha256": "9a2691fdbce5cc85953ee9a3e864d595330aae2005515772c6bcc2cc94e0d66b",
+      "bytes": 18990
+    },
+    "LG4A3-H04-V22-blank.svg": {
+      "sha256": "bcd52dcffde00e74084fab0b542fff91a896493e8ede9b8b8144ecaf4ffbad61",
+      "bytes": 20225
+    },
+    "LG4A3-H04-V22-key.svg": {
+      "sha256": "451789d132941e805583321e251843432d239bf1553294c7ba64fae5f4a5c04d",
+      "bytes": 21213
+    },
+    "LG4A3-H04-V23-blank.svg": {
+      "sha256": "265c0b793e30570a087e90665ce54757632f1e779e92b5a7a5b5023e432c8638",
+      "bytes": 21647
+    },
+    "LG4A3-H04-V23-key.svg": {
+      "sha256": "8ac9dca383c4bfe9b2635736f16b637404b52d67af921ab225091f40fde9a17e",
+      "bytes": 22643
+    },
+    "LG4A3-H04-V24-blank.svg": {
+      "sha256": "736ce3d9d3e5d0e3f48ca5c55a632fc5e8690849a284b533a248f479fe45102e",
+      "bytes": 22219
+    },
+    "LG4A3-H04-V24-key.svg": {
+      "sha256": "4b1fd405a91a060432d675ef9fed685b91346ee12266cdb061e7593ddae65c2e",
+      "bytes": 23215
+    },
+    "LG4A3-H05-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V13-key.svg": {
+      "sha256": "e1020b8286991e88e42dafc32f19c0bc32cf5686248815df0251295c318f379c",
+      "bytes": 14814
+    },
+    "LG4A3-H05-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V14-key.svg": {
+      "sha256": "9473aae96459106dd4faa6137b69e919ab93566214aae951ebe1256d02557622",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V15-key.svg": {
+      "sha256": "d3c366b858554e78079473a2af3b5ea074514abad7e82c1753d78fbb41ce15dd",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V16-key.svg": {
+      "sha256": "6672affbf5c359d01682b662a9b24cb527003cb8243aa29989eb1c13ab7e565b",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V17-key.svg": {
+      "sha256": "1928856a66daf260d550559a0d58ee7ad180f09f69571b16f446c72962d5016e",
+      "bytes": 14814
+    },
+    "LG4A3-H05-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V18-key.svg": {
+      "sha256": "0fa19ac89698d7b36b30f2636eb1eb5fedb15f3858d9a40982eae7a1f5ccc19e",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V19-key.svg": {
+      "sha256": "e862fee36c7a949fffe652b432a0c7d13fac604e9e60a59a1274d9c0a4f416b5",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V20-key.svg": {
+      "sha256": "7918c7339b76d08fd6a5211bbcdcc03c2405b8255b85d84f10a9e7c46e782380",
+      "bytes": 14814
+    },
+    "LG4A3-H05-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V21-key.svg": {
+      "sha256": "8af54b26eb6df93a3a8c51d281c5ea00cc89821870d6cb58ea77fb05e84ae0c0",
+      "bytes": 14799
+    },
+    "LG4A3-H05-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V22-key.svg": {
+      "sha256": "aeec15ca0ffcd9fc21d9cbbe4ab4dd1cc0d97533d2b5de149c77920b3e48d20f",
+      "bytes": 14814
+    },
+    "LG4A3-H05-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V23-key.svg": {
+      "sha256": "b08c2b3fe77c3201a4a81ecb41869677c186398de2bdee6daf7f9aa0663526e8",
+      "bytes": 14815
+    },
+    "LG4A3-H05-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H05-V24-key.svg": {
+      "sha256": "3b610deccb63115108587c9064afa4c55422f7431757dde3b821b7c545f30bff",
+      "bytes": 14799
+    },
+    "LG4A3-H06-V13-blank.svg": {
+      "sha256": "b7f8484125bba90b820d1eb21d824d5925321988faff3d1453c9becc4a359bda",
+      "bytes": 20967
+    },
+    "LG4A3-H06-V13-key.svg": {
+      "sha256": "d56c5a5d58d283e17dc4aaf3c0af63e783ccaf6e3614fd3da3affd5ab9d557d1",
+      "bytes": 21961
+    },
+    "LG4A3-H06-V14-blank.svg": {
+      "sha256": "558789f8d69bf52c69dc65cc32ff2a74ea0f0187e835ef0d188070e269b73a02",
+      "bytes": 20948
+    },
+    "LG4A3-H06-V14-key.svg": {
+      "sha256": "6702e205be9060d77cfa728d33fb584541c7f167786f5fae13b8f5641f524f53",
+      "bytes": 21940
+    },
+    "LG4A3-H06-V15-blank.svg": {
+      "sha256": "e8983d2287de884fe2c03f35d10c305944772d8df9b8f0e9ac152cdbc4776aef",
+      "bytes": 18953
+    },
+    "LG4A3-H06-V15-key.svg": {
+      "sha256": "6e8a082a8ee948d09edebeb0c12cb0075bf81aa9ecf493d756a3feb5f6d34d3e",
+      "bytes": 19947
+    },
+    "LG4A3-H06-V16-blank.svg": {
+      "sha256": "ee3397aab304dfc678173b1b467df9e1379338749de983e7b4cec43767877dda",
+      "bytes": 20528
+    },
+    "LG4A3-H06-V16-key.svg": {
+      "sha256": "ba4bd52189b9e31ef8530330b34e6287a8e450b24ab38d32b7dd0d7a3e26b58c",
+      "bytes": 21520
+    },
+    "LG4A3-H06-V17-blank.svg": {
+      "sha256": "0d61b8b51e3dfc05456181ec8f7431f95f3da7656b323d393359ebba641d1371",
+      "bytes": 20948
+    },
+    "LG4A3-H06-V17-key.svg": {
+      "sha256": "b653fc0b073f0ad931e8d17c0741f0b30c762b5945846c6412ceaed5b2f3e6aa",
+      "bytes": 21940
+    },
+    "LG4A3-H06-V18-blank.svg": {
+      "sha256": "8594604cbd3b9f7f4542ff2701732e3c738ea56a7a20cfff2f77fd60a063082e",
+      "bytes": 21806
+    },
+    "LG4A3-H06-V18-key.svg": {
+      "sha256": "3fb5ebfcd0042bde807c422d76d30e56e42604c534aa3d320cd2128686d7242f",
+      "bytes": 22800
+    },
+    "LG4A3-H06-V19-blank.svg": {
+      "sha256": "9159df3dcbe33926a32ec3f5b3e7779c4527f638e02e73691e4a24c4a4b6f2fb",
+      "bytes": 20027
+    },
+    "LG4A3-H06-V19-key.svg": {
+      "sha256": "3b298ce1237b043d4d6bd68a5198665fa9f0f6c22d54bd5f4ea117065db851ea",
+      "bytes": 21021
+    },
+    "LG4A3-H06-V20-blank.svg": {
+      "sha256": "e2f9cf99d3a2ecb81a0e8ea7510fe623aa14b2a27cb5c4d947c85aec77d9cd09",
+      "bytes": 21957
+    },
+    "LG4A3-H06-V20-key.svg": {
+      "sha256": "91768bb57607012383062b5a0e6fb7cedf290cbbe2524e0b0f7ae9cf63bc52c8",
+      "bytes": 22951
+    },
+    "LG4A3-H06-V21-blank.svg": {
+      "sha256": "8354b0781d0929fc127cbfdded7914b76de2e4a9f1347a1f5cdd5fb3bfc236fa",
+      "bytes": 22347
+    },
+    "LG4A3-H06-V21-key.svg": {
+      "sha256": "2d6c76cfec75fc372cb984b0ec29e4017498e26ec98558a0fb3ea5d714cf75cc",
+      "bytes": 23341
+    },
+    "LG4A3-H06-V22-blank.svg": {
+      "sha256": "edc28ba662ebf3d427dde99410152f4a202f489d488d9fcf68dc59d767ad69dc",
+      "bytes": 20235
+    },
+    "LG4A3-H06-V22-key.svg": {
+      "sha256": "a0388434ee3544a75010be9c8ed4e21fecb52eb1b37b4e46daa5bf5ad8f8181d",
+      "bytes": 21229
+    },
+    "LG4A3-H06-V23-blank.svg": {
+      "sha256": "a24316e079800e2ad472834007afbc1ed8bf0fdf64d43ab03f29b82dcbe403f5",
+      "bytes": 21705
+    },
+    "LG4A3-H06-V23-key.svg": {
+      "sha256": "0c1d273deb722b942c195bd9799aa65376e45b0195501620fed0bf00c3bb93e1",
+      "bytes": 22691
+    },
+    "LG4A3-H06-V24-blank.svg": {
+      "sha256": "60b735709415567480d3825dc996b212c8cf268193ee0723b1c098364e165207",
+      "bytes": 21423
+    },
+    "LG4A3-H06-V24-key.svg": {
+      "sha256": "55560ef65cdc37401a6156e72ff8cc0c3f06a71ad61a771fa6e45cfbd8271f13",
+      "bytes": 22417
+    },
+    "LG4A3-H07-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V13-key.svg": {
+      "sha256": "9e6ac060f85bb8d4056b175ace27a5956f220d16801694f627c16503d053e9b4",
+      "bytes": 14012
+    },
+    "LG4A3-H07-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V14-key.svg": {
+      "sha256": "c9fc50a5b03ef8e9e5593c535d1d9b9b45c18e073b443fe9cf8cbad9de5da3ab",
+      "bytes": 14012
+    },
+    "LG4A3-H07-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V15-key.svg": {
+      "sha256": "2c2acdf12c3d975a00f8e283103325b38a0c05ed5341e86dc7bbcc6a89aab996",
+      "bytes": 14018
+    },
+    "LG4A3-H07-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V16-key.svg": {
+      "sha256": "d71b1c53e4a5fc9224853490afdb42b7351b70f85c8aa617e33e83bfdd48f468",
+      "bytes": 14017
+    },
+    "LG4A3-H07-V17-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V17-key.svg": {
+      "sha256": "ff7c60e834fae71ca037993eade004fdb9ce0ef16944492bbe6f89db97156f2f",
+      "bytes": 14016
+    },
+    "LG4A3-H07-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V18-key.svg": {
+      "sha256": "e4e3929f114925185a46ad81149ed63f6a260096b9a952119137d2e57f9143c4",
+      "bytes": 14016
+    },
+    "LG4A3-H07-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V19-key.svg": {
+      "sha256": "6e1e2d92e532f3f7a8f65ae1a21bacdbc87272e0160422d6827071f222486c73",
+      "bytes": 14016
+    },
+    "LG4A3-H07-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V20-key.svg": {
+      "sha256": "f83a9a9f4a2d92d74f2488fa92161be8741c829748632cefabed09009145bc45",
+      "bytes": 14015
+    },
+    "LG4A3-H07-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V21-key.svg": {
+      "sha256": "cfbaa51ca147704015d1f7429e497d08f6dd028e2cd878c49a8cf3129596c315",
+      "bytes": 14016
+    },
+    "LG4A3-H07-V22-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V22-key.svg": {
+      "sha256": "2c14ab7c84d03e1ddbed3515bb8194698e9bf792b5878338992157f1cfcd1eb0",
+      "bytes": 14013
+    },
+    "LG4A3-H07-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V23-key.svg": {
+      "sha256": "2048cb4e8bef0cab0f95768a98b65d499889a4e3391ac68f49383ea221f18c39",
+      "bytes": 14016
+    },
+    "LG4A3-H07-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-H07-V24-key.svg": {
+      "sha256": "28435529b959b2a9c787be081fdfc5d1204b95ef981efce7917a656ef4aa5474",
+      "bytes": 14018
+    },
+    "LG4A3-M01-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V13-key.svg": {
+      "sha256": "4e21516b34046cb36bce2ee8309ac687ceebb1af809d5486ce3d1c81196f60b4",
+      "bytes": 14147
+    },
+    "LG4A3-M01-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V14-key.svg": {
+      "sha256": "c315dbe42941f671c7c3094f52b2a3c50df0d164cdc4d10074a206e819a9c3d8",
+      "bytes": 14145
+    },
+    "LG4A3-M01-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V15-key.svg": {
+      "sha256": "fbdb561fb63b4b2bab8f536a34b2dc9b2722bef5cbc98b47dbe9f40fa17dcf14",
+      "bytes": 14134
+    },
+    "LG4A3-M01-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V16-key.svg": {
+      "sha256": "ff5a64daf537a6ef49681d9c01f3f3906c7041f5c49f20990a0d2fdad65358f5",
+      "bytes": 14145
+    },
+    "LG4A3-M01-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V17-key.svg": {
+      "sha256": "1fd15dee329b06caa78c3ab72d0fae1433991ec3b5daeede6b8c87e674273eba",
+      "bytes": 14146
+    },
+    "LG4A3-M01-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V18-key.svg": {
+      "sha256": "3f25601c4d7ddc4145dffdeab2071c3b5807acb3c4f8281fb4091b50b71ec5f9",
+      "bytes": 14138
+    },
+    "LG4A3-M01-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V19-key.svg": {
+      "sha256": "d8582eb701c584755fbebf09e12cc885c865d6d3f32d8d19ab84daba6477f417",
+      "bytes": 14140
+    },
+    "LG4A3-M01-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V20-key.svg": {
+      "sha256": "f9a781bf0fa52cde9c0aba69b9540dc36e27534b6eb170b3076c3f5ab40a0797",
+      "bytes": 14144
+    },
+    "LG4A3-M01-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V21-key.svg": {
+      "sha256": "5f755040b839d49084d1f3dd2b4054a8c53dca3016f695e5f91d690863ec4b91",
+      "bytes": 14143
+    },
+    "LG4A3-M01-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V22-key.svg": {
+      "sha256": "e4f121e11c2c7a1d5e2072dbe80c8f0aa26f4b4359461a84263ee647f0261566",
+      "bytes": 14136
+    },
+    "LG4A3-M01-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V23-key.svg": {
+      "sha256": "603ed5e2bb8cbca68c10ff39b07257ab394295c1ff0872d9e87cfece97c5ff3c",
+      "bytes": 14143
+    },
+    "LG4A3-M01-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M01-V24-key.svg": {
+      "sha256": "aee7e8a66b772e5eeffd153af02c942d9ab567550dd4505bcadc6d295c489702",
+      "bytes": 14140
+    },
+    "LG4A3-M02-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V13-key.svg": {
+      "sha256": "32508f272d350805fa5b468530656a2a3b1ec3de5e05ea0d8127b806d1956656",
+      "bytes": 14011
+    },
+    "LG4A3-M02-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V14-key.svg": {
+      "sha256": "3efd9bbbe3638a8e7e6a2705adf00f4ca5b3a9562680aa9d601b1df13688efc0",
+      "bytes": 14013
+    },
+    "LG4A3-M02-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V15-key.svg": {
+      "sha256": "96049bc827e088bfa0ab74d3e5457c52806f027ae01f113dec596e34744c8f4a",
+      "bytes": 14022
+    },
+    "LG4A3-M02-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V16-key.svg": {
+      "sha256": "1bca12731e9b6d87aae1841be8c857cc5f1f75e5b44e383f57f57046b571e7ee",
+      "bytes": 14018
+    },
+    "LG4A3-M02-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V17-key.svg": {
+      "sha256": "c2585d4193bef7824288e39b441a7563e455da1e2ebb48b65aa7c809ceae28ad",
+      "bytes": 14021
+    },
+    "LG4A3-M02-V18-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V18-key.svg": {
+      "sha256": "0b4161ea7e7ecf4dca9f6788b8cc3aa8997d37149a659cbbcacdf93460cea6d0",
+      "bytes": 14018
+    },
+    "LG4A3-M02-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V19-key.svg": {
+      "sha256": "7f30e16664f29648786d5cd715db85fd6c1984a73527834c5b2a74eaae516275",
+      "bytes": 14011
+    },
+    "LG4A3-M02-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V20-key.svg": {
+      "sha256": "8fbb3967450139608a4b6e840ddbc7a1481f148f6a459518db6d41d333257627",
+      "bytes": 14013
+    },
+    "LG4A3-M02-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V21-key.svg": {
+      "sha256": "0e6d361599a1d777f3cae66533b28d4e08014b72ccce14ffa2aad0d7c6eed9c7",
+      "bytes": 14008
+    },
+    "LG4A3-M02-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V22-key.svg": {
+      "sha256": "36841b18bb7784a1f6984afe6602cbf8da217f3348d46835742529ef230a0426",
+      "bytes": 14004
+    },
+    "LG4A3-M02-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V23-key.svg": {
+      "sha256": "3d959b90540791122d6fa6f06d2cf9ab6087afbdf3403b59bf9768b0ba398093",
+      "bytes": 14013
+    },
+    "LG4A3-M02-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M02-V24-key.svg": {
+      "sha256": "5fcdf4a2f06d49323df5df96ff33da921944e573bd1e0c0f748e3e75e35a3f9f",
+      "bytes": 14019
+    },
+    "LG4A3-M03-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V13-key.svg": {
+      "sha256": "e225eb3c6a11310baf610d78c0f96fe4ca8e89c9325bcaace7cf4b5e188746cf",
+      "bytes": 14014
+    },
+    "LG4A3-M03-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V14-key.svg": {
+      "sha256": "ba0ec341ef9156ceb4c3be3a7e3d498c0487eb13d9e417b276f8eb10ab99ede3",
+      "bytes": 14018
+    },
+    "LG4A3-M03-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V15-key.svg": {
+      "sha256": "0ee7c1d0c53f272a106590a72e01089bc42c750a24040dca5c586caa2dc0556d",
+      "bytes": 14013
+    },
+    "LG4A3-M03-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V16-key.svg": {
+      "sha256": "c007b0616612fea13915f0f1a0c161671b30fe1ed5088b3945195fd87873be05",
+      "bytes": 14009
+    },
+    "LG4A3-M03-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V17-key.svg": {
+      "sha256": "d4c92651c02ec55e62b389084dbfabb6a109d4fcf870cf76639a23c977f231da",
+      "bytes": 14019
+    },
+    "LG4A3-M03-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V18-key.svg": {
+      "sha256": "2f3b318f03c677e975dd380ee5059d40e7319e44aff09e3f5f605a970f73c3c7",
+      "bytes": 14015
+    },
+    "LG4A3-M03-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V19-key.svg": {
+      "sha256": "2dd40c91f249e46453023e69f4f056ea2509e95a9eb6156f85b42f03de48c8c0",
+      "bytes": 14018
+    },
+    "LG4A3-M03-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V20-key.svg": {
+      "sha256": "e169c5fe1bd7b167beb337f54053278da42eedf22fb1621e2e64c5e1421dd372",
+      "bytes": 14016
+    },
+    "LG4A3-M03-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V21-key.svg": {
+      "sha256": "c90e92093b415285a7d6f297dc34769df69b453e210c0fb10c7afc5886addc75",
+      "bytes": 14017
+    },
+    "LG4A3-M03-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V22-key.svg": {
+      "sha256": "b9a992748777001add0659cf79fa377f0efddd114765e079796455b84fff100c",
+      "bytes": 14018
+    },
+    "LG4A3-M03-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V23-key.svg": {
+      "sha256": "32d9d60bd8e5beae439e44ecad2871176dc452064ed75d45f41295b3f1b6e7d7",
+      "bytes": 14015
+    },
+    "LG4A3-M03-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M03-V24-key.svg": {
+      "sha256": "bf6b42ec81d48d29fc1acdc227e703daa9b6f2b6486d01acb1b42fa6f0e5adb7",
+      "bytes": 14012
+    },
+    "LG4A3-M04-V13-blank.svg": {
+      "sha256": "d711fb424a79c1f102a0614cba2c483972a5c58a9f761541fa7888b85699a833",
+      "bytes": 20722
+    },
+    "LG4A3-M04-V13-key.svg": {
+      "sha256": "2162c661f9de3072279f22e63478863eb13055ee6a6c807533856ba4f3e471c5",
+      "bytes": 21718
+    },
+    "LG4A3-M04-V14-blank.svg": {
+      "sha256": "0df4f36c1d362ad3f884901424481459a37ad5ce5e3bd04c1504df57448886a3",
+      "bytes": 23638
+    },
+    "LG4A3-M04-V14-key.svg": {
+      "sha256": "c9f1f66f1f3a396c0a4de8f47f063eaa54aabacc1c7cd2fcc6cff67808657499",
+      "bytes": 24634
+    },
+    "LG4A3-M04-V15-blank.svg": {
+      "sha256": "959edc86dbc9ca643fda22266d950223d4a37e57b7c720f3c7f961c78c55652c",
+      "bytes": 23443
+    },
+    "LG4A3-M04-V15-key.svg": {
+      "sha256": "8ac7eec8af533f8a5add894db291cbb9e38b6f58e23818ef5355bf0494b98c5a",
+      "bytes": 24439
+    },
+    "LG4A3-M04-V16-blank.svg": {
+      "sha256": "cbcd6321a68bbf910474d2ac272f6c147bf815886b4d5f6fc00cfa5dd1be88b1",
+      "bytes": 22356
+    },
+    "LG4A3-M04-V16-key.svg": {
+      "sha256": "ad0bfbaa2e18f2cb3489ccb9b8c26e3457e0c8580cb3c3a147b063f22cc60448",
+      "bytes": 23352
+    },
+    "LG4A3-M04-V17-blank.svg": {
+      "sha256": "6c415c560220a76783addcc01b92d015b0e8179c6e9b8ee3edaca752f36cdef9",
+      "bytes": 24069
+    },
+    "LG4A3-M04-V17-key.svg": {
+      "sha256": "bc03446387969672c7dc1488785ae1247e9ae2d971be445bb35f54dcd85e946a",
+      "bytes": 25065
+    },
+    "LG4A3-M04-V18-blank.svg": {
+      "sha256": "8026cafd1c8dbc2af16c89a68901865ef5f2ef9e9c4e686776277dfc3bad6027",
+      "bytes": 21918
+    },
+    "LG4A3-M04-V18-key.svg": {
+      "sha256": "89b88566130c4c1be59875b593f365a46e91243ef08c6dc30bff4b3efd7ee07b",
+      "bytes": 22914
+    },
+    "LG4A3-M04-V19-blank.svg": {
+      "sha256": "c4ae3923074f776b765cc842f45e139bd0d3c393da124174acc799ce1c2d8f14",
+      "bytes": 20994
+    },
+    "LG4A3-M04-V19-key.svg": {
+      "sha256": "32b8a7a8d2c2f4630f5faf294b673b8619620708b6ce837431fa98a66f290729",
+      "bytes": 21988
+    },
+    "LG4A3-M04-V20-blank.svg": {
+      "sha256": "59097c6891f80fcdb6358136a1bca5f2e43badc5e2a851e9a913ff5d6fe9609f",
+      "bytes": 22022
+    },
+    "LG4A3-M04-V20-key.svg": {
+      "sha256": "b97a2e14bf4b61be84af49ae5e623b28120c09dfe60747b89798162538a19ef1",
+      "bytes": 23018
+    },
+    "LG4A3-M04-V21-blank.svg": {
+      "sha256": "2af1a707237b3da28cae0d402d629be81ca88d89e69bda1121a72c2b27c110a2",
+      "bytes": 22041
+    },
+    "LG4A3-M04-V21-key.svg": {
+      "sha256": "e0f76736f8827c94d86a99980ec44f0fb2a26ecb844476507f93a3103bfb04b6",
+      "bytes": 23035
+    },
+    "LG4A3-M04-V22-blank.svg": {
+      "sha256": "152716f1de77516fd34591b1f36965c788a128d1d4e751a87e05b79396265b78",
+      "bytes": 21639
+    },
+    "LG4A3-M04-V22-key.svg": {
+      "sha256": "f2d8d2ec483c53402edff0e9ef7be921db4080a58c38964b87e92465393184d5",
+      "bytes": 22635
+    },
+    "LG4A3-M04-V23-blank.svg": {
+      "sha256": "194cdb1c8c95a472d6fd5a9c5598e40e4778c21aa40b518900b762bb58161cf9",
+      "bytes": 21892
+    },
+    "LG4A3-M04-V23-key.svg": {
+      "sha256": "9f2f5de2687d2ffdb69bd9ca30704d6df19d5b0848d7cd36edfa2b21eacc9d3c",
+      "bytes": 22884
+    },
+    "LG4A3-M04-V24-blank.svg": {
+      "sha256": "34ce57be91400b53bdbbc812ca77fa5727dd557836096c3a13c5be66b1b67ac0",
+      "bytes": 23788
+    },
+    "LG4A3-M04-V24-key.svg": {
+      "sha256": "616ef5120127abc7bf8c3c8d3ded09551fc347878457b74cac72aa76a97f9685",
+      "bytes": 24782
+    },
+    "LG4A3-M05-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V13-key.svg": {
+      "sha256": "f604f7b16719f50b61af275b9fbebeb649e06c0a560ea73618865874d317b996",
+      "bytes": 14014
+    },
+    "LG4A3-M05-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V14-key.svg": {
+      "sha256": "c2133b46286bdd941b267da10c5248b00586900ad7255c39fb31754438e45a06",
+      "bytes": 14011
+    },
+    "LG4A3-M05-V15-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V15-key.svg": {
+      "sha256": "6843511fe0bbcbdda5babc528f0b5ce1b9bbde01570c331d31db0c369ec70680",
+      "bytes": 14015
+    },
+    "LG4A3-M05-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V16-key.svg": {
+      "sha256": "58b6c8135dc88fa97be118c70360161dfdab533dab5c6f3f345d923100083f99",
+      "bytes": 14018
+    },
+    "LG4A3-M05-V17-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V17-key.svg": {
+      "sha256": "7edd0c68181ae2f008f93e8d0c21e528e75d0ce46a9027cd0dffde1a3f7bd306",
+      "bytes": 14017
+    },
+    "LG4A3-M05-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V18-key.svg": {
+      "sha256": "e8a83e4909e2b727a4a25daba5ecd7b9ff3882220d0f7b04e9451bf569fb0a8c",
+      "bytes": 14016
+    },
+    "LG4A3-M05-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V19-key.svg": {
+      "sha256": "c374dcbe527a1acaa630e61aae87fb51f87d599c70bd682ef2ec027c91b51032",
+      "bytes": 14017
+    },
+    "LG4A3-M05-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V20-key.svg": {
+      "sha256": "5a2c60e46cf5901bfd39253d56119b97bc64eb72f12eae940d4968d140229f57",
+      "bytes": 14014
+    },
+    "LG4A3-M05-V21-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V21-key.svg": {
+      "sha256": "f349beded297f67fd4772a07dad1242ea412ac488b28337828a81678ee5af5a9",
+      "bytes": 14018
+    },
+    "LG4A3-M05-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V22-key.svg": {
+      "sha256": "907fd7c591be5528523befee6a530273d58646eb82fbc08690576ed93d6fe052",
+      "bytes": 14018
+    },
+    "LG4A3-M05-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V23-key.svg": {
+      "sha256": "7b0a320e5c9c352d2e91af22830c8dd78459ec9f72fbfd149695a2b97295164e",
+      "bytes": 14014
+    },
+    "LG4A3-M05-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M05-V24-key.svg": {
+      "sha256": "b80512fa9fa40d26fd5470850a617e0b09b1eed52b6e01cd476dd1215a712e9d",
+      "bytes": 14017
+    },
+    "LG4A3-M06-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V13-key.svg": {
+      "sha256": "ede025d264c7687d33e0a8a1bd1c3416b357aaca0d1a0d5b1c628b45468921b8",
+      "bytes": 14145
+    },
+    "LG4A3-M06-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V14-key.svg": {
+      "sha256": "2c9f8d0aebeceb06e670bec4700352b548393841cbb3c32b160eb8ec78b92576",
+      "bytes": 14152
+    },
+    "LG4A3-M06-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V15-key.svg": {
+      "sha256": "926fd484cd3b701a6a3ed48088cab4c6e13105ec49bf149918ad1efa9e739f45",
+      "bytes": 14142
+    },
+    "LG4A3-M06-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V16-key.svg": {
+      "sha256": "03dda41ee5dd6bdfdd58e5ea00f98c86202eea36b2b7bd58eaf8ceffc9105464",
+      "bytes": 14142
+    },
+    "LG4A3-M06-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V17-key.svg": {
+      "sha256": "2b889d95c22f73683b77e05c03e4696f1ce174e3d5e7a60b6dd43e02db5c45e1",
+      "bytes": 14151
+    },
+    "LG4A3-M06-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V18-key.svg": {
+      "sha256": "e15abacbcc712492b20e1f641d4a43a4c7debedd04fa72278f96986de9a62d43",
+      "bytes": 14143
+    },
+    "LG4A3-M06-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V19-key.svg": {
+      "sha256": "b824cdf3c71e1d873e108b941b00c0c383bf228c956073c80576e52ed667b843",
+      "bytes": 14152
+    },
+    "LG4A3-M06-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V20-key.svg": {
+      "sha256": "dbfd47fc906b9c235f06b75a8dcad2ecced782019a0955b18c0fc85369f40728",
+      "bytes": 14145
+    },
+    "LG4A3-M06-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V21-key.svg": {
+      "sha256": "28ccfd205eab83303aba20b5bc17ef18b30e4d0a64674afc3880daf9d470d26a",
+      "bytes": 14144
+    },
+    "LG4A3-M06-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V22-key.svg": {
+      "sha256": "07769533cdf7440a69684e32d1e30ac579e6cad8cfeeedf1a7398576c45c8c34",
+      "bytes": 14154
+    },
+    "LG4A3-M06-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V23-key.svg": {
+      "sha256": "22084207437b52a4f6be123219638b72d1d67ec494a8bd19d1be2350ec91f774",
+      "bytes": 14138
+    },
+    "LG4A3-M06-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-M06-V24-key.svg": {
+      "sha256": "910a3ae3784ecb24f94fb43f430ecd24f7209ef18f0d32a02f001861fe90bc7a",
+      "bytes": 14147
+    },
+    "LG4A3-M07-V13-blank.svg": {
+      "sha256": "fafe3292f55afcca24646b5482506c5fceb6ab3f8df20adaed2cc8b1384b4a41",
+      "bytes": 18307
+    },
+    "LG4A3-M07-V13-key.svg": {
+      "sha256": "03c63d5c769b9d72d587eab90f3c4d8da1dca4777225dd16824292b6fd7f81c3",
+      "bytes": 19303
+    },
+    "LG4A3-M07-V14-blank.svg": {
+      "sha256": "28b67c11155760fdf96b9165cbe723bff758a5e3cccddef59fca37ac7352566e",
+      "bytes": 20412
+    },
+    "LG4A3-M07-V14-key.svg": {
+      "sha256": "d88e96f52e53350319f17a0ebdbf0cacf23d528b15d14d76c766bb9213bbb61a",
+      "bytes": 21408
+    },
+    "LG4A3-M07-V15-blank.svg": {
+      "sha256": "34b0c80014174b89c3da3c74af7a72273299b7affe76608e0c929aee0ad1090d",
+      "bytes": 18900
+    },
+    "LG4A3-M07-V15-key.svg": {
+      "sha256": "155544cbe8a889a419d1ce8847963a4972d35335404d59e504da7d6b9d2ed4bd",
+      "bytes": 19896
+    },
+    "LG4A3-M07-V16-blank.svg": {
+      "sha256": "72a62ff3ac60e446f17181a36e2cd4024f39d3dc6b524a28349db92f3d88c556",
+      "bytes": 23716
+    },
+    "LG4A3-M07-V16-key.svg": {
+      "sha256": "b83a353c0e9c75f6019d6941810d0d302caa53316b2c9ebb60a7f4da434141c2",
+      "bytes": 24712
+    },
+    "LG4A3-M07-V17-blank.svg": {
+      "sha256": "fafe3292f55afcca24646b5482506c5fceb6ab3f8df20adaed2cc8b1384b4a41",
+      "bytes": 18307
+    },
+    "LG4A3-M07-V17-key.svg": {
+      "sha256": "4ea5e22985074c55610595e2f1f7731fac1d8feca7663466266d41cc9c50a08b",
+      "bytes": 19303
+    },
+    "LG4A3-M07-V18-blank.svg": {
+      "sha256": "50bc951af33ac12b93e96699674a824f92a557caaf28fc22ba8379848ff6d90d",
+      "bytes": 20257
+    },
+    "LG4A3-M07-V18-key.svg": {
+      "sha256": "da5cfd0f3526d5b153f032bb5ddf600db0c3813aa90f534994a583ecaacc3860",
+      "bytes": 21255
+    },
+    "LG4A3-M07-V19-blank.svg": {
+      "sha256": "fafe3292f55afcca24646b5482506c5fceb6ab3f8df20adaed2cc8b1384b4a41",
+      "bytes": 18307
+    },
+    "LG4A3-M07-V19-key.svg": {
+      "sha256": "8bfaec56838fbbf540d3b4285da6d0f4d8c87c8be8d95220253c1e49536a7b44",
+      "bytes": 19303
+    },
+    "LG4A3-M07-V20-blank.svg": {
+      "sha256": "5a023835e8ccac126563c64d8f00faa00e73c3485690f99e181eb3e90264b0a9",
+      "bytes": 23251
+    },
+    "LG4A3-M07-V20-key.svg": {
+      "sha256": "eb76022b7702091ada5a29ffe4b11b068e95700da04743adbd6f4ec89e9776d1",
+      "bytes": 24247
+    },
+    "LG4A3-M07-V21-blank.svg": {
+      "sha256": "5346f257b9d366d3f9e63aa9aaeac19838917566f9c7857d7566fc3c794fb7f5",
+      "bytes": 21160
+    },
+    "LG4A3-M07-V21-key.svg": {
+      "sha256": "a4b8649a1d5b762920336dc68ae6200eb25f622f3669f9740a59fe6dcd747293",
+      "bytes": 22156
+    },
+    "LG4A3-M07-V22-blank.svg": {
+      "sha256": "f6d0b4cb5cf0ccbc9c4f046cc7c0902d235a6c2e2fbbb72deccb0c97f6a4bae8",
+      "bytes": 18524
+    },
+    "LG4A3-M07-V22-key.svg": {
+      "sha256": "1ccdc33eb64765cfb0d86ef00cb4262e5f2732c450b01f31bd4710897f242e04",
+      "bytes": 19520
+    },
+    "LG4A3-M07-V23-blank.svg": {
+      "sha256": "2ab46308cb124aea2aa7d944f262aea8c1f36b8a05873d3b1eb04154b94bb5d6",
+      "bytes": 20501
+    },
+    "LG4A3-M07-V23-key.svg": {
+      "sha256": "18ecd8af5cfe506341304d327a5483dda019d31da3dbee15d320d698fac1565e",
+      "bytes": 21497
+    },
+    "LG4A3-M07-V24-blank.svg": {
+      "sha256": "74231c2a36a08d3ab9c416e308f17e1a4788f5c6ca49315a09120e3ade12f0b6",
+      "bytes": 21522
+    },
+    "LG4A3-M07-V24-key.svg": {
+      "sha256": "c5374eb628362ee6f402b5a28af765a0dbbfae5cde71aae47a82e2a492db39c0",
+      "bytes": 22518
+    },
+    "LG4A3-X01-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V13-key.svg": {
+      "sha256": "bc697ef0fcf90c00ae3639dd8841bd315f5173eea10e86f2c7712c7fbe08500c",
+      "bytes": 13895
+    },
+    "LG4A3-X01-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V14-key.svg": {
+      "sha256": "784197328250179b321ab2526d78ecdd1ed63f382729c7a1eea5c04463bf0830",
+      "bytes": 13897
+    },
+    "LG4A3-X01-V15-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V15-key.svg": {
+      "sha256": "85f39a6e5bed5abe6817a1df3e8529d6241ee74ec386a4910bd47e7d5acaaaa1",
+      "bytes": 13897
+    },
+    "LG4A3-X01-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V16-key.svg": {
+      "sha256": "3d4c4a17d707b7ba5def1f21a2e6e2ba908761a947fd714bfbb02e0bfe1e3077",
+      "bytes": 13887
+    },
+    "LG4A3-X01-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V17-key.svg": {
+      "sha256": "1b5860802ef95d4052204901aa3a152aceb614eaa5c796d47a1972e549ce6e26",
+      "bytes": 13895
+    },
+    "LG4A3-X01-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V18-key.svg": {
+      "sha256": "62449b0a01a554fe76e9d28b1b0bbeea5c6b60133a02e99b3a9f45349546412e",
+      "bytes": 13896
+    },
+    "LG4A3-X01-V19-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V19-key.svg": {
+      "sha256": "5ffd6510b62e7d24ed0a0ea26017d6e0ccd3ee28313532b7c9cb780fd8e838cc",
+      "bytes": 13893
+    },
+    "LG4A3-X01-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V20-key.svg": {
+      "sha256": "26f004097dcbc62affbcd36c852e81b8bc49f9793b20ccc455b77d6a2ddd7fe2",
+      "bytes": 13898
+    },
+    "LG4A3-X01-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V21-key.svg": {
+      "sha256": "c495f6d60461c515d1d90f1218be90ba915590d54997e168c5306f4be945da1d",
+      "bytes": 13894
+    },
+    "LG4A3-X01-V22-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V22-key.svg": {
+      "sha256": "76f3ccac5d68580b64d682cda31c14912147a687712d5a5fefe45d817f2bb300",
+      "bytes": 13897
+    },
+    "LG4A3-X01-V23-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V23-key.svg": {
+      "sha256": "13fbc2ee2d435d68d06e8cab7544926e1ce1bbee8395246c1e61d90a1d831007",
+      "bytes": 14623
+    },
+    "LG4A3-X01-V24-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X01-V24-key.svg": {
+      "sha256": "7e1b649a97ae25ec83acc1ed38d3c17e793b9dd03ba9387fc6028df249b6608e",
+      "bytes": 13894
+    },
+    "LG4A3-X02-V13-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V13-key.svg": {
+      "sha256": "bb25b83314a320046914a80ec8ac75aaedb94c7278be810d15cc699635f5a577",
+      "bytes": 14022
+    },
+    "LG4A3-X02-V14-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V14-key.svg": {
+      "sha256": "55fde340e02c1a10c96977fa0afc675fd85c4c6d082958ac861a22f89779b6b4",
+      "bytes": 14020
+    },
+    "LG4A3-X02-V15-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V15-key.svg": {
+      "sha256": "ccb3b5c9ce8a9f00bcf4e5bbc214bb4052c6d5871629d93dd0bd657357dfe06e",
+      "bytes": 14019
+    },
+    "LG4A3-X02-V16-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V16-key.svg": {
+      "sha256": "9a58634df976e93c77e998c01bd77487c567e80793ce65ff750243ed15078668",
+      "bytes": 14747
+    },
+    "LG4A3-X02-V17-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V17-key.svg": {
+      "sha256": "d634502265f0e00987e6d216fcba99b844ddf3ff8ca4117207c306809f9bfd47",
+      "bytes": 14020
+    },
+    "LG4A3-X02-V18-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V18-key.svg": {
+      "sha256": "9d6287deefbcdecbbddd2d4273509a86b76039d74e10a75138c348aef860eee7",
+      "bytes": 14017
+    },
+    "LG4A3-X02-V19-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V19-key.svg": {
+      "sha256": "424646786dc8d07ce25ae7855f1aae1dbd3a548e8a632e2dd4035e15a19d8766",
+      "bytes": 14020
+    },
+    "LG4A3-X02-V20-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V20-key.svg": {
+      "sha256": "87ca49e19fa5e67d0427a31e6fe7592b5a8df32d442bc1e4169177959cd33f65",
+      "bytes": 14020
+    },
+    "LG4A3-X02-V21-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V21-key.svg": {
+      "sha256": "e8c56b3efeb1b5aceb68316a58f1a21c6d22fbdfb6eff852c0f151511d7f38b1",
+      "bytes": 14019
+    },
+    "LG4A3-X02-V22-blank.svg": {
+      "sha256": "9ba7a53a85091a1f0bfb1f3e3a791de8f34785ce88e72fd22410f58d7c066572",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V22-key.svg": {
+      "sha256": "7c85442db76384d0aeb0575f9dee0b217592243b3f865367abb5ac5e860e054a",
+      "bytes": 14379
+    },
+    "LG4A3-X02-V23-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V23-key.svg": {
+      "sha256": "c52d9d5b085c7e47dee7845751c7621c9a71e356506fc9acd290ebf5dc52ea34",
+      "bytes": 14020
+    },
+    "LG4A3-X02-V24-blank.svg": {
+      "sha256": "af2d5c7e0b79ca50606bc21f64abf3def7d8aa31521abc4fe3cb04218cc1a354",
+      "bytes": 12274
+    },
+    "LG4A3-X02-V24-key.svg": {
+      "sha256": "71988a24c32c4d678f600a3773733022ef573c733b09790535826720b528aac6",
+      "bytes": 14021
+    },
+    "LG4A3-X03-V13-blank.svg": {
+      "sha256": "67eac9b531ef1478984c38661379a857eb1d6fb2c60eec2c4062b630ff6b3a3a",
+      "bytes": 21097
+    },
+    "LG4A3-X03-V13-key.svg": {
+      "sha256": "2146faedf9cb08a53a9fc35f993e9afd649e1b945911930a07e5b4b09767905d",
+      "bytes": 23015
+    },
+    "LG4A3-X03-V14-blank.svg": {
+      "sha256": "d884853006ff511f5c26a998b0008204b6d2a9c151cfb23be011c290e50a6497",
+      "bytes": 21293
+    },
+    "LG4A3-X03-V14-key.svg": {
+      "sha256": "8d50662e2fc67cc39af6973fcb7e383bf7874c83d51b634e96a2d0144a846eed",
+      "bytes": 23211
+    },
+    "LG4A3-X03-V15-blank.svg": {
+      "sha256": "7ad5bf6dfe0df0f6acbdae3b364546979b8a3b6ee4ea3b713e3742cd457296d5",
+      "bytes": 23431
+    },
+    "LG4A3-X03-V15-key.svg": {
+      "sha256": "228ca5b63ff89d6651d13c53dee8f468e8b1ee5574c8b23b45e8108f2ad97dc4",
+      "bytes": 25346
+    },
+    "LG4A3-X03-V16-blank.svg": {
+      "sha256": "8ec45594205792109e734109a81c869732c8101de51c83a1bebf5b1b18596100",
+      "bytes": 21093
+    },
+    "LG4A3-X03-V16-key.svg": {
+      "sha256": "6fee4388a073356f4ba4b8b812f9a19f78cf886ca4f61e4cc24056ec9ba07e60",
+      "bytes": 23001
+    },
+    "LG4A3-X03-V17-blank.svg": {
+      "sha256": "68fc46c49950dd9cf0fbc6f6db650093c30465ed37793648256044a8fa9d0db7",
+      "bytes": 21956
+    },
+    "LG4A3-X03-V17-key.svg": {
+      "sha256": "c7a258720dd20556f79e61f005cce602489617fc65d3f6bdee9c14759185f3d2",
+      "bytes": 23874
+    },
+    "LG4A3-X03-V18-blank.svg": {
+      "sha256": "93be7e728184b5b390e98d656d61a425cb183c4161206d3ba88b2613cf81863b",
+      "bytes": 21577
+    },
+    "LG4A3-X03-V18-key.svg": {
+      "sha256": "9972f40885a485749110743689c7840f15223b71c9200b9d977fd2ce327c83a5",
+      "bytes": 23488
+    },
+    "LG4A3-X03-V19-blank.svg": {
+      "sha256": "1ed81f88eacb3731411d15b4a83595485f955650271d073a00c11a6f669bd179",
+      "bytes": 22409
+    },
+    "LG4A3-X03-V19-key.svg": {
+      "sha256": "1ec4b648e532b32ace9a30e7464d7119c62fb49c065e9777554d2b949e723dc8",
+      "bytes": 24326
+    },
+    "LG4A3-X03-V20-blank.svg": {
+      "sha256": "93be7e728184b5b390e98d656d61a425cb183c4161206d3ba88b2613cf81863b",
+      "bytes": 21577
+    },
+    "LG4A3-X03-V20-key.svg": {
+      "sha256": "4d6b378f6f5cd8bf1d0809bcd55441b2b22030a97dbbaa8a54e89ad26903efc5",
+      "bytes": 23488
+    },
+    "LG4A3-X03-V21-blank.svg": {
+      "sha256": "e5bb499d30913469a71f54220c54282d429cac59aedb2fe7412fedd9cfa51f59",
+      "bytes": 22947
+    },
+    "LG4A3-X03-V21-key.svg": {
+      "sha256": "f3881e844d8c17e22bd6841fd02caa9c07eef38d7d76dac730b0e991a533f52a",
+      "bytes": 24871
+    },
+    "LG4A3-X03-V22-blank.svg": {
+      "sha256": "eac4a549b7ecb95e771add2fa03b15cd1c00c4cc062fbd61497632cda95498ee",
+      "bytes": 21092
+    },
+    "LG4A3-X03-V22-key.svg": {
+      "sha256": "100140580c4c0a0f03e1de3fe33fd8e156a17be35a4ab19650f84cd4d1d47444",
+      "bytes": 23012
+    },
+    "LG4A3-X03-V23-blank.svg": {
+      "sha256": "79041ccc6169dbbca5852b5e74c10e1748931d8e64a63bd33728fed9fc4172b4",
+      "bytes": 22970
+    },
+    "LG4A3-X03-V23-key.svg": {
+      "sha256": "9b1d6deb23f85a9d7befc429943c1ffc40023ef6a878ad43874f73518c7de3fb",
+      "bytes": 24896
+    },
+    "LG4A3-X03-V24-blank.svg": {
+      "sha256": "30c593f9d91dbc3b6aca6c92f947bc3c6eb3ed7524282248c7b8d7efa58b1904",
+      "bytes": 21088
+    },
+    "LG4A3-X03-V24-key.svg": {
+      "sha256": "51ca6f7af9d64d0f304b3280f8b4b8fe9c3dd90e1166c9bbed40daea8fcf1b28",
+      "bytes": 23006
+    }
+  }
+}

@@ -1,0 +1,4329 @@
+{
+  "renderer": "memories/Tools/MANIFEST.json -> Tools/graph_tool.py",
+  "renderer_version": "district-graph-tool/1.1-unified",
+  "standard": "make_standard_graph; exact original print weights and labels",
+  "context": "make_context_graph; finite-domain segment with filled endpoints",
+  "total": 1080,
+  "files": {
+    "LG4A3-P-EXP-01-V01-key.svg": {
+      "sha256": "26cd731df31055789e393b63b393aa466753658cf4579677dce03a8162367d78",
+      "bytes": 27194
+    },
+    "LG4A3-P-EXP-01-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V02-key.svg": {
+      "sha256": "d0ed719fe6465399070b43d8f67f121ebd650d0b96a2e6f18f64246b589d9fa1",
+      "bytes": 27202
+    },
+    "LG4A3-P-EXP-01-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V03-key.svg": {
+      "sha256": "5844f0c3f06c220da801fcc3d519656c3dfc2c1f14e8af58aa3918235a46f531",
+      "bytes": 27205
+    },
+    "LG4A3-P-EXP-01-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V04-key.svg": {
+      "sha256": "9f8b1e3200194bc806727f819efc01bd80760229f47c2380e7fa7621ebb5b5ae",
+      "bytes": 27198
+    },
+    "LG4A3-P-EXP-01-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V05-key.svg": {
+      "sha256": "f809df7315f9f814f977cd2fcee6ce79f58535c6dee9c524e676b49e30e78436",
+      "bytes": 27197
+    },
+    "LG4A3-P-EXP-01-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V06-key.svg": {
+      "sha256": "dba669d139ae4750e5f2a0ec0634cbeed1da15095b3f68244b72ed712fe8027f",
+      "bytes": 27200
+    },
+    "LG4A3-P-EXP-01-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V07-key.svg": {
+      "sha256": "30f3f4e02f3ec5b6fa941c9009e347d7a7f11aa2aa8dd22c898f7540c1d7ac33",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXP-01-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V08-key.svg": {
+      "sha256": "3bf7c46490ce5216515c38914077996902b9304a90e4eb4bb8c7dc51559ef3dd",
+      "bytes": 27194
+    },
+    "LG4A3-P-EXP-01-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V09-key.svg": {
+      "sha256": "38afc007191f2bdbc127f67885b7b7dafe8bd9717d4dac936d0cc6b479bc30b0",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXP-01-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V10-key.svg": {
+      "sha256": "bdc047ee06c13b9d3147f476d8599a15194ae7b52552a56684c9bd9d6c99e109",
+      "bytes": 27206
+    },
+    "LG4A3-P-EXP-01-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V11-key.svg": {
+      "sha256": "03e854e1737a065c634d630c3f2bb7b3cb5a3c5e061ac7c827eed2c9a7ec2a35",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXP-01-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V12-key.svg": {
+      "sha256": "5860f9b1b7fa7d9fd82f6f877b8b288408cb4788e12cdfe2f2364f4d91a022dd",
+      "bytes": 27200
+    },
+    "LG4A3-P-EXP-01-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V13-key.svg": {
+      "sha256": "fa665948c72604f4225a7c1a88b317789104777d4050b4c9c29f826e69ff144b",
+      "bytes": 27195
+    },
+    "LG4A3-P-EXP-01-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V14-key.svg": {
+      "sha256": "14f301185ec60631f6605d842341c28995c3acbb8e9726885fcedea00a2c5e8c",
+      "bytes": 27212
+    },
+    "LG4A3-P-EXP-01-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V15-key.svg": {
+      "sha256": "ffbc92bf42b65a10e895f3a58567ee0709d871274ef529f0383ebe4a2c4392b6",
+      "bytes": 27205
+    },
+    "LG4A3-P-EXP-01-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V16-key.svg": {
+      "sha256": "bef21ffe7e90317c01cb8cc5d7366340a68cb6ef9bd9f4e3837e2959077e3b89",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXP-01-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V17-key.svg": {
+      "sha256": "7d83587ced74c5b621e15e456b6adcd5260c74af1f1d76745310d567bdab5b53",
+      "bytes": 27208
+    },
+    "LG4A3-P-EXP-01-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V18-key.svg": {
+      "sha256": "8b6d4ffca762727f02e786ffca516a1c4d2af626545a9c5b230158e418ccac56",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXP-01-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V19-key.svg": {
+      "sha256": "50c9ea34f9f0129e618233bb04ed8285030ac461c776954f00f9868baa303f4d",
+      "bytes": 27568
+    },
+    "LG4A3-P-EXP-01-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-01-V20-key.svg": {
+      "sha256": "d0958bdfe6233724765071146809e736ed827519542f769e8bebd5c67087eaa5",
+      "bytes": 27203
+    },
+    "LG4A3-P-EXP-01-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V01-key.svg": {
+      "sha256": "97bb85c6b70e3ef37157e69dd49f1ebb05696d838ee892180b2f7bf2307cc350",
+      "bytes": 34476
+    },
+    "LG4A3-P-EXP-02-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V02-key.svg": {
+      "sha256": "51f3a3d9a7ce21dddc8166ea190ab33ccb8a56262a0f4d0d713556e6a7d79aa9",
+      "bytes": 34595
+    },
+    "LG4A3-P-EXP-02-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V03-key.svg": {
+      "sha256": "aa4303586dfa0c5dcaab79597258318ca40e6b292b051faea90e8eea973b39cb",
+      "bytes": 34483
+    },
+    "LG4A3-P-EXP-02-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V04-key.svg": {
+      "sha256": "b1507c55e6329a0725861376524ae4502d2b9cf6d2361beec05cc12c38e406e0",
+      "bytes": 34477
+    },
+    "LG4A3-P-EXP-02-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V05-key.svg": {
+      "sha256": "f4df8cecbec19a9f4f988263afa2d7e2816882dddb467c0edd0c2d08ea220ee3",
+      "bytes": 34472
+    },
+    "LG4A3-P-EXP-02-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V06-key.svg": {
+      "sha256": "7c68e7ce9159b50fd4916a82d4aeff08d4cc1f4b6255cfbdecba0f3fafc73855",
+      "bytes": 34482
+    },
+    "LG4A3-P-EXP-02-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V07-key.svg": {
+      "sha256": "8303916e1afec554cc7c8d94d3f5c3de32e029f5583df6bd10cf526709b3faaa",
+      "bytes": 34842
+    },
+    "LG4A3-P-EXP-02-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V08-key.svg": {
+      "sha256": "74208307d04fe5bef71d06aa9cfc7ee33c7c54806262e55d8dd2af080674df01",
+      "bytes": 34468
+    },
+    "LG4A3-P-EXP-02-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V09-key.svg": {
+      "sha256": "be8950f182585a3f317da32e62219d22d262d9cf6bb4daa239da20335c5fe41a",
+      "bytes": 34608
+    },
+    "LG4A3-P-EXP-02-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V10-key.svg": {
+      "sha256": "24ffd39b894be28b895d866828d30751fddb8f33de4d54a8fe94be2b61d33a99",
+      "bytes": 34468
+    },
+    "LG4A3-P-EXP-02-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V11-key.svg": {
+      "sha256": "7a726398f4548b3c84ce0e029407970465b7ec57c9cc71d5d59c6094e3bb76fb",
+      "bytes": 34467
+    },
+    "LG4A3-P-EXP-02-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V12-key.svg": {
+      "sha256": "2af5b7d1856163c569ab5233bc4de084f6f89766657b6dcfa90ff0a0621a1910",
+      "bytes": 34470
+    },
+    "LG4A3-P-EXP-02-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V13-key.svg": {
+      "sha256": "5cac2fa6566c2e3ec9afb2f7bb2c9cf802d7bcd2f6cc9d4dfbcfc77732ef322d",
+      "bytes": 34474
+    },
+    "LG4A3-P-EXP-02-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V14-key.svg": {
+      "sha256": "4345e37358edd8d7f62b78dc58c2e33aa5320d775d02d5962a8fc1c3e065fb9e",
+      "bytes": 34477
+    },
+    "LG4A3-P-EXP-02-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V15-key.svg": {
+      "sha256": "9bd6a048b5b7b910eddd144972462e5884c8c56f445041e5caba26c4fb75bd3d",
+      "bytes": 34601
+    },
+    "LG4A3-P-EXP-02-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V16-key.svg": {
+      "sha256": "9cc293e17d72a35f1b55178a22426c24e260c0329b6b54a51eaf8e2ba9dfc287",
+      "bytes": 35568
+    },
+    "LG4A3-P-EXP-02-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V17-key.svg": {
+      "sha256": "7ff3c2ad4b833b918d55fd3e9935d252f1291b8cb5866e81a7b293d8453137a8",
+      "bytes": 34482
+    },
+    "LG4A3-P-EXP-02-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V18-key.svg": {
+      "sha256": "49ed9ee8693549a97b8f2845b7a99f0763b6531f7193edcb31c944de04353d34",
+      "bytes": 34468
+    },
+    "LG4A3-P-EXP-02-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V19-key.svg": {
+      "sha256": "4b6b08f2b9147bf4635b8fd3cff7bf4c80eebf234d06a0efa8b2324d6699f2a4",
+      "bytes": 34469
+    },
+    "LG4A3-P-EXP-02-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-02-V20-key.svg": {
+      "sha256": "72ce239f1e343e607d68151df8889a6d26b85f95120e44d175238b6b0a988486",
+      "bytes": 34481
+    },
+    "LG4A3-P-EXP-02-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V01-key.svg": {
+      "sha256": "dec8c885670e93e7e3e7c26c00a736d936aa9bb9bf7cf252dbcf5571868800fc",
+      "bytes": 27681
+    },
+    "LG4A3-P-EXP-03-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V02-key.svg": {
+      "sha256": "aacc55e952100cf26b313efb8f9246c98023595724ade13cd3c1023a66a4d23a",
+      "bytes": 27689
+    },
+    "LG4A3-P-EXP-03-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V03-key.svg": {
+      "sha256": "1e3025da9ad1287ed361787ecdf9c34125aa6f777df6e0388086fcf6e8c5f2fc",
+      "bytes": 27700
+    },
+    "LG4A3-P-EXP-03-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V04-key.svg": {
+      "sha256": "ab87f20798b23c8af0542e98e98bc9349de88cfb03e2c9809e684eba7d032686",
+      "bytes": 27701
+    },
+    "LG4A3-P-EXP-03-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V05-key.svg": {
+      "sha256": "db2f083b87d3f4eebaf585069503b485ddaa721e5572518928bb3140508d4797",
+      "bytes": 27681
+    },
+    "LG4A3-P-EXP-03-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V06-key.svg": {
+      "sha256": "687ec94466c04becb5b01da18389c7d067e185f808e7ad74544c3737785fd5f7",
+      "bytes": 27701
+    },
+    "LG4A3-P-EXP-03-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V07-key.svg": {
+      "sha256": "2e292282061274cbc566b7a4476c5bde83bf8674b105e93646a58edff82a47df",
+      "bytes": 28062
+    },
+    "LG4A3-P-EXP-03-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V08-key.svg": {
+      "sha256": "ad10006111a4492328813f3545c7f0940fa27d3999bb0c7ef5cfb4eaf506486c",
+      "bytes": 27703
+    },
+    "LG4A3-P-EXP-03-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V09-key.svg": {
+      "sha256": "6d29306a333b979f52e7513e0ef10fbeeaf5f98fdc0d05f255a6e552f761a643",
+      "bytes": 27701
+    },
+    "LG4A3-P-EXP-03-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V10-key.svg": {
+      "sha256": "0402176d46e00d3c3672f71703dd116b7c94f107ba2919a4c63d4fc177cc0745",
+      "bytes": 27704
+    },
+    "LG4A3-P-EXP-03-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V11-key.svg": {
+      "sha256": "0c46509f456a7df14277b8bf852c61590e25a7acd970169b163e7fad68d76585",
+      "bytes": 27702
+    },
+    "LG4A3-P-EXP-03-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V12-key.svg": {
+      "sha256": "33ea9eae122bdeee660fcc3d64064bbbb8eb1e1a791a490e1b2d5e6817a3b7b1",
+      "bytes": 27702
+    },
+    "LG4A3-P-EXP-03-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V13-key.svg": {
+      "sha256": "59cbab8814fa10b457d0ba232f5f339b2fbe31c7d932501097e286f8cfede370",
+      "bytes": 27700
+    },
+    "LG4A3-P-EXP-03-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V14-key.svg": {
+      "sha256": "364b4f313d12814d2bc8410e506667b3fb6db6728bd822ac214a59866438bb78",
+      "bytes": 27708
+    },
+    "LG4A3-P-EXP-03-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V15-key.svg": {
+      "sha256": "710b7100cd489deaaba48da04da5eac71c9aee416a1095c46391bbb34bdf9ac5",
+      "bytes": 27708
+    },
+    "LG4A3-P-EXP-03-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V16-key.svg": {
+      "sha256": "997ecde9597748f2096d70c49723a9733a9eaf36986c9900dbec22aa406c8524",
+      "bytes": 27700
+    },
+    "LG4A3-P-EXP-03-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V17-key.svg": {
+      "sha256": "d9b17095cd83c636f5bc9bade9ad82851f847b404eb11af83da6557801d3c57b",
+      "bytes": 27701
+    },
+    "LG4A3-P-EXP-03-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V18-key.svg": {
+      "sha256": "e4564fbb1e8368d67f9a6b9560d844c336ecc08a1afe0ccd1652539b9eac0440",
+      "bytes": 28082
+    },
+    "LG4A3-P-EXP-03-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V19-key.svg": {
+      "sha256": "daf71ca8e5c66a0d77c4e65295bc582992b01fb55a2f8d6e3443806fe72b698b",
+      "bytes": 27681
+    },
+    "LG4A3-P-EXP-03-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXP-03-V20-key.svg": {
+      "sha256": "45e2cd854e34e0513253051eca90b0d0fabd1b122c26ada9c501eaa4dcdfeee5",
+      "bytes": 27704
+    },
+    "LG4A3-P-EXP-03-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V01-key.svg": {
+      "sha256": "c45070d7ed06e775152140dd382d2d95993a1f647e209a011f739ae0dde80da1",
+      "bytes": 27201
+    },
+    "LG4A3-P-EXT-01-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V02-key.svg": {
+      "sha256": "0695171ec186b6a43d5527acca8a2c2ab76eba22a5859cb204e0bc5a778b48d7",
+      "bytes": 27103
+    },
+    "LG4A3-P-EXT-01-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V03-key.svg": {
+      "sha256": "9642b3b1cbec1695cf334d13289e4896f9f3d80ee0137e762b6d1e555ecacc8a",
+      "bytes": 27199
+    },
+    "LG4A3-P-EXT-01-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V04-key.svg": {
+      "sha256": "db20b6c2eb33daf26d84d1004d8a0e1837f8a944842785140ee812efb59ffafc",
+      "bytes": 27199
+    },
+    "LG4A3-P-EXT-01-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V05-key.svg": {
+      "sha256": "6b194dae874796ce3b3a50defdf8f908eb91d738fdd5c37d19f68a64f734ec7e",
+      "bytes": 27202
+    },
+    "LG4A3-P-EXT-01-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V06-key.svg": {
+      "sha256": "0c4718acdc05c710430139354c26152516ac8b64daf99d31790e870a4aa68661",
+      "bytes": 27194
+    },
+    "LG4A3-P-EXT-01-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V07-key.svg": {
+      "sha256": "339ad9971a040fc7c3f9e4a019d25f1729766af985f57932c84193df0921b399",
+      "bytes": 27202
+    },
+    "LG4A3-P-EXT-01-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V08-key.svg": {
+      "sha256": "9bd7d76ba2f638a8f1576683e0938df1554a3d45f1f9f3ab65c55009b2e2f381",
+      "bytes": 27204
+    },
+    "LG4A3-P-EXT-01-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V09-key.svg": {
+      "sha256": "c4ba657135aeb144b5121b3a56cfec0df82c3eaebfd9fbf590ff4ec26f42dd47",
+      "bytes": 27199
+    },
+    "LG4A3-P-EXT-01-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V10-key.svg": {
+      "sha256": "f15b3802b07b5ca05ad3e8122f3ce84eb18258398ba7bb339c9484b5e3f23f3d",
+      "bytes": 27187
+    },
+    "LG4A3-P-EXT-01-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V11-key.svg": {
+      "sha256": "f940a8b9b1e4be4bd382eb84c914fdaa04b7d39dc3eac9c100fe6c1a4e491b2e",
+      "bytes": 27195
+    },
+    "LG4A3-P-EXT-01-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V12-key.svg": {
+      "sha256": "0ec971401c926aedabf9e0bf3464edb8d69215ae04ea36e03aae4337f5baf421",
+      "bytes": 27191
+    },
+    "LG4A3-P-EXT-01-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V13-key.svg": {
+      "sha256": "b0e5f97edc4f804193721fbcdfe7fcc929df5567b0409408a2179cd3a0a66905",
+      "bytes": 27556
+    },
+    "LG4A3-P-EXT-01-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V14-key.svg": {
+      "sha256": "c78df712b3a9eef34e1990155a01bef19797f9cb9e0aa53b9dea35a8741435be",
+      "bytes": 27207
+    },
+    "LG4A3-P-EXT-01-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V15-key.svg": {
+      "sha256": "a3b196e4f0b93537aaa872f792703f9eba5fc52face06d12f70d2749d66be9fb",
+      "bytes": 27190
+    },
+    "LG4A3-P-EXT-01-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V16-key.svg": {
+      "sha256": "74554b5a511f5995e0adca2249b12b2deeb9bb52111f36435832667ed3c5ed3f",
+      "bytes": 27202
+    },
+    "LG4A3-P-EXT-01-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V17-key.svg": {
+      "sha256": "49c0f9ae4ac25f82094b0fba3e1ead7fab8f81701afb52bfa913cc6212683b3b",
+      "bytes": 27199
+    },
+    "LG4A3-P-EXT-01-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V18-key.svg": {
+      "sha256": "f2de0940c7a012166c5e69604d096dec2606759c28dc7e872a0334ee0c331956",
+      "bytes": 27208
+    },
+    "LG4A3-P-EXT-01-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V19-key.svg": {
+      "sha256": "578fe7c6ef0630a38bf3f43796e06c1a6465c4850257d4bcf9a94c59aa85e9d7",
+      "bytes": 27201
+    },
+    "LG4A3-P-EXT-01-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-01-V20-key.svg": {
+      "sha256": "a1985384232a11b8c8f32397e21ff092f783c4dfc3c56589452a0db12ccf969b",
+      "bytes": 27192
+    },
+    "LG4A3-P-EXT-01-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V01-key.svg": {
+      "sha256": "8dcfcd35f24f18f6bdfe642666a6d066b6886a34929fab3b69cbdf497afda0f7",
+      "bytes": 27202
+    },
+    "LG4A3-P-EXT-02-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V02-key.svg": {
+      "sha256": "b4816e8071e8498e3fdb20600435c0f8295999234738cec632a23be6bea603d7",
+      "bytes": 27207
+    },
+    "LG4A3-P-EXT-02-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V03-key.svg": {
+      "sha256": "ea8762d22322cded17ff044a2cba1290894c1dd01d473ec038562750e412ad51",
+      "bytes": 27198
+    },
+    "LG4A3-P-EXT-02-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V04-key.svg": {
+      "sha256": "132e344178deba7feecfa407379b9f128232022a590ca1caf7c9a7fb6093a5f5",
+      "bytes": 27187
+    },
+    "LG4A3-P-EXT-02-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V05-key.svg": {
+      "sha256": "e235269178a37d518b9dca6c0c350df9ccdac915d54bb90d001bf0b6884dc336",
+      "bytes": 27189
+    },
+    "LG4A3-P-EXT-02-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V06-key.svg": {
+      "sha256": "d591b80a2eacd063cd440ad267da8cf04cd96d71577cb0b8c184520789a35acf",
+      "bytes": 27200
+    },
+    "LG4A3-P-EXT-02-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V07-key.svg": {
+      "sha256": "00033239b45ae6b2ec05c4634d25ad82b64f364bc80dd3ed384d347887286d03",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXT-02-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V08-key.svg": {
+      "sha256": "f041fcf4ffb54e6503f74148fb54f7b234db8a63897f713d7a374fc87831f9a0",
+      "bytes": 27201
+    },
+    "LG4A3-P-EXT-02-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V09-key.svg": {
+      "sha256": "abf63d1a95db88550f961fa03f042d82a5d654ab71bee7ce85d322c6c9324691",
+      "bytes": 27204
+    },
+    "LG4A3-P-EXT-02-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V10-key.svg": {
+      "sha256": "c5f2b56408337c0bea1e08f03089a9e5fd0258d05afe8773188045f53ddcc80c",
+      "bytes": 27195
+    },
+    "LG4A3-P-EXT-02-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V11-key.svg": {
+      "sha256": "8e51d8283c21d4c907a49f84d5a025b4cbb513c8c29aa40a6cb7cd95434f0971",
+      "bytes": 27193
+    },
+    "LG4A3-P-EXT-02-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V12-key.svg": {
+      "sha256": "650bd9016d29af0c6cba1f8ce476d1895af3c397d9adc93d456624a307c7f591",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXT-02-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V13-key.svg": {
+      "sha256": "cde2a045f8d5e5b74f71aeeb9318897887cbff5063520a6d260b12a235b6782c",
+      "bytes": 27195
+    },
+    "LG4A3-P-EXT-02-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V14-key.svg": {
+      "sha256": "a77dab18270e0b6e5db3276b1cc8dd046443043fc2dabed2344a91ea1b9f8e9b",
+      "bytes": 27197
+    },
+    "LG4A3-P-EXT-02-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V15-key.svg": {
+      "sha256": "585d8d1cc428feadcb64c58b8e0ba19d337a555505c27d99d88b285284cf2986",
+      "bytes": 27190
+    },
+    "LG4A3-P-EXT-02-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V16-key.svg": {
+      "sha256": "af38e861e3b90e6519f17e8ef2598b14f0e979f92b1f34bff8d01fc83b52d4fc",
+      "bytes": 27188
+    },
+    "LG4A3-P-EXT-02-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V17-key.svg": {
+      "sha256": "852c99a40276e6acd444c9543c011493b061dc5d10dce604b4603e21fa2dd2f6",
+      "bytes": 27200
+    },
+    "LG4A3-P-EXT-02-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V18-key.svg": {
+      "sha256": "a02e8b5ca88f34334e85d408e62aefb4756b14f6527bc6dedb1eb8d5a17903f5",
+      "bytes": 27196
+    },
+    "LG4A3-P-EXT-02-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V19-key.svg": {
+      "sha256": "016d51eed438ebc8fbb6423f0d6dfdffe010223f32b32cff7be2f75b526368b8",
+      "bytes": 27197
+    },
+    "LG4A3-P-EXT-02-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-02-V20-key.svg": {
+      "sha256": "75c5e423cca4c645bee80b1dbe9fd3620fb435aa6c2f9d31274337bd1fc9ec4b",
+      "bytes": 27195
+    },
+    "LG4A3-P-EXT-02-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V01-key.svg": {
+      "sha256": "95060bf28591b5af301a753103847b39a3aee0f1ccb793011cdcbffcf286ef31",
+      "bytes": 27303
+    },
+    "LG4A3-P-EXT-03-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V02-key.svg": {
+      "sha256": "c5dea283c6c7cfafd82d3e750a757cce3a3da2727da2cf6286fd2585365d7e06",
+      "bytes": 27308
+    },
+    "LG4A3-P-EXT-03-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V03-key.svg": {
+      "sha256": "bf02ca50e809a547b0fc0a420df7bb1a87eb99c2591af248d83d788420344c41",
+      "bytes": 27306
+    },
+    "LG4A3-P-EXT-03-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V04-key.svg": {
+      "sha256": "0b5cd91172d6eafa42126130b4388f8d1b34f8d29ffe4985beaddf746369d74b",
+      "bytes": 27663
+    },
+    "LG4A3-P-EXT-03-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V05-key.svg": {
+      "sha256": "82b25b466db72fecebc9943fdfe579b5ff114709f1511d9f52859c6fab16032b",
+      "bytes": 27304
+    },
+    "LG4A3-P-EXT-03-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V06-key.svg": {
+      "sha256": "a76b080882e0714c35fbfb549121e516a8215f8b8b1af66680e0ae490eceb745",
+      "bytes": 27297
+    },
+    "LG4A3-P-EXT-03-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V07-key.svg": {
+      "sha256": "6dadd7a8c828240576a3162a4c2be3b66133d37e603e269c62e33a986f47fa49",
+      "bytes": 27297
+    },
+    "LG4A3-P-EXT-03-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V08-key.svg": {
+      "sha256": "d90207001bf8d7d0a07ea2bf36a5f1264a2b4a9a6def03375e37845f7af0bf24",
+      "bytes": 27302
+    },
+    "LG4A3-P-EXT-03-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V09-key.svg": {
+      "sha256": "c433a2c09f1a86ea97cbf3d45031941a3abecd630a8c98856f7faf518552f65f",
+      "bytes": 27307
+    },
+    "LG4A3-P-EXT-03-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V10-key.svg": {
+      "sha256": "3450e00b8b3989f9962b1b48bed2c6cca7daaca453cb8396180aff04d156436e",
+      "bytes": 27314
+    },
+    "LG4A3-P-EXT-03-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V11-key.svg": {
+      "sha256": "f98f077adb43ddabaa768d7b12d5742475c80ce406309ca29c3c032cbe368168",
+      "bytes": 27297
+    },
+    "LG4A3-P-EXT-03-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V12-key.svg": {
+      "sha256": "b17801e42bbc13b1f3a787fb6154ea97883327efbb648e45a33ed2e3595c7045",
+      "bytes": 27680
+    },
+    "LG4A3-P-EXT-03-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V13-key.svg": {
+      "sha256": "4f7cc5c3f32088161bf19deb2cd1230eb16c9fa9142fec6e82439a59fadcbfac",
+      "bytes": 27298
+    },
+    "LG4A3-P-EXT-03-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V14-key.svg": {
+      "sha256": "bef6420fbbb7094211eb5e18939d1e102013ae916433b1d012015c2ef78110d6",
+      "bytes": 27305
+    },
+    "LG4A3-P-EXT-03-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V15-key.svg": {
+      "sha256": "47ca3aa96f96ca6d931d47b66d885f7692dbbdca36a3f1a876a8d14b2c978c1c",
+      "bytes": 27307
+    },
+    "LG4A3-P-EXT-03-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V16-key.svg": {
+      "sha256": "41995c92d5a125974b64966fc90638d50a1ed0ff378e35d8c0cc2f54f9668861",
+      "bytes": 27301
+    },
+    "LG4A3-P-EXT-03-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V17-key.svg": {
+      "sha256": "9c320474fc309c3f8ad693335733e6f48d4418d8d68eff44635ae34b0c3416a1",
+      "bytes": 27299
+    },
+    "LG4A3-P-EXT-03-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V18-key.svg": {
+      "sha256": "210a03292c125ef476180fa419dd205a3157ffa74de054e9fa8b370a3f358213",
+      "bytes": 27311
+    },
+    "LG4A3-P-EXT-03-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V19-key.svg": {
+      "sha256": "fb1685fb49605b9f4feb6ff5f214c6aa27f31f8226c37d0156f66b1c95253725",
+      "bytes": 27308
+    },
+    "LG4A3-P-EXT-03-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-EXT-03-V20-key.svg": {
+      "sha256": "f82bf0db2f4c14c07b3de2ae27cf2fcf230ceba80c77d9701ea14f43ddaaeb22",
+      "bytes": 27303
+    },
+    "LG4A3-P-EXT-03-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V01-key.svg": {
+      "sha256": "9193cf5f67a7ffc18edb1bdcd65d84babb2707aa65f94651df8fa169f400cb18",
+      "bytes": 27312
+    },
+    "LG4A3-P-L1-01-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V02-key.svg": {
+      "sha256": "38477c8610a03736768e1a52410dcbea66982d52d62e0cfe670c473beefe1759",
+      "bytes": 27315
+    },
+    "LG4A3-P-L1-01-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V03-key.svg": {
+      "sha256": "b406e4a5fcb59f30ccbd90806e89211301b877dd6a38d9d96be8d5bbddec758b",
+      "bytes": 27313
+    },
+    "LG4A3-P-L1-01-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V04-key.svg": {
+      "sha256": "0cd5f437b6e73c288515037396e43f17473b783a9b49a5234b1f864d6dc47e81",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-01-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V05-key.svg": {
+      "sha256": "e26c34f27d0bf78ca0357f352fc016843d5c6db925598b5f560968f94fcae01c",
+      "bytes": 27307
+    },
+    "LG4A3-P-L1-01-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V06-key.svg": {
+      "sha256": "1fdc7e699098dfe462283ada05c44d65d3422ad7104e60286a2bc1089e0a326b",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-01-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V07-key.svg": {
+      "sha256": "9b608ffb520ee99ed85c6ff93ed8081d0df9d03535cf7ae25a8e9d70c6404998",
+      "bytes": 27682
+    },
+    "LG4A3-P-L1-01-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V08-key.svg": {
+      "sha256": "17418e238d0f1fadbfb2e4338d420f6a6e13db2d14c13dd048a85b77c5752265",
+      "bytes": 27313
+    },
+    "LG4A3-P-L1-01-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V09-key.svg": {
+      "sha256": "4043cd9934fe04230ef4df3c1f9afa9287198e692650b07eca39d51ae9267370",
+      "bytes": 27301
+    },
+    "LG4A3-P-L1-01-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V10-key.svg": {
+      "sha256": "58130af21bf42e2582b680136984aea58b9f76fad29738b7ed311fef145c48ea",
+      "bytes": 27313
+    },
+    "LG4A3-P-L1-01-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V11-key.svg": {
+      "sha256": "bfe9ef03a78b3deb055a21af24e4cfa9aa81c1d1bc485b480b1c18d82c5855d4",
+      "bytes": 27312
+    },
+    "LG4A3-P-L1-01-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V12-key.svg": {
+      "sha256": "506ef8394cba2221adc0936bf9c8a2bfeda79025bc84c1178f7c20a67910469e",
+      "bytes": 27309
+    },
+    "LG4A3-P-L1-01-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V13-key.svg": {
+      "sha256": "f468b57138c9a41c3a91d024c03c55c5a340ee0faf25d7f0fd9b6cccb4c19482",
+      "bytes": 27303
+    },
+    "LG4A3-P-L1-01-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V14-key.svg": {
+      "sha256": "3b44310357224d524a66058cf7db7e19daa01a76d2ef347f4d15dc5b9db56305",
+      "bytes": 27306
+    },
+    "LG4A3-P-L1-01-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V15-key.svg": {
+      "sha256": "e9057404a8ca9d31a464d7acaa5f622aadffabda92e44e4d6d9c5b9225358594",
+      "bytes": 27315
+    },
+    "LG4A3-P-L1-01-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V16-key.svg": {
+      "sha256": "1cf1f6874edbe83aea8041ee175210909122cdd25ea0632c97c24b0709cfe087",
+      "bytes": 27307
+    },
+    "LG4A3-P-L1-01-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V17-key.svg": {
+      "sha256": "9b77b0d6779f29a79add29931ba6b4b4d664936321b4402dcd142e41cd8b9384",
+      "bytes": 27310
+    },
+    "LG4A3-P-L1-01-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V18-key.svg": {
+      "sha256": "1c70a2c09d5fe5781130438529ae9c545f9467850e255450cfeae0705c5b74e2",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-01-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V19-key.svg": {
+      "sha256": "8e569a104b74066afe9d0ab34d16a8b6a8e24b2059d095dee76dd1104574beff",
+      "bytes": 27313
+    },
+    "LG4A3-P-L1-01-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-01-V20-key.svg": {
+      "sha256": "140fd178ae6aa4b21c5a9b3709acd79c855803d7103f0c8e15c8de7f5f550f2e",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-01-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V01-key.svg": {
+      "sha256": "bf92b72f55c63798899625753e7f154b31ff43334280e0c6d8aec483c6fb7609",
+      "bytes": 27202
+    },
+    "LG4A3-P-L1-02-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V02-key.svg": {
+      "sha256": "afc80fccba8d0ce66a0f084192da08045b3a2618dc0a5fbf12d263edc6a143e2",
+      "bytes": 27198
+    },
+    "LG4A3-P-L1-02-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V03-key.svg": {
+      "sha256": "1abc5b9440920558af3787ce238ae2bfab88f39c013887e8c4d20896a5145eae",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-02-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V04-key.svg": {
+      "sha256": "9ffab1b0d1e500d52819aa90104f5b6f9b0d0fcf13e4d6d460c706358494554d",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-02-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V05-key.svg": {
+      "sha256": "5ec304351be4fdf8428ef4a3f2ba1c5d9445d3a7476b4e8135d784ff40fc6f01",
+      "bytes": 27200
+    },
+    "LG4A3-P-L1-02-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V06-key.svg": {
+      "sha256": "fa564afe885e50c8e8243bec7d805ab65a4b185a646a76f805654392abe0cd5d",
+      "bytes": 27194
+    },
+    "LG4A3-P-L1-02-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V07-key.svg": {
+      "sha256": "6d21b75387add457b24f110c5792ff295e5f5a82dbf1a8b0299dc95b7793cd9e",
+      "bytes": 27201
+    },
+    "LG4A3-P-L1-02-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V08-key.svg": {
+      "sha256": "f4fc76c1c045a22c2b9b4f6e6eb98b814dd703dd8eda663391fb45bc53b6e17c",
+      "bytes": 27206
+    },
+    "LG4A3-P-L1-02-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V09-key.svg": {
+      "sha256": "1f1fb8b6a63bd86744baee9fd8c0461c4c8eb8d92fd89c5fe076455885c8e923",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-02-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V10-key.svg": {
+      "sha256": "15cd6259896b0b8cb2d389480102024ed524d6750d2e30acf62ddbeb0585caef",
+      "bytes": 27207
+    },
+    "LG4A3-P-L1-02-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V11-key.svg": {
+      "sha256": "aca765926fdf6eb792a8c18ed5b0cc1ab45390c8fecbabb13c38cf7fe0edd8c8",
+      "bytes": 27200
+    },
+    "LG4A3-P-L1-02-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V12-key.svg": {
+      "sha256": "c5464a233e43aec60e6b4a42a38a45850a64f2239c9484f3fc95e5f5f50a855a",
+      "bytes": 27198
+    },
+    "LG4A3-P-L1-02-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V13-key.svg": {
+      "sha256": "738eefcaaf63570018157891f8a743f62cae3bd005a021b6237e7a3f5ec70be8",
+      "bytes": 27559
+    },
+    "LG4A3-P-L1-02-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V14-key.svg": {
+      "sha256": "c8cac8a42ad91c50feb6e4596e4067267a5858bee10cb4e0d65845b7127c753a",
+      "bytes": 27200
+    },
+    "LG4A3-P-L1-02-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V15-key.svg": {
+      "sha256": "a7282477a6c29695e7c48184f676a79b90bbdf82ea72f170d54707f7b23ffcf2",
+      "bytes": 27202
+    },
+    "LG4A3-P-L1-02-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V16-key.svg": {
+      "sha256": "ceed56c9a3cf359f988591ff5ea567f09fa909f07a0a42040d964d67979bcb17",
+      "bytes": 27201
+    },
+    "LG4A3-P-L1-02-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V17-key.svg": {
+      "sha256": "70bedf61bc960be882d0f98ab24081e1ec807a5b9ef90dbc7b9c889ab71f6f31",
+      "bytes": 27578
+    },
+    "LG4A3-P-L1-02-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V18-key.svg": {
+      "sha256": "5d7bdc49cfc24f797b5d4b4054bfe1fffca76f09a2bc5d12a983a64226ed60d3",
+      "bytes": 27206
+    },
+    "LG4A3-P-L1-02-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V19-key.svg": {
+      "sha256": "38aad67999a0788f64c69042eb05d8c9e3cd3ce4b51f889fbe6baf4f79548957",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-02-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-02-V20-key.svg": {
+      "sha256": "897ce217c1e2f1cad547b7e57ac4ec297923a376e167a1768bc6164d668528d1",
+      "bytes": 27200
+    },
+    "LG4A3-P-L1-02-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V01-key.svg": {
+      "sha256": "fd7c1b6a0963186672f412b98aed8c06b6dee1c5d8939fa4c5da4d7818e88632",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V02-key.svg": {
+      "sha256": "f8807b84c8c044bd99bb2973c39ad0c9abd8798277682cb3a5e57db1a92c31e8",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V03-key.svg": {
+      "sha256": "86603e1481f8db78958d5642e987f617f813ebe58890473ed8757c6fa489aa32",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V04-key.svg": {
+      "sha256": "2a0c2baa8448f7cca0c84c86e26263267fb2b0fdc92e616991da23dd21edde8a",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V05-key.svg": {
+      "sha256": "51224c445e5e3de918d8d81b5a14aa9783cd5bddb7a9c9f4a3cc5a097222a51c",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V06-key.svg": {
+      "sha256": "fed895e41c49400c4b9092895582f884c1c9c5c1a9b9af0b60d139ddb06dbd6b",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V07-key.svg": {
+      "sha256": "64b90a14bae73fc1a4dc9b89367bbaecd041200f295cce718779254acb4e2645",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V08-key.svg": {
+      "sha256": "53faa4c5a65fee87722ebffbab4690e4684f9c85e5a7822e2e393440b5b2d8cc",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V09-key.svg": {
+      "sha256": "cc7b468a4720582d377a233d31a4dd5010ea1e29084dfc7946fce6ec40fe6303",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V10-key.svg": {
+      "sha256": "024f3b78f9a0530eee74cfe45b260446ef171489466f9a73441191b18f095241",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V11-key.svg": {
+      "sha256": "245047304fed1adc9db6ed5123ae336faa4e798ff5d05a7a37e1b146510b0fa4",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V12-key.svg": {
+      "sha256": "866f5e643dca5b7d0380a09fb8ce7a1ef6b35657782af18d9caa22a4488529e6",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V13-key.svg": {
+      "sha256": "ff00bfd9a7e46b310abf097db9bdbe29ac8a1498136e9ec281ec0d613ba3b066",
+      "bytes": 27102
+    },
+    "LG4A3-P-L1-03-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V14-key.svg": {
+      "sha256": "a72ac6ec5a31c42f511b2b08746681199cd4ff80817957b41b854c094b1da7b5",
+      "bytes": 27088
+    },
+    "LG4A3-P-L1-03-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V15-key.svg": {
+      "sha256": "1e711a15e0044699861881d0280294ecf02836d2e007f698cf33c3f2f59d17c5",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V16-key.svg": {
+      "sha256": "7684f9c610f360486d1e513574826fa686a15bd358e0bf5cb208fc61e3039f77",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V17-key.svg": {
+      "sha256": "e69ca3782c593554242a517cb1414b2d3df806ff7222707078dbe266d0b527c0",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V18-key.svg": {
+      "sha256": "bcb76dad0f6e1f4224c2e0b17e504ff8c3297be92a4fe5638f24f6829d1f6b6a",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V19-key.svg": {
+      "sha256": "61ad61be891f1f0779bc1c8d076d36d848d58a190d34752e0216b036c43a25e8",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-03-V20-key.svg": {
+      "sha256": "9d575ab3d81f73fefc50b31ee1a92ac77e157cd21c5333391b031031583f9c81",
+      "bytes": 27086
+    },
+    "LG4A3-P-L1-03-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V01-key.svg": {
+      "sha256": "8d2fb1d58f687829afee0a0e48390476f18c0028cc569aa41bf8fa81715080b0",
+      "bytes": 27066
+    },
+    "LG4A3-P-L1-04-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V02-key.svg": {
+      "sha256": "5a096acd4bc4d4bd4ffebed4b47ce1ed43f3f693265e8c227930b0300c34efe1",
+      "bytes": 27006
+    },
+    "LG4A3-P-L1-04-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V03-key.svg": {
+      "sha256": "635ed3f49a76e3c7a1e3abe70874ca6fa4cd36281dbaa896af65dfef610f219d",
+      "bytes": 27066
+    },
+    "LG4A3-P-L1-04-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V04-key.svg": {
+      "sha256": "96e2543c5b42971367fb9b5f1f5dbbcaee9d612e4bd70a2f404da96ea8cd2440",
+      "bytes": 27066
+    },
+    "LG4A3-P-L1-04-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V05-key.svg": {
+      "sha256": "301836c57262036986b33187b813f35fbab98fc184e65ba5a8a0c2953171e231",
+      "bytes": 27006
+    },
+    "LG4A3-P-L1-04-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V06-key.svg": {
+      "sha256": "035a7288f62dd8535a277a31f960ad8449d8f85ceecd542957503191596da819",
+      "bytes": 27066
+    },
+    "LG4A3-P-L1-04-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V07-key.svg": {
+      "sha256": "e835cc2f52761758ae592e34f7d72cd726c2ddc7313bed6f475c38a59ae726f2",
+      "bytes": 27068
+    },
+    "LG4A3-P-L1-04-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V08-key.svg": {
+      "sha256": "0eaee83a27e6fa238f40aa36b968690023ea2c718f9d0fa58a65defdb41e5d4c",
+      "bytes": 27021
+    },
+    "LG4A3-P-L1-04-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V09-key.svg": {
+      "sha256": "0ba2822ace9e0335e4ef178c5ec546f91b93b2ba9a565dad7ab636ef5f8fd685",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V10-key.svg": {
+      "sha256": "9e1a507a64a7e2ddc80d4aa174b6d49fdc9b874d1789bd9af46a3bd5ca0b5fb5",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V11-key.svg": {
+      "sha256": "c4af34441fbfeda928c6e743c8029bf2074e8afd58ad9c9e67ec31322779c08d",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V12-key.svg": {
+      "sha256": "e17eba4ae29b1ff0ece77057a7ec993535a98b8e10bdff79ad70994f3d5bd02d",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V13-key.svg": {
+      "sha256": "edeead0b8fdbe070aa50757b4d276f784c138e07960eced75042043d1bc1b06a",
+      "bytes": 27021
+    },
+    "LG4A3-P-L1-04-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V14-key.svg": {
+      "sha256": "a720448bc6608671f298d083a8a3c968a00abc4db7c813d52b6ae08df5e43aa3",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V15-key.svg": {
+      "sha256": "874926a89c7d356c7ba85bc15e9c6703dc06430711f8d702990d7aa645be956c",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V16-key.svg": {
+      "sha256": "8c64126f698676c108b7eb4eb5ebb94283fb3baab404bac28dbd5823e1607340",
+      "bytes": 27021
+    },
+    "LG4A3-P-L1-04-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V17-key.svg": {
+      "sha256": "80d67d712ce606f7f6224cf4f45f2f971013ee5bca487d0bb6faea80222550b8",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V18-key.svg": {
+      "sha256": "dad7ddc56146ab5b93fcb21d1416f478420b3faa17a705411c7173a57ec38efa",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V19-key.svg": {
+      "sha256": "a7226aa3508f852bf3f2bc2b552041bdec0c521117e12401c7e8a7051ed185f5",
+      "bytes": 27021
+    },
+    "LG4A3-P-L1-04-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-04-V20-key.svg": {
+      "sha256": "941df640dbf4224a30336b1571c2a19a86bb60a73f119ab1b98a499f7c53346f",
+      "bytes": 27081
+    },
+    "LG4A3-P-L1-04-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V01-key.svg": {
+      "sha256": "5b3fd9613e3b2770118e3c2a032a879df59dfc524111942b896769850adf1640",
+      "bytes": 27308
+    },
+    "LG4A3-P-L1-05-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V02-key.svg": {
+      "sha256": "288bb36e777d966e30056c0fbe46971156eb0ccb189465397c56c0cec9d9e933",
+      "bytes": 27322
+    },
+    "LG4A3-P-L1-05-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V03-key.svg": {
+      "sha256": "5193d4100314b25cb26fb30d9a3fa4079c3b5b4fb69ba8e91785fa350c85491d",
+      "bytes": 27307
+    },
+    "LG4A3-P-L1-05-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V04-key.svg": {
+      "sha256": "8794a05748848663e33d6f3be6727a7370c6b3ffe5c693019b347a6e6f5bd585",
+      "bytes": 27312
+    },
+    "LG4A3-P-L1-05-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V05-key.svg": {
+      "sha256": "d38b2da85bac55b5f87c7a6227d5e88b9bed22b30a90ded7f29f449cecbb5e8d",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-05-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V06-key.svg": {
+      "sha256": "00c353c5b5544f0876854334943d7354d6fa26c0bf6b5b5ec6b9113604c61764",
+      "bytes": 27308
+    },
+    "LG4A3-P-L1-05-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V07-key.svg": {
+      "sha256": "dc922000e2b7b71abfb4504afea37c48aa904b8bcab45d94db77d24378d3ca6e",
+      "bytes": 27305
+    },
+    "LG4A3-P-L1-05-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V08-key.svg": {
+      "sha256": "302e088a48b704e647a304d823f7cdc7d9ff25584ea403a921bde036b97df33a",
+      "bytes": 27311
+    },
+    "LG4A3-P-L1-05-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V09-key.svg": {
+      "sha256": "057564870de3ad7500b8c186c532611cae190fbaaa1072b99c762d8c341ee48e",
+      "bytes": 27303
+    },
+    "LG4A3-P-L1-05-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V10-key.svg": {
+      "sha256": "1e64dc5ca522a5864438b2559c02bbea02a4f2fcf63afdb368a67a41af0d42da",
+      "bytes": 27312
+    },
+    "LG4A3-P-L1-05-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V11-key.svg": {
+      "sha256": "23016360e136224a43426b0b539a2b0a01e8438a1803173292a24fa91ca2e7e0",
+      "bytes": 27306
+    },
+    "LG4A3-P-L1-05-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V12-key.svg": {
+      "sha256": "9df910b03dd7cf8804b2d10112c300540495fa6c9264a8fd89b7a29a0034f276",
+      "bytes": 27310
+    },
+    "LG4A3-P-L1-05-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V13-key.svg": {
+      "sha256": "456ed4bf64204a0696d549a15954417b9013878d7f39c057de89c1ad48ac42f9",
+      "bytes": 27309
+    },
+    "LG4A3-P-L1-05-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V14-key.svg": {
+      "sha256": "c474bd500f1850d887411baa06442e089a8586a565f3555413550e9b74e54e1e",
+      "bytes": 27309
+    },
+    "LG4A3-P-L1-05-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V15-key.svg": {
+      "sha256": "b7c9952af949c8630846a5ed8a6b98583563bc002cb0580899bdd2985132b8c6",
+      "bytes": 27306
+    },
+    "LG4A3-P-L1-05-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V16-key.svg": {
+      "sha256": "7c7e51c8ae2749ee96009dc8d5c85d6b8c01e1923b6fc83a384f93eb94a079ae",
+      "bytes": 27310
+    },
+    "LG4A3-P-L1-05-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V17-key.svg": {
+      "sha256": "0a2cc65ef52a7681e615729ab74d326f80839356c98bb411d3a3b1b64294079d",
+      "bytes": 27308
+    },
+    "LG4A3-P-L1-05-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V18-key.svg": {
+      "sha256": "9256f82817e3189b3e0bb6d511950681f1d4578efad72304e677511797e61c5f",
+      "bytes": 27315
+    },
+    "LG4A3-P-L1-05-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V19-key.svg": {
+      "sha256": "6536937149fad8e3fddb81986034e8d962bdfcaf290c44daeed550360189e98c",
+      "bytes": 27307
+    },
+    "LG4A3-P-L1-05-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-05-V20-key.svg": {
+      "sha256": "e7c7e21fbcc3b8666f218f0d382ec3962c8a63360a59a8ae1696ecfec11518d8",
+      "bytes": 27308
+    },
+    "LG4A3-P-L1-05-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V01-key.svg": {
+      "sha256": "78ab8188f4b6737b2060b28f34dce5180e6c0ae970d1cf47e6a0c96954788c74",
+      "bytes": 27195
+    },
+    "LG4A3-P-L1-06-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V02-key.svg": {
+      "sha256": "8f339d44ac7c8f5036c32eba8c00cfc8d4d0dd2c0d6a3f7cca0715a5a4ae4ada",
+      "bytes": 27208
+    },
+    "LG4A3-P-L1-06-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V03-key.svg": {
+      "sha256": "c6bf639295840832990d319e8d1bbe1eb107068b645081af40b51ff89175050b",
+      "bytes": 27199
+    },
+    "LG4A3-P-L1-06-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V04-key.svg": {
+      "sha256": "52c9aba39c2d14c2462e9858768cff0162a2104526dd4f68e34ff1cae2ddcfaa",
+      "bytes": 27205
+    },
+    "LG4A3-P-L1-06-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V05-key.svg": {
+      "sha256": "dcb7a122d1f2a1378ceb57f110237c55e8342fc91671298891dfa26b6c259ca4",
+      "bytes": 27202
+    },
+    "LG4A3-P-L1-06-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V06-key.svg": {
+      "sha256": "8c43d972880011fc62023139e1db286176bddace2ebf5538eefcad44a03e4543",
+      "bytes": 27201
+    },
+    "LG4A3-P-L1-06-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V07-key.svg": {
+      "sha256": "5ed9e8022a60595e9ab16261e9d8512f5cd2073a5cef9577e48de28b817f1b65",
+      "bytes": 27198
+    },
+    "LG4A3-P-L1-06-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V08-key.svg": {
+      "sha256": "1052ccb040c17fa6cda2d81533de65b83721d30edba55a02ed33d311ee853961",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-06-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V09-key.svg": {
+      "sha256": "b4b1cad1d310176f02caa97fbc3bcd6b1dc94a0688ade3182cef8ca0ed07ab1a",
+      "bytes": 27205
+    },
+    "LG4A3-P-L1-06-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V10-key.svg": {
+      "sha256": "8e4d07ac09ba765a58aca25a3b1d2894faa5350f6a5870627e7fba5be07fa036",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-06-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V11-key.svg": {
+      "sha256": "319de987cce5998e6135d1fee639e928027399b0131be2bbb7655c6ef6b6fdcd",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-06-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V12-key.svg": {
+      "sha256": "5fe2eb7f57eb5541d983fb9f99a156ed1c363e44b9540a86d3791f7887c4b699",
+      "bytes": 27205
+    },
+    "LG4A3-P-L1-06-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V13-key.svg": {
+      "sha256": "47f2c53405b21274275c69193869596dba21d71b5981852762c8ee61ee7398b9",
+      "bytes": 27195
+    },
+    "LG4A3-P-L1-06-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V14-key.svg": {
+      "sha256": "dd9526ab54c6a72c7ea19eea827ccc7a498a367cc19c83355ecea573abba885c",
+      "bytes": 27207
+    },
+    "LG4A3-P-L1-06-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V15-key.svg": {
+      "sha256": "6cdfc896f6c4c1a477d6b9240eec5874cd1e2bbfcc02b4e8d3e83e2859c984a6",
+      "bytes": 27209
+    },
+    "LG4A3-P-L1-06-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V16-key.svg": {
+      "sha256": "2150686d00dd333ba4e7bd4e8e2cdaf1e682a300f6a5768aa2391b9ea7b40803",
+      "bytes": 27200
+    },
+    "LG4A3-P-L1-06-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V17-key.svg": {
+      "sha256": "e7fc2293b392631b4e46261e8e79c230f6d11be14f8b2f5abcb96de4534ef158",
+      "bytes": 27208
+    },
+    "LG4A3-P-L1-06-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V18-key.svg": {
+      "sha256": "64969db20cd0aed4250261e9af5de6dea62cd792e43107c9667902c6c80447a9",
+      "bytes": 27568
+    },
+    "LG4A3-P-L1-06-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V19-key.svg": {
+      "sha256": "5252c8a44a4ffb018539d7f7827be777c44426b18cac8282626919724a2e068f",
+      "bytes": 27196
+    },
+    "LG4A3-P-L1-06-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-06-V20-key.svg": {
+      "sha256": "0f2bfa02483f9bc217b0828d0b87112949724b5eaa39124267d7a172fd495dd4",
+      "bytes": 27192
+    },
+    "LG4A3-P-L1-06-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V01-key.svg": {
+      "sha256": "69b72bb741e21241d45248da313ccbba6a12c5f51d742d51bd01d8e5fb82c7b2",
+      "bytes": 27408
+    },
+    "LG4A3-P-L1-07-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V02-key.svg": {
+      "sha256": "4080499f720a372ae3727192735a8a7c39f56be7838c4c15cd9a03e384fd3bdd",
+      "bytes": 27407
+    },
+    "LG4A3-P-L1-07-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V03-key.svg": {
+      "sha256": "03a4c7b079d7eb23a3feac874c07107e29db142dc222401e01befaa540a00b69",
+      "bytes": 27392
+    },
+    "LG4A3-P-L1-07-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V04-key.svg": {
+      "sha256": "74497651f9011b2a967a047a5fa5da8d8ca740b3580ff5ca575e7dc03de21fe8",
+      "bytes": 27420
+    },
+    "LG4A3-P-L1-07-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V05-key.svg": {
+      "sha256": "e8b884edefe3b39b7f981cae50ea124bf71d3ca1f80ef4ec442db0188a78370b",
+      "bytes": 27423
+    },
+    "LG4A3-P-L1-07-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V06-key.svg": {
+      "sha256": "96c60ed759464c7444b4786753862fdff42f608b6bfe177c8da9d38e9d2d8200",
+      "bytes": 27421
+    },
+    "LG4A3-P-L1-07-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V07-key.svg": {
+      "sha256": "e0ebd92be4034ade52e058444009c3b8b60df47d2458bf1c2ef43a7c38cb7572",
+      "bytes": 27421
+    },
+    "LG4A3-P-L1-07-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V08-key.svg": {
+      "sha256": "52753efba4588bd02ea3091f848f40fc5b3100c3847153db21d9cd2a3566bb11",
+      "bytes": 27415
+    },
+    "LG4A3-P-L1-07-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V09-key.svg": {
+      "sha256": "bd14b9a6f4ceb9abc1efd6d215dafbac43fb692e4be028bf2c65e7e362efbb43",
+      "bytes": 27409
+    },
+    "LG4A3-P-L1-07-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V10-key.svg": {
+      "sha256": "6cefb8093ae7f080846041820d7c48b9a70a246874d3a1fae54daa8c543a17cf",
+      "bytes": 27420
+    },
+    "LG4A3-P-L1-07-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V11-key.svg": {
+      "sha256": "f99eaee7420e95097cdd24498a2bc5ae8f6df14aa8290f5d533344615a78e65a",
+      "bytes": 27395
+    },
+    "LG4A3-P-L1-07-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V12-key.svg": {
+      "sha256": "3b94213e8fa186a5e4a05b82901cc27d28eb0906b9172cca25eb9759ac9bcb2f",
+      "bytes": 27411
+    },
+    "LG4A3-P-L1-07-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V13-key.svg": {
+      "sha256": "e15305dac1987f7b9dd6e04ce7cc312fd37a3d3a24c7221878522c739844510f",
+      "bytes": 27420
+    },
+    "LG4A3-P-L1-07-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V14-key.svg": {
+      "sha256": "950f9e8ae3d59fae642d11a95bf2e7c60376dfa1490e1dad92033226b027efb0",
+      "bytes": 27411
+    },
+    "LG4A3-P-L1-07-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V15-key.svg": {
+      "sha256": "f91b4d62f0990026f2b176544ded615333aa8bed6fa1951b7e884fb00ce5dfe8",
+      "bytes": 27410
+    },
+    "LG4A3-P-L1-07-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V16-key.svg": {
+      "sha256": "47640a799a12372328ed9e5a2278cb5d608b6368f064ed0889432be21bf83851",
+      "bytes": 27419
+    },
+    "LG4A3-P-L1-07-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V17-key.svg": {
+      "sha256": "f539f3ad3e03d3b6a446df2612ccd934228b96c3ad7c015a8a203645e4656541",
+      "bytes": 27420
+    },
+    "LG4A3-P-L1-07-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V18-key.svg": {
+      "sha256": "7d2067cbdb0a7ffd04b733fa6dc76c0444a9f081268d4f0ff1e81590ca9d7f08",
+      "bytes": 27407
+    },
+    "LG4A3-P-L1-07-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V19-key.svg": {
+      "sha256": "4521407042d5798091997d0e07095d34752d99c8986448026a91d67588921c2a",
+      "bytes": 27408
+    },
+    "LG4A3-P-L1-07-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L1-07-V20-key.svg": {
+      "sha256": "f5357ea04711a789b22b1ea74a3cc12082b16933e2db36ea82a7b2ddfb35f19f",
+      "bytes": 27393
+    },
+    "LG4A3-P-L1-07-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V01-key.svg": {
+      "sha256": "2e4ee7d2c264e9b68b5f6c735574a1c9e73da59810b796c840c4dd19e279cb7e",
+      "bytes": 27393
+    },
+    "LG4A3-P-L2-01-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V02-key.svg": {
+      "sha256": "d0a59384a56c004b59fabea3e9222ec338ab7fc60b8b319d25610e55efb660e1",
+      "bytes": 27420
+    },
+    "LG4A3-P-L2-01-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V03-key.svg": {
+      "sha256": "05f973789aebb7a63f45383ebfb8fae6b70b6103ee5a6262e764369070dca357",
+      "bytes": 27767
+    },
+    "LG4A3-P-L2-01-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V04-key.svg": {
+      "sha256": "636c14da78ebe64624c91816444932194202cb155844c4a5c594db1863c4f3ad",
+      "bytes": 27409
+    },
+    "LG4A3-P-L2-01-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V05-key.svg": {
+      "sha256": "1f00c6255ce1a9ba1f32accffa016b2c9006125bfe1b7ee7ff6ad6c73e0ab2e6",
+      "bytes": 27392
+    },
+    "LG4A3-P-L2-01-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V06-key.svg": {
+      "sha256": "b639efe70150c06186d1afc504ba9c9904a9098f311f0b3623e53a38561d34c1",
+      "bytes": 27412
+    },
+    "LG4A3-P-L2-01-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V07-key.svg": {
+      "sha256": "1e58601646ea18df8c39220b39baf31cbd098f318c6d2a8239ee85bb6f8d39a6",
+      "bytes": 27411
+    },
+    "LG4A3-P-L2-01-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V08-key.svg": {
+      "sha256": "e4008ad93005f7ec7818493dbcdf56311246226d1fe1767d231db6b29dae7ae6",
+      "bytes": 27393
+    },
+    "LG4A3-P-L2-01-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V09-key.svg": {
+      "sha256": "3127b941dcac1e41082ff1cd3a4d766921fae750172f5252ed141b5680307d53",
+      "bytes": 27414
+    },
+    "LG4A3-P-L2-01-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V10-key.svg": {
+      "sha256": "5c7430939c04ef86af229b2d62ccd23dc16fcd5cc9ab78e7dc2d7cea15cd39d5",
+      "bytes": 27412
+    },
+    "LG4A3-P-L2-01-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V11-key.svg": {
+      "sha256": "5c29bc254cd737c7350cb548c2c52d6b5ee5d740400a4c34d774abb8f1028744",
+      "bytes": 27416
+    },
+    "LG4A3-P-L2-01-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V12-key.svg": {
+      "sha256": "88317d31bd94f741d1d8c9259156b526bb67921d9e3496409ac13f935d6eb71b",
+      "bytes": 27394
+    },
+    "LG4A3-P-L2-01-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V13-key.svg": {
+      "sha256": "712d8e32646ff0648a5a71f7245c0161583620ad8ba713efe42869d9b35949d2",
+      "bytes": 27768
+    },
+    "LG4A3-P-L2-01-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V14-key.svg": {
+      "sha256": "89494a9393dff87386262c488e2a28dc6ae21cd4c5f069dfc0c2b89ae1213882",
+      "bytes": 27419
+    },
+    "LG4A3-P-L2-01-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V15-key.svg": {
+      "sha256": "acd39109befd98bac66cea808229d8be24c8e6545539d249c0bd197d6b86b12e",
+      "bytes": 27413
+    },
+    "LG4A3-P-L2-01-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V16-key.svg": {
+      "sha256": "c0f2523ee0aab315a8a9c505049797638fe094ba0bd532e16b0322d3f8cdcadc",
+      "bytes": 27407
+    },
+    "LG4A3-P-L2-01-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V17-key.svg": {
+      "sha256": "e01d7800dad90318de736cdb6c46e512891cd2b068ac284f1ec3a9cdd9eb6f54",
+      "bytes": 27418
+    },
+    "LG4A3-P-L2-01-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V18-key.svg": {
+      "sha256": "93adbe9e1cf32c38aa76fcb4c4014e628573c9103fe7664e3fef2a832588354b",
+      "bytes": 27412
+    },
+    "LG4A3-P-L2-01-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V19-key.svg": {
+      "sha256": "fa2a6c5d57ae5c959bb5a546317fd3f3d96873259d9e5c3982f7867e9b269633",
+      "bytes": 27401
+    },
+    "LG4A3-P-L2-01-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-01-V20-key.svg": {
+      "sha256": "96c6d3fd0b32a4a30934957ee4cfd65d3addd66ddc22e31de443fc6fff8cc864",
+      "bytes": 27410
+    },
+    "LG4A3-P-L2-01-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V01-key.svg": {
+      "sha256": "03c33559db83e18a66c41326d6ffd22b0460a7166cb00dcccd90c581e76ea413",
+      "bytes": 27207
+    },
+    "LG4A3-P-L2-02-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V02-key.svg": {
+      "sha256": "303b1aed0aefe2f26bc07599eec09055988281fc2e765f86c6aa3d29bef11121",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-02-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V03-key.svg": {
+      "sha256": "6d16e2556bfda44b04c5f2474e883718f3ee8b451efeaa846b28c33fed194e6a",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-02-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V04-key.svg": {
+      "sha256": "af10e7ff612c66193011385e47036bce3d31da2cd2078b37cb2a2d27d1fb3d18",
+      "bytes": 27186
+    },
+    "LG4A3-P-L2-02-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V05-key.svg": {
+      "sha256": "a6f0ae7c1610a50b77636e13f93a61a91f537f36005fa1bc7328428d6d8c7208",
+      "bytes": 27205
+    },
+    "LG4A3-P-L2-02-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V06-key.svg": {
+      "sha256": "93a5153e2f0d5ab9bf03329af3a29f1d66f5d282640c1e46bc7b442ce8695de3",
+      "bytes": 27197
+    },
+    "LG4A3-P-L2-02-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V07-key.svg": {
+      "sha256": "bfb5e3c26e92fdc2f9d01e2e847c5c5c6668bffd3dc9abd925504c1bf46f77be",
+      "bytes": 27207
+    },
+    "LG4A3-P-L2-02-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V08-key.svg": {
+      "sha256": "a87be9b09af71ecd476a34577916c8e2487b7a70f5b297846fd18bc35001fad8",
+      "bytes": 27193
+    },
+    "LG4A3-P-L2-02-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V09-key.svg": {
+      "sha256": "7c0afba353bad70c07ee8d36ee3bfe5d905b1f9b36e10c541397defaf1e77313",
+      "bytes": 27189
+    },
+    "LG4A3-P-L2-02-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V10-key.svg": {
+      "sha256": "4ae574b4fd24b826e1992f77bee7c369a1d20a541b31cc1535bb2f4e09137609",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-02-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V11-key.svg": {
+      "sha256": "1ced4c276d65077cc6befb8bd60ea074017e71129cd4a9a63a8bf3a13052eef4",
+      "bytes": 27203
+    },
+    "LG4A3-P-L2-02-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V12-key.svg": {
+      "sha256": "7c2afa8091ba5d74069e37c7ba737329064e7b8e046841c4a0263cd4ce2089f5",
+      "bytes": 27195
+    },
+    "LG4A3-P-L2-02-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V13-key.svg": {
+      "sha256": "bb5d9ca813db37e9762632ace721eaadc53f0c7b755c213cefa019c615682c46",
+      "bytes": 27206
+    },
+    "LG4A3-P-L2-02-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V14-key.svg": {
+      "sha256": "56f883a890815d1415cb1855444f7ad50677198eaf2a0d7a9289bd2724c82cd1",
+      "bytes": 27195
+    },
+    "LG4A3-P-L2-02-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V15-key.svg": {
+      "sha256": "3e2771a0cd1a70d4275c6a22e889e270e2e9525e7715f7b0226d37d844f27d4d",
+      "bytes": 27196
+    },
+    "LG4A3-P-L2-02-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V16-key.svg": {
+      "sha256": "68043edfe1a3b104e1148dbbd890914ef3dc2bba2cc1d830d681036eee03bb44",
+      "bytes": 27194
+    },
+    "LG4A3-P-L2-02-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V17-key.svg": {
+      "sha256": "31b2e17a044d1f6aab51b71df13a96af79410babe1263df5d01c84306cf9a314",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-02-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V18-key.svg": {
+      "sha256": "bc5da64b334c8657f4614b8e16e13a76fd9a70d43da2093e598fa3aead64bcd4",
+      "bytes": 27197
+    },
+    "LG4A3-P-L2-02-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V19-key.svg": {
+      "sha256": "43704460a0409a8aa806d6d08663d8f7f99dec18598d3fc312e6702dea1ef3b4",
+      "bytes": 27198
+    },
+    "LG4A3-P-L2-02-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-02-V20-key.svg": {
+      "sha256": "2efa66e437ab2e6f38b4c0430d7c6e1c36060f9716be484a10eecd28571407d3",
+      "bytes": 27206
+    },
+    "LG4A3-P-L2-02-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V01-key.svg": {
+      "sha256": "d580764f3d2b72613a2b02ce71f79a8433b89eda0ce44416aa0730f832dd005e",
+      "bytes": 27312
+    },
+    "LG4A3-P-L2-03-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V02-key.svg": {
+      "sha256": "3a508a381ea21cc3ce3f1a8eee663d4c0c141d87707651fdcbae766dcc7bd6d9",
+      "bytes": 27303
+    },
+    "LG4A3-P-L2-03-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V03-key.svg": {
+      "sha256": "d88c9a1c7205759c3743d9450ef5af86f5bdc702595fa288fffafc8ab5775844",
+      "bytes": 27303
+    },
+    "LG4A3-P-L2-03-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V04-key.svg": {
+      "sha256": "6a026491d0c24cdce05ba515915449fd9c70e5c1ee3ed949dfd706cac8ab651f",
+      "bytes": 27301
+    },
+    "LG4A3-P-L2-03-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V05-key.svg": {
+      "sha256": "13816dd3309635d7c7e3571d69bdf59f104c58802efe74e0421ceab631c1562d",
+      "bytes": 27291
+    },
+    "LG4A3-P-L2-03-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V06-key.svg": {
+      "sha256": "00301dc476576219ad5c2c1c2e8d3f3de325a5072216d40d03b95162322cc1fa",
+      "bytes": 27302
+    },
+    "LG4A3-P-L2-03-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V07-key.svg": {
+      "sha256": "a427789653c5afafe6fecc99608021a56bb6ec03b79de6ad603d6661dc39e09e",
+      "bytes": 27309
+    },
+    "LG4A3-P-L2-03-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V08-key.svg": {
+      "sha256": "cc5c3573359ad50f99a2d0e7fa0c8df5ff8abd6d18c2574dbcca88aa8fec088e",
+      "bytes": 27312
+    },
+    "LG4A3-P-L2-03-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V09-key.svg": {
+      "sha256": "ee47ef53bf743ba74db40548972942630fcfd4ad37e9c83d5a9c218cbf74e4f0",
+      "bytes": 27303
+    },
+    "LG4A3-P-L2-03-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V10-key.svg": {
+      "sha256": "2fd7d7d21b786eb88b8a6819577172922de63085ef33f2dd1244910bf5aaacae",
+      "bytes": 27300
+    },
+    "LG4A3-P-L2-03-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V11-key.svg": {
+      "sha256": "57e64286e5deb182faf283d7242f39ee719701e272e7f701b460343bde23d5bd",
+      "bytes": 27297
+    },
+    "LG4A3-P-L2-03-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V12-key.svg": {
+      "sha256": "fab066e0aba49badc21ed789827abc9dd9eba9fff45f2c7bb25972adca3c52e2",
+      "bytes": 27297
+    },
+    "LG4A3-P-L2-03-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V13-key.svg": {
+      "sha256": "32f6461c293961b4dfa1f453efeea8660a872db0351fd7c40855a1c49d679975",
+      "bytes": 27302
+    },
+    "LG4A3-P-L2-03-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V14-key.svg": {
+      "sha256": "c6c7c068673f176d56c5dc777723d854395389c3c28ae36e991edc71a580f6cb",
+      "bytes": 27302
+    },
+    "LG4A3-P-L2-03-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V15-key.svg": {
+      "sha256": "d9fb3650d507be7ac88858e3b297885a9a7f3803d02e68d846af289e47ae7fdc",
+      "bytes": 27306
+    },
+    "LG4A3-P-L2-03-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V16-key.svg": {
+      "sha256": "13a0c6ee97fe17fb86f26c5d3b73e1b88e82927d8476ed0255ee05dc3fe1945d",
+      "bytes": 27312
+    },
+    "LG4A3-P-L2-03-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V17-key.svg": {
+      "sha256": "d4e0a140f81ccf56f9116896c6adaefbb459aee789f9c82f8cfa2f37f61802c0",
+      "bytes": 27313
+    },
+    "LG4A3-P-L2-03-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V18-key.svg": {
+      "sha256": "02cfa43749c86f68157e7d1be14c35c9502f65bb9f44ccdf5dbf91fe22580b1a",
+      "bytes": 27299
+    },
+    "LG4A3-P-L2-03-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V19-key.svg": {
+      "sha256": "8d830b1a5ea5269086e021943fb24f3afbad9ecec3d4ac0a0b4e9fb83dce5ec7",
+      "bytes": 27291
+    },
+    "LG4A3-P-L2-03-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-03-V20-key.svg": {
+      "sha256": "87dd81b80498f0acfa87dc178b8f5f83a1d4bcb55823705417ad7135f1bac064",
+      "bytes": 27675
+    },
+    "LG4A3-P-L2-03-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V01-key.svg": {
+      "sha256": "63903b5c8a882527b539f22be1bf8ab125205e0d2007ff19c4e8351584f29e94",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V02-key.svg": {
+      "sha256": "cb2ba5a50b86e7ece5a1f48db6932046c342d56410d4caccbe184360fdf8e73e",
+      "bytes": 27091
+    },
+    "LG4A3-P-L2-04-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V03-key.svg": {
+      "sha256": "663b511147aea32a69c1665269a319732aebb8ce2f607bb5df010e1ef40b8b85",
+      "bytes": 27098
+    },
+    "LG4A3-P-L2-04-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V04-key.svg": {
+      "sha256": "2da4b680c3b113ae0e6679f9d0ab9bc389eba5fde9a393a0e228ae9c3001a3f9",
+      "bytes": 27090
+    },
+    "LG4A3-P-L2-04-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V05-key.svg": {
+      "sha256": "a0b14f777e309c137dbf560515ec44dafaf092486aeded0b7a471c5089a7e77d",
+      "bytes": 27094
+    },
+    "LG4A3-P-L2-04-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V06-key.svg": {
+      "sha256": "c60117551b6fe13e97af04533b0398c48104d63a838ee66d7ac81400eeb060fd",
+      "bytes": 27095
+    },
+    "LG4A3-P-L2-04-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V07-key.svg": {
+      "sha256": "0e9756c07dadd7cfeaf3c2f8d823a6e723f4303fb324c88743a1db755e613150",
+      "bytes": 27092
+    },
+    "LG4A3-P-L2-04-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V08-key.svg": {
+      "sha256": "52b1cdaa622bff870ed9e52c02f676a032186133f42ae02a8638df91e39c1dc0",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V09-key.svg": {
+      "sha256": "8c9920b9ba65c73359db21331047ae1a0302d4944e30d24689d9cc2184b0ffb3",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V10-key.svg": {
+      "sha256": "98153783a4281ec28086aea2c2189236a37253ec9d19f14b1cc9d3d2df4a6199",
+      "bytes": 27095
+    },
+    "LG4A3-P-L2-04-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V11-key.svg": {
+      "sha256": "ac6fa27da8f076ffcbaa49bd023d9d541392b9fbda0aaa50f96663a24875fe72",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V12-key.svg": {
+      "sha256": "4937ae91ca68625049bae18048e00efa4ca993736a0047df22e0b3a6199dbfb1",
+      "bytes": 27101
+    },
+    "LG4A3-P-L2-04-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V13-key.svg": {
+      "sha256": "9e0826e591c5f7d6ac3514e08b9123c707996199d395da50c754b83d01c62400",
+      "bytes": 27095
+    },
+    "LG4A3-P-L2-04-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V14-key.svg": {
+      "sha256": "fc9a456ed0a71937137926ba2027c7f637f58a755ef7bae3d8d80ffde2a59683",
+      "bytes": 27092
+    },
+    "LG4A3-P-L2-04-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V15-key.svg": {
+      "sha256": "cb2de42a37f35813b9d2b8273dc4a2d9583333e5cec679b4f0339e2079318086",
+      "bytes": 27099
+    },
+    "LG4A3-P-L2-04-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V16-key.svg": {
+      "sha256": "624fc8f02c498b52a60f098e9deeec5743fe47b1fd452a8a0002f65422b6a5fe",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V17-key.svg": {
+      "sha256": "aad93ffb586b96e3a0a32d3185d815fb8425ba78d6c9bf5f5af162c6d04cf4ca",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V18-key.svg": {
+      "sha256": "cf7ce4c81c25d6634a2738cbdcc779da6ccc7f80edfaf744acadc10d9aacbaea",
+      "bytes": 27094
+    },
+    "LG4A3-P-L2-04-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V19-key.svg": {
+      "sha256": "69352467a5cbf0bdc2f921bf493a3ea135af7dbf598bb8741f549aa9dd7e0984",
+      "bytes": 27093
+    },
+    "LG4A3-P-L2-04-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-04-V20-key.svg": {
+      "sha256": "fe5324188d133acc1d3f676b29b420ba25a86d766254d468ee7c40a84e4b32bf",
+      "bytes": 27099
+    },
+    "LG4A3-P-L2-04-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V01-key.svg": {
+      "sha256": "f74d89808e26c24c6d08b9e88c6c755dee6aa7920844632ce9bc06c0181633a9",
+      "bytes": 27194
+    },
+    "LG4A3-P-L2-05-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V02-key.svg": {
+      "sha256": "0eb24be46c1052b3b8d36281027f7ef1be71fb3f49ef4b4ffecbff8e1c1ca312",
+      "bytes": 27194
+    },
+    "LG4A3-P-L2-05-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V03-key.svg": {
+      "sha256": "431ac8e79b32ebad49d1e967ee0d9cb51afed889044dc35b63d2e515a0333835",
+      "bytes": 27196
+    },
+    "LG4A3-P-L2-05-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V04-key.svg": {
+      "sha256": "2208478a4e956ddd545c64baef150a9b22a5afe5beea1e705d0c7d3caa689b17",
+      "bytes": 27196
+    },
+    "LG4A3-P-L2-05-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V05-key.svg": {
+      "sha256": "09ed515ef39457dfab83e8b80383cd78a82b6488bbd1ae11883228166dc0a6db",
+      "bytes": 27199
+    },
+    "LG4A3-P-L2-05-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V06-key.svg": {
+      "sha256": "729ff2b5d94793a81c8ce9a497bb3e4dc1d0eff2b9c00f9a776e3185cc02e8db",
+      "bytes": 27194
+    },
+    "LG4A3-P-L2-05-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V07-key.svg": {
+      "sha256": "e7bcb3883569f864062227dbf61baf409dfd7f5170058e315921928fd2fe027b",
+      "bytes": 27190
+    },
+    "LG4A3-P-L2-05-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V08-key.svg": {
+      "sha256": "ca35c51bb557b1b28ee825690f6bcf32bc66631ce3aa83db35633a996a7c3182",
+      "bytes": 27203
+    },
+    "LG4A3-P-L2-05-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V09-key.svg": {
+      "sha256": "5b5dc4fc6736d028249245dbc125ff792a72f349a891ca81d0fb81917726e077",
+      "bytes": 27209
+    },
+    "LG4A3-P-L2-05-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V10-key.svg": {
+      "sha256": "983d5ed2f10dd89e49d24266225b7e64fbf80326f2a4af2c2aac5aaedb35420f",
+      "bytes": 27195
+    },
+    "LG4A3-P-L2-05-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V11-key.svg": {
+      "sha256": "cd6f9c9cbc57ab26a49e3f16bf7ef57fcbe8d39040d2607de9f8dea68bd9b3ba",
+      "bytes": 27215
+    },
+    "LG4A3-P-L2-05-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V12-key.svg": {
+      "sha256": "23baa101be8b33eb2bcc667363b9be5db72f398e8c46bc8749c25bb7de2756bb",
+      "bytes": 27207
+    },
+    "LG4A3-P-L2-05-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V13-key.svg": {
+      "sha256": "957368bb22662b88bdb164b56e3278374970834fa88f695689da04ec62a082ff",
+      "bytes": 27199
+    },
+    "LG4A3-P-L2-05-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V14-key.svg": {
+      "sha256": "99d7ba6d3b3c770c6005fd506af9796820e59bc27be5c8cf4abce408a19f1e93",
+      "bytes": 27197
+    },
+    "LG4A3-P-L2-05-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V15-key.svg": {
+      "sha256": "bf294fac2deee0808a974ff73e5c564ea2682e0437e4165997f1c802ecee2b18",
+      "bytes": 27195
+    },
+    "LG4A3-P-L2-05-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V16-key.svg": {
+      "sha256": "446933a5aee7d5f2cc26dc48fc11b45cb9675d48ebccd9562141c829c62fd555",
+      "bytes": 27205
+    },
+    "LG4A3-P-L2-05-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V17-key.svg": {
+      "sha256": "b134d5bf6b8a042575977c443b9f7c3ea7dac317ccfa8688252aefe2e880bd65",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-05-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V18-key.svg": {
+      "sha256": "908ffa1b3481c50c898580e878213cc9ee4ef0e20dced674e2f3e3d942587610",
+      "bytes": 27195
+    },
+    "LG4A3-P-L2-05-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V19-key.svg": {
+      "sha256": "e80ea1ab007d249cc921bd90321a7ab60773cd8bc78bfa43d908cbeb5f86e512",
+      "bytes": 27200
+    },
+    "LG4A3-P-L2-05-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-05-V20-key.svg": {
+      "sha256": "f2fd263738cc1eebdec611e0e4bf5b5c24f3c766bd55f812fc697ef31ba4fa9a",
+      "bytes": 27199
+    },
+    "LG4A3-P-L2-05-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V01-key.svg": {
+      "sha256": "d498ed9ac9d6a954f44711bbacb01e8d864ae9e67456435c0cfea50f111281b8",
+      "bytes": 27694
+    },
+    "LG4A3-P-L2-06-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V02-key.svg": {
+      "sha256": "b7b74b6e228b8d7c5c68c26c4a61b31401dbd2cc28645d9104d3621f03347cb8",
+      "bytes": 27699
+    },
+    "LG4A3-P-L2-06-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V03-key.svg": {
+      "sha256": "65db13ba63d6519265d8d61ad48c6ad29f142951b72ff935c2057288eba640d7",
+      "bytes": 27696
+    },
+    "LG4A3-P-L2-06-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V04-key.svg": {
+      "sha256": "ba4f23fad3d964731384f84da999899625e292925b02f4f808490e00879644e0",
+      "bytes": 27693
+    },
+    "LG4A3-P-L2-06-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V05-key.svg": {
+      "sha256": "bafab4d07222917e454c17f683abcc73d3ddea1b555d843626a0181965cc8d60",
+      "bytes": 27698
+    },
+    "LG4A3-P-L2-06-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V06-key.svg": {
+      "sha256": "0f65f6c0df299570840e1b25c36d010f8936e055ffc9f58123e77a0186fc8172",
+      "bytes": 27694
+    },
+    "LG4A3-P-L2-06-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V07-key.svg": {
+      "sha256": "816cb0879c6725861cd48211ff43da54a5ed8afd8b0faf3ac32cb7e94b920b20",
+      "bytes": 28072
+    },
+    "LG4A3-P-L2-06-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V08-key.svg": {
+      "sha256": "3bd1aaf3f2b63a26a821810e672bae2b081bc2ca6ccf942f189870d6be21e0f4",
+      "bytes": 27696
+    },
+    "LG4A3-P-L2-06-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V09-key.svg": {
+      "sha256": "bf8f28e02eb028f30d2e93e2c390338bc268b8fda4f0da7b5748019e874daf60",
+      "bytes": 27698
+    },
+    "LG4A3-P-L2-06-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V10-key.svg": {
+      "sha256": "08149d6162ea8fcc6cf0600b0bb8972a6f01470897d01ad6a559570b239e4021",
+      "bytes": 27694
+    },
+    "LG4A3-P-L2-06-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V11-key.svg": {
+      "sha256": "a2b0f1b5e01e4d2aa79d6ab5e506532967555d6535308812a287f337c0b81f29",
+      "bytes": 27697
+    },
+    "LG4A3-P-L2-06-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V12-key.svg": {
+      "sha256": "cd4bbde4b3dc6b658533f405a818e29410326d7c8cd6c4fb27a762146d09e897",
+      "bytes": 27695
+    },
+    "LG4A3-P-L2-06-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V13-key.svg": {
+      "sha256": "64598fbede621b4fe07da6df78523e50b8d8b2edc6e8fe081b6fda4bb6d68341",
+      "bytes": 27706
+    },
+    "LG4A3-P-L2-06-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V14-key.svg": {
+      "sha256": "6b58ee14c0e93e22d65d8a55171daa93ceee9f23257c98311c77788736fbc182",
+      "bytes": 27694
+    },
+    "LG4A3-P-L2-06-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V15-key.svg": {
+      "sha256": "b1fa46c7596d4c2d50027c6691413129f3605bb8112a0ba56d7d18f11dc74b98",
+      "bytes": 27700
+    },
+    "LG4A3-P-L2-06-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V16-key.svg": {
+      "sha256": "d62997009dbd3bc085a09f3e03667c04a1db16508dc13075ce82ca7791c0d54e",
+      "bytes": 27696
+    },
+    "LG4A3-P-L2-06-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V17-key.svg": {
+      "sha256": "0993659cc77540527cd697a25e6fa21afbae4a725d67b018e0189e16f08dfbf4",
+      "bytes": 27694
+    },
+    "LG4A3-P-L2-06-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V18-key.svg": {
+      "sha256": "7a38b13012283250cb53c3d0189d3f6660e3635eacb5d0aeb90e4c234fa64542",
+      "bytes": 27701
+    },
+    "LG4A3-P-L2-06-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V19-key.svg": {
+      "sha256": "22fdf3dc0c5e8dbd1596de81fc309ca6a7682c3fdc76387682482da5740a86b9",
+      "bytes": 27693
+    },
+    "LG4A3-P-L2-06-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-06-V20-key.svg": {
+      "sha256": "75065dd9f346a98cd1e0246cce68af0c4d89e78a1fac212745294ad631b4625f",
+      "bytes": 27699
+    },
+    "LG4A3-P-L2-06-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V01-key.svg": {
+      "sha256": "74eb705b00524c56276f0d77f86aa491b0e8e869bcfe5f7354558207eb6e0c1d",
+      "bytes": 27306
+    },
+    "LG4A3-P-L2-07-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V02-key.svg": {
+      "sha256": "cc6d4fe235d0d0eec0fa2b48fa0f2fd1ee606a0b89e74be6acd6068b6a4576db",
+      "bytes": 28034
+    },
+    "LG4A3-P-L2-07-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V03-key.svg": {
+      "sha256": "b3782c711dc22c52f2be0583198ef49b1ce13717346cbe4d548e4bf78176a465",
+      "bytes": 27308
+    },
+    "LG4A3-P-L2-07-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V04-key.svg": {
+      "sha256": "367b421e5c03f4752c8f1fe8cad95e0b2fa96dd5e24cde89161d66ba2a2b38d6",
+      "bytes": 27313
+    },
+    "LG4A3-P-L2-07-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V05-key.svg": {
+      "sha256": "8cf98d1c26b0d9ecf95841d0ff10a183353e5217962fb7c54b45526514aebe4c",
+      "bytes": 27316
+    },
+    "LG4A3-P-L2-07-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V06-key.svg": {
+      "sha256": "a41ebd45a7169bfd21762783c3ae6dae25d0f6871f1aaf0065ebccb7c1099bf3",
+      "bytes": 27302
+    },
+    "LG4A3-P-L2-07-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V07-key.svg": {
+      "sha256": "c8fc4c78dc4568d97d8230771d29eb15f2e2c9a5c54c9153ef7a0253ab032e7e",
+      "bytes": 27309
+    },
+    "LG4A3-P-L2-07-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V08-key.svg": {
+      "sha256": "35658ca3bd45260ae6932ef8b0ade87db9a86c720e143e30b5eff046db3d4df3",
+      "bytes": 27297
+    },
+    "LG4A3-P-L2-07-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V09-key.svg": {
+      "sha256": "bbc3812e81e1aac45e4cb009a8165d1a7c4f8396bb7c5b84604c2e0b7e41dc07",
+      "bytes": 27661
+    },
+    "LG4A3-P-L2-07-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V10-key.svg": {
+      "sha256": "998749eef9a1dec9bc6a57acae936cdd5a1880e742715da9da0ae760f7249604",
+      "bytes": 27305
+    },
+    "LG4A3-P-L2-07-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V11-key.svg": {
+      "sha256": "8d9518ca969bb698ae000f1fed1c06d28dae8d8f9ffb031970fd242510abd8eb",
+      "bytes": 27315
+    },
+    "LG4A3-P-L2-07-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V12-key.svg": {
+      "sha256": "0dc0e98b0f714c8ebcc93759e73b61bd1c98be079b411a67d9ca518afe4ea389",
+      "bytes": 27303
+    },
+    "LG4A3-P-L2-07-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V13-key.svg": {
+      "sha256": "86ea65c7984dbbce378a035e12db4e83eaac130e7c1680a2ad1223691e2c4803",
+      "bytes": 27306
+    },
+    "LG4A3-P-L2-07-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V14-key.svg": {
+      "sha256": "6844c4041b23a29c613234de27db39169e1db3ac30c06b8c1b92c6f2bacb9b66",
+      "bytes": 27294
+    },
+    "LG4A3-P-L2-07-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V15-key.svg": {
+      "sha256": "635307505180b5a424c5eb42a4f63a9d54abdec7d6622005cfb9f1df087b5760",
+      "bytes": 27305
+    },
+    "LG4A3-P-L2-07-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V16-key.svg": {
+      "sha256": "0427a97da923b43d8f0a81bd318fc1dd9c02d7d848be20d921df97fe26d8a69e",
+      "bytes": 27307
+    },
+    "LG4A3-P-L2-07-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V17-key.svg": {
+      "sha256": "61655bef5cd19c4790e996ed1809d784fcd98508586f9b5d1080fbfa110fd93e",
+      "bytes": 27687
+    },
+    "LG4A3-P-L2-07-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V18-key.svg": {
+      "sha256": "652e31f3fd2d3b4ff688bcb46f78acedceac7445e291c87bf588889d2038d55c",
+      "bytes": 27312
+    },
+    "LG4A3-P-L2-07-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V19-key.svg": {
+      "sha256": "0e806505b47b0f63bd3a463a20199fc3f77446b35349240de49517c8fbb2a6be",
+      "bytes": 27298
+    },
+    "LG4A3-P-L2-07-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L2-07-V20-key.svg": {
+      "sha256": "bcd4c9c0cbc032e76def0b5dc9467a37cb260542afc980694dbef66124478969",
+      "bytes": 27312
+    },
+    "LG4A3-P-L2-07-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V01-key.svg": {
+      "sha256": "ba1cf417c040f36359af0ad6a2c4684bfc0d758c774bc3fb1582db0bc06c6100",
+      "bytes": 27091
+    },
+    "LG4A3-P-L3-01-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V02-key.svg": {
+      "sha256": "d19dd99152464d9ab34aac70adfd98a602b61faa621cc321887526a1c216b36b",
+      "bytes": 27093
+    },
+    "LG4A3-P-L3-01-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V03-key.svg": {
+      "sha256": "c097c25e028f9aa3480a252840d5923f2b307e148f9664434eb134b48194665d",
+      "bytes": 27099
+    },
+    "LG4A3-P-L3-01-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V04-key.svg": {
+      "sha256": "1d8e9fdc2d6a5aee985b255122e2addbaaea061d0ade2a031bc371e47052d902",
+      "bytes": 27093
+    },
+    "LG4A3-P-L3-01-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V05-key.svg": {
+      "sha256": "1bacceff20f9c88278b90023d495aac165cea52a6ea549ad9eeef126c56d7722",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-01-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V06-key.svg": {
+      "sha256": "80d259d506d41ac8a41e1934576e6428d8938e0d2ac461d1a8eb68bcd1cb6047",
+      "bytes": 27089
+    },
+    "LG4A3-P-L3-01-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V07-key.svg": {
+      "sha256": "e9b731ed105fe7aca2eec7a99a61212ebc81936a6b8188cedaa4be0349ca6ee2",
+      "bytes": 27099
+    },
+    "LG4A3-P-L3-01-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V08-key.svg": {
+      "sha256": "0bb9d3601751e875be35f88784437c04bc6ea480fb9f0a44651368c093ab5fa9",
+      "bytes": 27090
+    },
+    "LG4A3-P-L3-01-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V09-key.svg": {
+      "sha256": "0237633566f002141c4011135cf4577239e7c0abd5e95ed4cdca736ff136252d",
+      "bytes": 27100
+    },
+    "LG4A3-P-L3-01-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V10-key.svg": {
+      "sha256": "eeaba94321b2f11307ca49432b5ead933adf6fcb24af60ec6a56ca8aa7c94d75",
+      "bytes": 27100
+    },
+    "LG4A3-P-L3-01-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V11-key.svg": {
+      "sha256": "aef4158a67046158588dbb43cb704960f04dc912d036fb449bbfa1a3b22ce120",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-01-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V12-key.svg": {
+      "sha256": "3b29098d6ef8b000fdcddf51f06743146126f041b439ec6245d860668519dd1f",
+      "bytes": 27101
+    },
+    "LG4A3-P-L3-01-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V13-key.svg": {
+      "sha256": "50fdb51f99bde880dedeb3a6844a2683cf84680694ceae4b1973f24833685d12",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-01-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V14-key.svg": {
+      "sha256": "60688007970f2b7d06037c0c12ba3cec6c00b0cba7e34ea5abb3a424f4c43627",
+      "bytes": 27089
+    },
+    "LG4A3-P-L3-01-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V15-key.svg": {
+      "sha256": "ba3b1ad196e32c8ad60e1676379bbee4338f5badd72faafb2aaee0a1ce6238d0",
+      "bytes": 27091
+    },
+    "LG4A3-P-L3-01-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V16-key.svg": {
+      "sha256": "3402c6429fe95e1664bc81339cc602d9bca0a5107aeb139cf0f3fbbaee9b7284",
+      "bytes": 27087
+    },
+    "LG4A3-P-L3-01-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V17-key.svg": {
+      "sha256": "cff36d82f4b3dae0bf11a80ef5022f08c49835d480daf9a9a7780dd001a99545",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-01-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V18-key.svg": {
+      "sha256": "b5872978a337597908ec459911631f3644a1a554eb34ed9421a960f5da392f57",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-01-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V19-key.svg": {
+      "sha256": "774110a43ba228044625cd0f0d6c91a0f03edf1f19bc08ed675453f95862d93e",
+      "bytes": 27099
+    },
+    "LG4A3-P-L3-01-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-01-V20-key.svg": {
+      "sha256": "397007beb3ba21bc8ea55360480c5e69cf388fb2f36ddf8893c7a273c30a3aaf",
+      "bytes": 27088
+    },
+    "LG4A3-P-L3-01-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V01-key.svg": {
+      "sha256": "1c877266f09207db3d0295903337d82cdf95fbdde2927fbdafeeb66ede689abc",
+      "bytes": 27312
+    },
+    "LG4A3-P-L3-02-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V02-key.svg": {
+      "sha256": "fed8303b73765f56d787fb69f1baaca2ab3a74a02a58b492d3b9a1d316d9bbe8",
+      "bytes": 27304
+    },
+    "LG4A3-P-L3-02-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V03-key.svg": {
+      "sha256": "efc54f8ffd47be206774ebc39fbd0f56fa18eedc199103a42564354dc6a5a880",
+      "bytes": 27301
+    },
+    "LG4A3-P-L3-02-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V04-key.svg": {
+      "sha256": "51a49b1027617a8fe8435cc83f796d2f5a9ad464dc9f2a80009c22e256051f27",
+      "bytes": 27311
+    },
+    "LG4A3-P-L3-02-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V05-key.svg": {
+      "sha256": "0827a3e7e1fed1b028393a82c526ed6d8ad71f19dcc1c6cd15d8c0e0869267b2",
+      "bytes": 27304
+    },
+    "LG4A3-P-L3-02-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V06-key.svg": {
+      "sha256": "569640236bfaac144ae28d462ecdc21dd8d473b46df60ba954749f98cc582387",
+      "bytes": 27301
+    },
+    "LG4A3-P-L3-02-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V07-key.svg": {
+      "sha256": "ac04dbb1ad4d5c6304ffdb9de57dee555760a411e359300799499f4eaed6ebb1",
+      "bytes": 27302
+    },
+    "LG4A3-P-L3-02-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V08-key.svg": {
+      "sha256": "c77b7dbc22049fc40be3ddf0fa8e156469d9d2e4169733b5223500f442be0560",
+      "bytes": 27302
+    },
+    "LG4A3-P-L3-02-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V09-key.svg": {
+      "sha256": "940fa601e2141f9515863c84237b41e336c1712c553c0752caa44be0ca53e623",
+      "bytes": 27313
+    },
+    "LG4A3-P-L3-02-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V10-key.svg": {
+      "sha256": "9fc505300517ff33fb84432ee6be46caf5a182888757fde9a3d34b3de780592e",
+      "bytes": 27306
+    },
+    "LG4A3-P-L3-02-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V11-key.svg": {
+      "sha256": "f11b6e1334f98d0ca3b60a4a5f6bce1b158c8b2ce657d4b76a2768361c31b8ce",
+      "bytes": 27307
+    },
+    "LG4A3-P-L3-02-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V12-key.svg": {
+      "sha256": "775e965ade49e09b74d793ce9b0f5865c431a44bcc9d3735dea86a1c9547f735",
+      "bytes": 27306
+    },
+    "LG4A3-P-L3-02-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V13-key.svg": {
+      "sha256": "4150dfeef52f3c0baa92f8ea023a31e20f4b690e26a065b899f4677f20bc940c",
+      "bytes": 27683
+    },
+    "LG4A3-P-L3-02-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V14-key.svg": {
+      "sha256": "c5567f111baa391519176ca6d0b32a59d78745917dee590411fb850135d02d5c",
+      "bytes": 27302
+    },
+    "LG4A3-P-L3-02-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V15-key.svg": {
+      "sha256": "61d644b4cf5fb818fe6b2ec965e692ef62abfa6817a3f31bb81e5bd0cd419225",
+      "bytes": 27310
+    },
+    "LG4A3-P-L3-02-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V16-key.svg": {
+      "sha256": "2105e3f75b6447f146205a00dbd227bc4e85f83d87cec4dc8c3e26d569a87689",
+      "bytes": 27310
+    },
+    "LG4A3-P-L3-02-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V17-key.svg": {
+      "sha256": "6bf0823ceb21cfe45f7cd875002af9f9aa621b8742b3e278ff5fe6971b111e22",
+      "bytes": 27293
+    },
+    "LG4A3-P-L3-02-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V18-key.svg": {
+      "sha256": "0230dbb4c20463ea6e4fec21ead9d858c2fb0d0684d728fb94a66a9e8bdf8ed7",
+      "bytes": 27306
+    },
+    "LG4A3-P-L3-02-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V19-key.svg": {
+      "sha256": "a290868606b55f9e28c4b6fd6b6e4487d4396c04d2121d169988834fbd5d5c0d",
+      "bytes": 27310
+    },
+    "LG4A3-P-L3-02-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-02-V20-key.svg": {
+      "sha256": "7fe7083ae0e7c5cc56c614063391be50373e75f00a50f81be30c9a98512441c2",
+      "bytes": 27302
+    },
+    "LG4A3-P-L3-02-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V01-key.svg": {
+      "sha256": "5a42a8f7fca001e0c6c215965d9f6ba0c636bb37dfbbf5dfe1029a7dd3b2c5fc",
+      "bytes": 32050
+    },
+    "LG4A3-P-L3-03-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V02-key.svg": {
+      "sha256": "707b03671c2839c6a1a6c414fd707b08c2444c1068a06a12613b5481a99ea798",
+      "bytes": 32115
+    },
+    "LG4A3-P-L3-03-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V03-key.svg": {
+      "sha256": "d09021b1941489e47c3e7bbba0f91488d9f96e20c7cc8ffd768df27a1e8fee0d",
+      "bytes": 32071
+    },
+    "LG4A3-P-L3-03-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V04-key.svg": {
+      "sha256": "45e5039d6f4135d17a8ea361c260e4f3427205c79886baa700bbe6c052454694",
+      "bytes": 32057
+    },
+    "LG4A3-P-L3-03-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V05-key.svg": {
+      "sha256": "2ad9ae2e834e901b496c96eeea0f6624e8738b8b920ad48afc6d663921ae2191",
+      "bytes": 32128
+    },
+    "LG4A3-P-L3-03-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V06-key.svg": {
+      "sha256": "f8d725935ba38d366b309d5ed3fc8b0782feeb9f6c08aaff343d5ce9657a8c42",
+      "bytes": 32795
+    },
+    "LG4A3-P-L3-03-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V07-key.svg": {
+      "sha256": "a373ec51cc5c7f66d40ea55f5ae3c60ecb4265a260b19eccacb55ac7b0f87147",
+      "bytes": 32119
+    },
+    "LG4A3-P-L3-03-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V08-key.svg": {
+      "sha256": "4525013530f3d516dab51b08cb8e4e2c4c758cae7821e1ba98867401af233a52",
+      "bytes": 32787
+    },
+    "LG4A3-P-L3-03-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V09-key.svg": {
+      "sha256": "d7459dd80183d8f7ec55a5a4fd1947cbe961f4368a9cfc94231fc800c346ffb9",
+      "bytes": 32123
+    },
+    "LG4A3-P-L3-03-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V10-key.svg": {
+      "sha256": "c587529234daad12c6add7ba88d72ac897c9836e5f90bde1ff780ee748733dca",
+      "bytes": 32106
+    },
+    "LG4A3-P-L3-03-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V11-key.svg": {
+      "sha256": "2b926db238314577d4b358d69601db7317937ce28909c0b0b1bdc4193dfd91dc",
+      "bytes": 32135
+    },
+    "LG4A3-P-L3-03-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V12-key.svg": {
+      "sha256": "9ba10d52a63184dd554871f301f28d967cb677a0be03b59132b07ee8c4d13b24",
+      "bytes": 32038
+    },
+    "LG4A3-P-L3-03-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V13-key.svg": {
+      "sha256": "b81e7c49da1934ac5f17b1a335cfa80e20e0b2233331f4feaf6246a3b252ec5f",
+      "bytes": 32120
+    },
+    "LG4A3-P-L3-03-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V14-key.svg": {
+      "sha256": "396d924408c6d99f86ddc0be2f5a4929a997a4b940af8c1758c8a57a6b58908e",
+      "bytes": 32134
+    },
+    "LG4A3-P-L3-03-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V15-key.svg": {
+      "sha256": "101300da67c615fc81ed36137f5d5ff6d4939c751dcfd4265d7ed4c9fae47473",
+      "bytes": 32054
+    },
+    "LG4A3-P-L3-03-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V16-key.svg": {
+      "sha256": "171940e5b2ffbec5df5a2d63bb54bda466eeb88344e1da9570ec8284ffe77255",
+      "bytes": 32123
+    },
+    "LG4A3-P-L3-03-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V17-key.svg": {
+      "sha256": "6597c5675f6c897f5ae4e8131bc19c3a589787437aa138fa6648b658a1fdd047",
+      "bytes": 32074
+    },
+    "LG4A3-P-L3-03-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V18-key.svg": {
+      "sha256": "8f9c58e8bc78548a6f77ab18884b1268d579f8cc0ab76976e80a5ecd789d7576",
+      "bytes": 32073
+    },
+    "LG4A3-P-L3-03-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V19-key.svg": {
+      "sha256": "db9eda4f8dd709ef352e82ab21910438b5540a3541b07442368ed1a049c1bbb6",
+      "bytes": 32058
+    },
+    "LG4A3-P-L3-03-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-03-V20-key.svg": {
+      "sha256": "62a52db5b3c69d0bc5d4fe2566bd2019df7561af84eb4247ceefae8a8ff20a4c",
+      "bytes": 32045
+    },
+    "LG4A3-P-L3-03-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-04-V01-key.svg": {
+      "sha256": "d9205efc3e81ac6bd4be81b2444b643831812712767d6044ad509a1ae38e1ebb",
+      "bytes": 17546
+    },
+    "LG4A3-P-L3-04-V01-question.svg": {
+      "sha256": "7da6393c0c9d948b37968a365b4ea69c8527cf92a9a12941c81363477aa8c9df",
+      "bytes": 16477
+    },
+    "LG4A3-P-L3-04-V02-key.svg": {
+      "sha256": "8b2d3eafcad674adda11abbd2afa2e36db695cbd47c745736d5bb797fc3e0023",
+      "bytes": 18296
+    },
+    "LG4A3-P-L3-04-V02-question.svg": {
+      "sha256": "d59b5b764d322fbc1a00a84eb19c1ac42abbda1a40d4fedd66fe002c5bd4ac45",
+      "bytes": 17228
+    },
+    "LG4A3-P-L3-04-V03-key.svg": {
+      "sha256": "d00e04001b8357017b3f2bcd279f5dc4df857c5b8bbccfd46e2eeef3195d25cf",
+      "bytes": 18194
+    },
+    "LG4A3-P-L3-04-V03-question.svg": {
+      "sha256": "e1d10cf6735af1ddf3cf82c4afdc7275c44a6bbfb5d5eac520ee16de01f67ef3",
+      "bytes": 17123
+    },
+    "LG4A3-P-L3-04-V04-key.svg": {
+      "sha256": "16fc9db4e4902f99d42929ccd969af69e7138c2da0cb1fb0122c78817c88cec1",
+      "bytes": 18948
+    },
+    "LG4A3-P-L3-04-V04-question.svg": {
+      "sha256": "7769ba4dcda2a9e46d59c82ec0b7e57c395f819d8366b4fd9ee74130de90e7b4",
+      "bytes": 17877
+    },
+    "LG4A3-P-L3-04-V05-key.svg": {
+      "sha256": "68d943e86c5619aabebaa575acc5696093d5dd9b965a929b49fe0af931a0a250",
+      "bytes": 17969
+    },
+    "LG4A3-P-L3-04-V05-question.svg": {
+      "sha256": "2ef5a9769662c89b5eb50fd1214d3e241b8426b19dc38237f0fe3056da1c526c",
+      "bytes": 16898
+    },
+    "LG4A3-P-L3-04-V06-key.svg": {
+      "sha256": "8d0e5ed342f70158f87dc77d482fb8e6d4b0f2219f4ba058a3f5019ab5a1f718",
+      "bytes": 17425
+    },
+    "LG4A3-P-L3-04-V06-question.svg": {
+      "sha256": "1e8a61ade28571c4aaf25c13f8e0768a56e4f68efbb2dc3739a803e02789e28c",
+      "bytes": 16363
+    },
+    "LG4A3-P-L3-04-V07-key.svg": {
+      "sha256": "a1ac8d383f3cf5b406654d0a532701ff868fd4794cd49c40efbf3dbd51985002",
+      "bytes": 17377
+    },
+    "LG4A3-P-L3-04-V07-question.svg": {
+      "sha256": "008cae665800e598c2a52baa888dc538a65a074045973682ca5edef11a6af6d5",
+      "bytes": 16315
+    },
+    "LG4A3-P-L3-04-V08-key.svg": {
+      "sha256": "f5595c2097fb7ea761ff8372a5cf4cc0e6a9093e0f50813eef4356f333e81d9d",
+      "bytes": 16553
+    },
+    "LG4A3-P-L3-04-V08-question.svg": {
+      "sha256": "048f75252b0739d0e1a672384aa913ad41ec1e5aa0dd36d5df05f23e5ada849a",
+      "bytes": 15482
+    },
+    "LG4A3-P-L3-04-V09-key.svg": {
+      "sha256": "7a9487e5d305d35db2056c19f7c19873c11ac2ea92e796f0082bd80a45e321bf",
+      "bytes": 17931
+    },
+    "LG4A3-P-L3-04-V09-question.svg": {
+      "sha256": "37c1fff41a58dea0baf629094cbe92698832817daf82b7f8e301c8a0b27ec34d",
+      "bytes": 16863
+    },
+    "LG4A3-P-L3-04-V10-key.svg": {
+      "sha256": "f205ad16a9cd3a5bd37ba6a7b606066282400fac8ece1c7f37777d61615908ef",
+      "bytes": 19272
+    },
+    "LG4A3-P-L3-04-V10-question.svg": {
+      "sha256": "40ec60474c9ae43ac8be3aed4862c9eda1b1d21b8e0a7e5941dee95ba13595d6",
+      "bytes": 18201
+    },
+    "LG4A3-P-L3-04-V11-key.svg": {
+      "sha256": "a4348fc00cb926808f875fdaa6061594b3eb303a2a986aa6f38a2b62b77a5c95",
+      "bytes": 17831
+    },
+    "LG4A3-P-L3-04-V11-question.svg": {
+      "sha256": "49e3fd38a7056d8dde0c5b93923d62cb41a8c556723d32fe9d47ddce335b85e6",
+      "bytes": 16769
+    },
+    "LG4A3-P-L3-04-V12-key.svg": {
+      "sha256": "327f04f3b9463175b3d8e7f9087fad03eb3997066601b79c31d7bb0b5715092d",
+      "bytes": 18855
+    },
+    "LG4A3-P-L3-04-V12-question.svg": {
+      "sha256": "6b70b34251391f7be3bddd68e15650c83ca52815e7ccfb0f2c31cda4de151699",
+      "bytes": 17784
+    },
+    "LG4A3-P-L3-04-V13-key.svg": {
+      "sha256": "154354df61740bcc60aac354ee1b8474b34e1b300c43df4f2d20cc75cda31ab9",
+      "bytes": 15770
+    },
+    "LG4A3-P-L3-04-V13-question.svg": {
+      "sha256": "da3672feea13f32428db95e4932148b89be2e252b13752a1c724dcafa0ceaeb1",
+      "bytes": 14699
+    },
+    "LG4A3-P-L3-04-V14-key.svg": {
+      "sha256": "757d43070c58d09bb4d9edff8596c83a514ff828ddac6acb2097ae50460ac1e1",
+      "bytes": 17924
+    },
+    "LG4A3-P-L3-04-V14-question.svg": {
+      "sha256": "6b4e8a6a3d3569c060347e5509e5999760404e598d9b4c26eaa5d4949b91a2d7",
+      "bytes": 16853
+    },
+    "LG4A3-P-L3-04-V15-key.svg": {
+      "sha256": "848c62bedcb849a79e913eacce2ac1375b152362f05247fb40d781476341a6e1",
+      "bytes": 16924
+    },
+    "LG4A3-P-L3-04-V15-question.svg": {
+      "sha256": "01681673735745fdd0e3e95178847c24c6849027c19e86b78162e2df688e5453",
+      "bytes": 15853
+    },
+    "LG4A3-P-L3-04-V16-key.svg": {
+      "sha256": "be96b9dfba2576cbd539af98fa0d26513c833a0a1631c4bea73f67b3b88f478f",
+      "bytes": 19235
+    },
+    "LG4A3-P-L3-04-V16-question.svg": {
+      "sha256": "b9af3dc2b9d4f4ae1dbfb902bb115f0a2727586cb76f2b623d4ade92fd439a6d",
+      "bytes": 18173
+    },
+    "LG4A3-P-L3-04-V17-key.svg": {
+      "sha256": "19b64825877b5b1cb157bee9244a9fc69936d3c603d4758475e216c228614e54",
+      "bytes": 17674
+    },
+    "LG4A3-P-L3-04-V17-question.svg": {
+      "sha256": "57ebcb2f0be2a110856a77f651929adc9bf1fba9a542ae2fa81f5a63f28fa26e",
+      "bytes": 16605
+    },
+    "LG4A3-P-L3-04-V18-key.svg": {
+      "sha256": "ec5bcf3c8970207508dfec704a9f5d93fda138ac2fb58b2d970d21db451051ac",
+      "bytes": 17792
+    },
+    "LG4A3-P-L3-04-V18-question.svg": {
+      "sha256": "af834a2ff9fca4c646bb1cd5fd0d28fd344ef9b7c3abf2ba48d8e595d2208c91",
+      "bytes": 16721
+    },
+    "LG4A3-P-L3-04-V19-key.svg": {
+      "sha256": "ef9b4a27db3b382713c2b29171320002ff5cb380535ad730b37e8c72e326e371",
+      "bytes": 18336
+    },
+    "LG4A3-P-L3-04-V19-question.svg": {
+      "sha256": "c7cef2a92c128bc46a329ac86e7c9eb3bad7e57a29f78f52b67aecf6e40e9635",
+      "bytes": 17268
+    },
+    "LG4A3-P-L3-04-V20-key.svg": {
+      "sha256": "f0f730f0d2afd9be34df060faacb3bc37d8881b6821ed503c6d119125d9a324c",
+      "bytes": 17590
+    },
+    "LG4A3-P-L3-04-V20-question.svg": {
+      "sha256": "8d9d3eb365df608708ffa39f9cecfcca264fbcc299f8ed05e6175710e5ee29cc",
+      "bytes": 16519
+    },
+    "LG4A3-P-L3-05-V01-key.svg": {
+      "sha256": "7a11c8f6f3fabea7edec82f5debd888600442c822d522cb36c5720d19ff9b406",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-05-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V02-key.svg": {
+      "sha256": "2e801ef61cf2ba539921a420f8b7cd88f1b6e467b0db1bf5d0fc3a973265502f",
+      "bytes": 27094
+    },
+    "LG4A3-P-L3-05-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V03-key.svg": {
+      "sha256": "044ffe0126274a4c5990cead01fc49aa3b439c41e03831a532eaf982003ea6b6",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-05-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V04-key.svg": {
+      "sha256": "c3da09f205ba21d3621241376e8eb9e2f319d63d2d59237734f25b79266cd77e",
+      "bytes": 27098
+    },
+    "LG4A3-P-L3-05-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V05-key.svg": {
+      "sha256": "463cb4012d94b09fd0fa3ff6a15e9129df2356e2f0358b75bc74185914f6f380",
+      "bytes": 27101
+    },
+    "LG4A3-P-L3-05-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V06-key.svg": {
+      "sha256": "41b274f814caaf73809976ab4089b2aa083d4ef80c51dd60fa66f7c040b0ed9f",
+      "bytes": 27094
+    },
+    "LG4A3-P-L3-05-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V07-key.svg": {
+      "sha256": "9bb013d628e596eacc4434d7dbf15aa790eac25eddc01c60984b127536ba315d",
+      "bytes": 27089
+    },
+    "LG4A3-P-L3-05-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V08-key.svg": {
+      "sha256": "009069492a604632b27eadf09d964d084fe997cabc30d21df2aeaee556ba4f4c",
+      "bytes": 27101
+    },
+    "LG4A3-P-L3-05-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V09-key.svg": {
+      "sha256": "2b51dfb8f1c99718cddd1e8453f0af5c51c253d9d6c963e4e328560b7ecf5bfd",
+      "bytes": 27093
+    },
+    "LG4A3-P-L3-05-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V10-key.svg": {
+      "sha256": "f906f81a7df502cb4154b8d99e64fd4e319cd3c60615c1f3a5a5fbf8fa8d33f5",
+      "bytes": 27102
+    },
+    "LG4A3-P-L3-05-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V11-key.svg": {
+      "sha256": "d159cfb4df7eebe45fbf78182e2eca74cfe156d86d2c87affeea79d34c99e850",
+      "bytes": 27094
+    },
+    "LG4A3-P-L3-05-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V12-key.svg": {
+      "sha256": "91c8aff744f74c2933149cc29394784d65dda9bc4263633fe3a3ad687a5be62e",
+      "bytes": 27095
+    },
+    "LG4A3-P-L3-05-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V13-key.svg": {
+      "sha256": "b8d4f24a660859a35a6b5b849beadcf9e1c4c9b0b5861f14406667b779dea4c0",
+      "bytes": 27091
+    },
+    "LG4A3-P-L3-05-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V14-key.svg": {
+      "sha256": "1c963ea294d89a97b2950fa9179973b285bdb174339ebf04f6ecc39a9663f58f",
+      "bytes": 27091
+    },
+    "LG4A3-P-L3-05-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V15-key.svg": {
+      "sha256": "1c55227a6c00449fca91b7f2c1b36cdb78ecafa8273106d5e53ce8a059e59359",
+      "bytes": 27098
+    },
+    "LG4A3-P-L3-05-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V16-key.svg": {
+      "sha256": "d8d4034eba4d884928aa673f46f3c890cadb3d0642ee12478a2bfbff293df43b",
+      "bytes": 27093
+    },
+    "LG4A3-P-L3-05-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V17-key.svg": {
+      "sha256": "5db68efc739d04318e017c4ff092ec9ab4de5b47eb9b407de3f5afd7c3c87c55",
+      "bytes": 27089
+    },
+    "LG4A3-P-L3-05-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V18-key.svg": {
+      "sha256": "a917435c432a100e5bfbc5d475e9d2d06d66d8541e8fc685d90a798fa2f92ff5",
+      "bytes": 27101
+    },
+    "LG4A3-P-L3-05-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V19-key.svg": {
+      "sha256": "f73d29fa389fa82f0b708af697b9a503150db41fa5fe46bb21b3dbe483011296",
+      "bytes": 27089
+    },
+    "LG4A3-P-L3-05-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-05-V20-key.svg": {
+      "sha256": "af5a7716d00de81b62e1b949bd0562294e974ee7ece1c12454873bc6ff3eb7d4",
+      "bytes": 27092
+    },
+    "LG4A3-P-L3-05-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-06-V01-key.svg": {
+      "sha256": "e24d13d62fc431f988fa2605877699cbcb38ee46d4d7a8bf7d72bd164ac05b12",
+      "bytes": 18567
+    },
+    "LG4A3-P-L3-06-V01-question.svg": {
+      "sha256": "030d100908e5473b8311478d74858ecdcfefec30bc10d6ec0c35417825384710",
+      "bytes": 17497
+    },
+    "LG4A3-P-L3-06-V02-key.svg": {
+      "sha256": "b9210cb2277419138a92c9f03e11b1a9fe7708f224000676380bf2003154bfd1",
+      "bytes": 18756
+    },
+    "LG4A3-P-L3-06-V02-question.svg": {
+      "sha256": "e3921d8ef092920a9501ae8bc87bd8315141d54f40db2e6c394e473cca4bed16",
+      "bytes": 17688
+    },
+    "LG4A3-P-L3-06-V03-key.svg": {
+      "sha256": "3b6355de83c5b2c08769787ef879d625d39e05f41d7499be97c1b2fefb7df2af",
+      "bytes": 19671
+    },
+    "LG4A3-P-L3-06-V03-question.svg": {
+      "sha256": "fffac3ae1201f336fc8c970d49b600855bdb36d3eb3a1d7fc0799735fdd586d9",
+      "bytes": 18601
+    },
+    "LG4A3-P-L3-06-V04-key.svg": {
+      "sha256": "27811303a302b4c7dac0424789ee27ec8f3efbdb5edd064f8d11f7fd89a0e163",
+      "bytes": 19987
+    },
+    "LG4A3-P-L3-06-V04-question.svg": {
+      "sha256": "6acf8bbfe69cd39ec0b04394364eec31772884793ea161300de0b5b79bb917e5",
+      "bytes": 18919
+    },
+    "LG4A3-P-L3-06-V05-key.svg": {
+      "sha256": "24eb89a250f2f40cbd187e6eda1d7490d7308bcb42df5c5d43a66a9195f96f75",
+      "bytes": 19585
+    },
+    "LG4A3-P-L3-06-V05-question.svg": {
+      "sha256": "f62844ae777ef9a2419ee9a32369118bbbbf9825b7234c2344b5c26c8099c12b",
+      "bytes": 18517
+    },
+    "LG4A3-P-L3-06-V06-key.svg": {
+      "sha256": "b69dd88e232556a5a9787e640e096b5fcff1503dfcdc8bb27759a74e7286151a",
+      "bytes": 19829
+    },
+    "LG4A3-P-L3-06-V06-question.svg": {
+      "sha256": "3f9affa358846628022fa9d218b85e4d199a110f8f2394d8eaf0feff0e589d48",
+      "bytes": 18759
+    },
+    "LG4A3-P-L3-06-V07-key.svg": {
+      "sha256": "0edc1e55272d80932f66fa7dba83fbf0ae4ff89d448182c201a4c6f86520e321",
+      "bytes": 18309
+    },
+    "LG4A3-P-L3-06-V07-question.svg": {
+      "sha256": "12578e1ad568432f548b53e34a39eaa121d73072b43daeee4e67470a5ab37520",
+      "bytes": 17243
+    },
+    "LG4A3-P-L3-06-V08-key.svg": {
+      "sha256": "a78c63a45619e820c46e6ecef366184ac213a3a7349df607c7ae7300101b57c0",
+      "bytes": 19584
+    },
+    "LG4A3-P-L3-06-V08-question.svg": {
+      "sha256": "653fc747d74fef964828cde70b343f40fa63bb0e7249cb73fab2632d0c31dabc",
+      "bytes": 18514
+    },
+    "LG4A3-P-L3-06-V09-key.svg": {
+      "sha256": "30516f2289769a5ae13169d7eb2ee248de0c808c7cfaa7bfb1af8b23996aecc8",
+      "bytes": 18859
+    },
+    "LG4A3-P-L3-06-V09-question.svg": {
+      "sha256": "d3d5a388ab1c2822169d3d72465ee0ba117a70b10065208edf0b90ef0dc51780",
+      "bytes": 17789
+    },
+    "LG4A3-P-L3-06-V10-key.svg": {
+      "sha256": "95821e352fad3e383cc986dbb1338b9d25a820485811a359e2ce960b5ef69b13",
+      "bytes": 16757
+    },
+    "LG4A3-P-L3-06-V10-question.svg": {
+      "sha256": "139d0cae4b82d35426ce71c6bf45bdf0f69f93f3ad0052302e9648182c68ecef",
+      "bytes": 15689
+    },
+    "LG4A3-P-L3-06-V11-key.svg": {
+      "sha256": "1b54ff791446620a909b478efd76765eaf6f791d55ad463cb49a0a6554e627e2",
+      "bytes": 18001
+    },
+    "LG4A3-P-L3-06-V11-question.svg": {
+      "sha256": "aa2bd6f834aa3194cad97f97bc9faf054bf65a5e40f5394a9ed3893049dc5ed4",
+      "bytes": 16934
+    },
+    "LG4A3-P-L3-06-V12-key.svg": {
+      "sha256": "29d9d6c9ec133f8ad7c041445b9d499cf7175581bb76d895b8b2922c70cc9449",
+      "bytes": 19208
+    },
+    "LG4A3-P-L3-06-V12-question.svg": {
+      "sha256": "c229d8021fe7de03723ab2cb92a2f233d27dbc6c6e9b61117e9e0d645224f1b6",
+      "bytes": 18138
+    },
+    "LG4A3-P-L3-06-V13-key.svg": {
+      "sha256": "3050473046284118ae7c88df02829f9f7eb11c40274f496bfb969753b0e1b55d",
+      "bytes": 18163
+    },
+    "LG4A3-P-L3-06-V13-question.svg": {
+      "sha256": "ebee4c63c726940fcac2c09813bc5575af7eb4e8f343d27d364a0af2820c44ec",
+      "bytes": 17095
+    },
+    "LG4A3-P-L3-06-V14-key.svg": {
+      "sha256": "23fc5dab8b4064f2cf264f4b1f053449e18b4ce0c7fce0297c120324dcfab898",
+      "bytes": 16760
+    },
+    "LG4A3-P-L3-06-V14-question.svg": {
+      "sha256": "4e3262835e0399ffbfa318eb6e440325efb988ae1657bb129c042a1f7282267c",
+      "bytes": 15690
+    },
+    "LG4A3-P-L3-06-V15-key.svg": {
+      "sha256": "5e05343fd1d6b44640df3e5b4afa03242dce5dbef05326e7366384a33bbc165b",
+      "bytes": 19717
+    },
+    "LG4A3-P-L3-06-V15-question.svg": {
+      "sha256": "0505e13c5e9de937eb61d1376f3d8e8910a6eecf2a89cbe20d86a24b82b7fae8",
+      "bytes": 18647
+    },
+    "LG4A3-P-L3-06-V16-key.svg": {
+      "sha256": "89950b8aee2313844f15d73147dd20194870dfe05944b73b4d32980bfe5244ba",
+      "bytes": 18756
+    },
+    "LG4A3-P-L3-06-V16-question.svg": {
+      "sha256": "f01806a7b515da198d731baaf2efe1e8f21c7e578645c73f9493240ccf48498b",
+      "bytes": 17686
+    },
+    "LG4A3-P-L3-06-V17-key.svg": {
+      "sha256": "f033f9ef0afb5a827015904a7e350f3c72d48475848dd4c7ccc302aa326b5bed",
+      "bytes": 18517
+    },
+    "LG4A3-P-L3-06-V17-question.svg": {
+      "sha256": "ab01a3c363c2537666bf0cc3a6f562564bf0ed6f66e54a4bdce7ae8cb59008a6",
+      "bytes": 17447
+    },
+    "LG4A3-P-L3-06-V18-key.svg": {
+      "sha256": "007350e6968bd5d7bd681133c45f110785513f429fb79a2c9cad05e6ca7df82a",
+      "bytes": 16763
+    },
+    "LG4A3-P-L3-06-V18-question.svg": {
+      "sha256": "088339e9c232cee9cb2f6286f029a2b9d8464def14fab484c1109ebc27a15f6a",
+      "bytes": 15693
+    },
+    "LG4A3-P-L3-06-V19-key.svg": {
+      "sha256": "1f533e2c16c9fda6d5b2350e05a9ef184af9221123c233433265f080fc2ec40d",
+      "bytes": 19709
+    },
+    "LG4A3-P-L3-06-V19-question.svg": {
+      "sha256": "9ad8d78c30ba748756ab5178533cc603507c4052f39bec3b1dfcf2ef05bd1047",
+      "bytes": 18639
+    },
+    "LG4A3-P-L3-06-V20-key.svg": {
+      "sha256": "046c01bad52fdf5416e4fc2835e6686a52fa748544e895652af11ebaa3db63c0",
+      "bytes": 19582
+    },
+    "LG4A3-P-L3-06-V20-question.svg": {
+      "sha256": "c7ec1f9fd282e68825a37d375c84c7042d76c4ad05701ebee8a45ebe50f9569b",
+      "bytes": 18512
+    },
+    "LG4A3-P-L3-07-V01-key.svg": {
+      "sha256": "d1a57f6ef618fd4bd98cb21259373e5ea77841e909798763fce8a54c310332d7",
+      "bytes": 27699
+    },
+    "LG4A3-P-L3-07-V01-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V02-key.svg": {
+      "sha256": "dec25c3f8d0f8c7075f84b3c804fc9c6c86bfbb5d652ca175cc883aafa2bdc4e",
+      "bytes": 27696
+    },
+    "LG4A3-P-L3-07-V02-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V03-key.svg": {
+      "sha256": "19243ee3b615ea92543841d1e93975891306f2f7b9f9c2e0007801b8a9c8da53",
+      "bytes": 27701
+    },
+    "LG4A3-P-L3-07-V03-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V04-key.svg": {
+      "sha256": "153582eeba4eb74e823475afa6d5acf7e1ee5af72531c8375477da81de8a8949",
+      "bytes": 27702
+    },
+    "LG4A3-P-L3-07-V04-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V05-key.svg": {
+      "sha256": "6598f64956d8f5c3ab923c84782b2aaf5a74ef4e2245e8262e094507072d8ccd",
+      "bytes": 27706
+    },
+    "LG4A3-P-L3-07-V05-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V06-key.svg": {
+      "sha256": "233251a4359e0f39d8ad8a0a7fcef89880086ffa5e1a79988dde2d0c7308c819",
+      "bytes": 27698
+    },
+    "LG4A3-P-L3-07-V06-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V07-key.svg": {
+      "sha256": "3caae5d3443c40f21ddb79bb75ef54925c1a913e9a2a3e5464cb0364f39a5a4a",
+      "bytes": 27693
+    },
+    "LG4A3-P-L3-07-V07-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V08-key.svg": {
+      "sha256": "00f1016d828482ad452e15adade6907b94c567b266946421d71b55ba4627ca32",
+      "bytes": 27700
+    },
+    "LG4A3-P-L3-07-V08-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V09-key.svg": {
+      "sha256": "bac0f6a318ea1bfecd852594a424850085e2fb844390dedd5579afea0473cb8f",
+      "bytes": 27697
+    },
+    "LG4A3-P-L3-07-V09-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V10-key.svg": {
+      "sha256": "cb3d797f402d9491a5910d79d44ac9f561eea44c4b7668542febff6ab90fe7a8",
+      "bytes": 27695
+    },
+    "LG4A3-P-L3-07-V10-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V11-key.svg": {
+      "sha256": "d6a12fa465ca786e86f6a1c8db49f3a6ce8de46c7c73c7e544ade0ff9993847a",
+      "bytes": 27693
+    },
+    "LG4A3-P-L3-07-V11-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V12-key.svg": {
+      "sha256": "3ea8b84f3bfa740ef9b1e15a0c1f283955436a062cf98ef2c56af173d115ebb0",
+      "bytes": 27699
+    },
+    "LG4A3-P-L3-07-V12-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V13-key.svg": {
+      "sha256": "0912842b1131109ab566880cfb3f08f74c93847e25445779293463748905503b",
+      "bytes": 27690
+    },
+    "LG4A3-P-L3-07-V13-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V14-key.svg": {
+      "sha256": "23ee0667f2323a43b1e417d1ed79d21e675ed2c0ee3701a0f45d9a9ed97845c3",
+      "bytes": 27693
+    },
+    "LG4A3-P-L3-07-V14-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V15-key.svg": {
+      "sha256": "1d342ce35038ec0e2c38b50c588d41db12b931d47217e59ffd573dac42c71c8e",
+      "bytes": 27704
+    },
+    "LG4A3-P-L3-07-V15-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V16-key.svg": {
+      "sha256": "311a0b168fc2b844f4723260c31574f4c3cde410396ed2033575a98ffa011cd6",
+      "bytes": 27699
+    },
+    "LG4A3-P-L3-07-V16-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V17-key.svg": {
+      "sha256": "9a13056e51085795796773e3f8fbfaec8369c64da0cff6016b63bd5e971a0700",
+      "bytes": 27692
+    },
+    "LG4A3-P-L3-07-V17-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V18-key.svg": {
+      "sha256": "c76fdaef886884874f17ce646df9a571f93e9be2a5745dba0c50edba6f69d9e0",
+      "bytes": 27691
+    },
+    "LG4A3-P-L3-07-V18-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V19-key.svg": {
+      "sha256": "5697c03bb91f4d7d5d9acf1b79dcd4a3eeb6afeec3598bd7ee8a18d36ecec27f",
+      "bytes": 27692
+    },
+    "LG4A3-P-L3-07-V19-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    },
+    "LG4A3-P-L3-07-V20-key.svg": {
+      "sha256": "d6be5a627791e1fa865f51c8a1f59d8436b2f489186a7ec3ab6c5a3f0fde56d5",
+      "bytes": 27703
+    },
+    "LG4A3-P-L3-07-V20-question.svg": {
+      "sha256": "4f8a05a71b5c168c75d5b229b26d24ed9bac8f7c7f4c3ffbfca2265f63f5909b",
+      "bytes": 25404
+    }
+  }
+}

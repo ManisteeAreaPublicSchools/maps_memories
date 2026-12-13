@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "assets_registered": 340,
+  "http200": 340,
+  "unregistered_404": true,
+  "svg_xml_valid": true,
+  "registered_district_tool_sha256": "a90a2e01552a940aec579a09d41cf6d5ae11fb2e59efe2a0bc286dfefea52e25"
+}

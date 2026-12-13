@@ -1,0 +1,9 @@
+{
+  "one_click_practice_approval": "PASS",
+  "reference_variant_6_persisted": true,
+  "assessment_eligibility_remains_false": true,
+  "unrelated_families_unchanged": true,
+  "stale_sha_rejected": true,
+  "archived_family_rejected": true,
+  "required_full_20_variants": true
+}

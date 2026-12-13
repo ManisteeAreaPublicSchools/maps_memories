@@ -1,0 +1,11 @@
+test_actual_http_get_images_and_denied_arbitrary_asset (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_actual_http_get_images_and_denied_arbitrary_asset) ... ok
+test_all_24_families_and_24_teacher_visible_versions (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_all_24_families_and_24_teacher_visible_versions) ... ok
+test_all_576_SVGs_are_valid_and_blank_graphs_answer_neutral (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_all_576_SVGs_are_valid_and_blank_graphs_answer_neutral) ... ok
+test_all_576_assets_in_exact_server_whitelist (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_all_576_assets_in_exact_server_whitelist) ... ok
+test_marks_lie_on_exact_lines_and_no_open_point_markers (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_marks_lie_on_exact_lines_and_no_open_point_markers) ... ok
+test_x_y_convention_and_graph_references (test_fourweek_lg4a3_practice_reserve.TestLG4a3PracticeReserve.test_x_y_convention_and_graph_references) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.926s
+
+OK

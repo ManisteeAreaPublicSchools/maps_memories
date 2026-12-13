@@ -1,0 +1,221 @@
+{
+  "status": "PASS",
+  "source_preservation_assertions_and_math_checks": 9157,
+  "approved_families": 24,
+  "new_practice_variants": 288,
+  "source_assessment_versions": 288,
+  "new_SVG_assets": 576,
+  "family_counts": {
+    "E01": 12,
+    "E02": 12,
+    "E03": 12,
+    "E04": 12,
+    "E05": 12,
+    "E06": 12,
+    "E07": 12,
+    "M01": 12,
+    "M02": 12,
+    "M03": 12,
+    "M04": 12,
+    "M05": 12,
+    "M06": 12,
+    "M07": 12,
+    "H01": 12,
+    "H02": 12,
+    "H03": 12,
+    "H04": 12,
+    "H05": 12,
+    "H06": 12,
+    "H07": 12,
+    "X01": 12,
+    "X02": 12,
+    "X03": 12
+  },
+  "random_sample_size": 72,
+  "random_sample": [
+    {
+      "id": "LG4A3-E01-V13",
+      "kind": "E01",
+      "answer": "\\(y=4x-5\\); y-intercept \\((0,-5)\\). The key shows the complete line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E02-V15",
+      "kind": "E02",
+      "answer": "\\(y=-x+6\\); y-intercept \\((0,6)\\). The key shows the complete line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E03-V20",
+      "kind": "E03",
+      "answer": "\\(y=0.5\\); a horizontal line through \\((0,0.5)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E04-V17",
+      "kind": "E04",
+      "answer": "\\(x=2.5\\); a vertical line through \\((2.5,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E05-V24",
+      "kind": "E05",
+      "answer": "\\(y=x-1\\); passes through \\((-4,-5)\\) with slope \\(1\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E06-V14",
+      "kind": "E06",
+      "answer": "\\(y=\\frac{4}{7}x-4\\); intercepts \\((0,-4)\\) and \\((7,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-E07-V22",
+      "kind": "E07",
+      "answer": "\\(y=\\frac{2}{3}x+2\\); y-intercept \\((0,2)\\). The key shows the complete line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M01-V22",
+      "kind": "M01",
+      "answer": "\\(y=-\\frac{1}{2}x+6\\); y-intercept \\((0,6)\\). The key shows the complete line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M02-V23",
+      "kind": "M02",
+      "answer": "\\(y=\\frac{1}{3}x+7\\); passes through \\((-6,5)\\) with slope \\(\\frac{1}{3}\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M03-V15",
+      "kind": "M03",
+      "answer": "\\(y=-\\frac{4}{7}x+4\\); y-intercept \\((0,4)\\); x-intercept \\((7,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M04-V14",
+      "kind": "M04",
+      "answer": "\\(y=-5x+40\\) for \\(0\\le x\\le 8\\); endpoints \\((0,40)\\) and \\((8,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M05-V21",
+      "kind": "M05",
+      "answer": "\\(y=2x-2\\); y-intercept \\((0,-2)\\); x-intercept \\((1,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M06-V21",
+      "kind": "M06",
+      "answer": "\\(y=\\frac{3}{5}x-7\\); y-intercept \\((0,-7)\\). The key shows the complete line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M07-V13",
+      "kind": "M07",
+      "answer": "\\(y=2x-5\\) for \\(0\\le x\\le 4\\); endpoints \\((0,-5)\\) and \\((4,3)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H01-V18",
+      "kind": "H01",
+      "answer": "\\(y=\\frac{6}{7}x+6\\); y-intercept \\((0,6)\\); x-intercept \\((-7,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H02-V18",
+      "kind": "H02",
+      "answer": "\\(y=-\\frac{3}{4}x\\); passes through \\((4,-3)\\) with slope \\(-\\frac{3}{4}\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H03-V18",
+      "kind": "H03",
+      "answer": "Line A: \\(y=\\frac{3}{2}x-4\\); Line B: \\(y=-2x+3\\); intersection \\((2,-1)\\).",
+      "graphs": 2
+    },
+    {
+      "id": "LG4A3-H04-V16",
+      "kind": "H04",
+      "answer": "\\(y=-4x+64\\) for \\(0\\le x\\le 9\\); endpoint \\((9,28)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H05-V21",
+      "kind": "H05",
+      "answer": "Line A: \\(x=-6\\); Line B: \\(y=5\\); intersection \\((-6,5)\\).",
+      "graphs": 2
+    },
+    {
+      "id": "LG4A3-H06-V21",
+      "kind": "H06",
+      "answer": "\\(y=21x+330\\) for \\(0\\le x\\le 8\\); endpoints \\((0,330)\\) and \\((8,498)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H07-V24",
+      "kind": "H07",
+      "answer": "\\(y=-x+4\\); y-intercept \\((0,4)\\); x-intercept \\((4,0)\\); the two forms describe exactly the same line.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-X01-V21",
+      "kind": "X01",
+      "answer": "One valid example is \\(y=-\\frac{3}{4}x+2\\) through \\((4,-1)\\). Other lines satisfying all three conditions are also correct.",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-X02-V19",
+      "kind": "X02",
+      "answer": "(a) \\(m=1\\); (b) \\(y=x+1\\), through \\((-5,-4)\\) and \\((5,6)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-X03-V14",
+      "kind": "X03",
+      "answer": "Line A: \\(y_A=4x+13\\); Line B: \\(y_B=4x+17\\); parallel, separated by $4.",
+      "graphs": 2
+    },
+    {
+      "id": "LG4A3-M05-V22",
+      "kind": "M05",
+      "answer": "\\(y=2x-4\\); y-intercept \\((0,-4)\\); x-intercept \\((2,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-H01-V21",
+      "kind": "H01",
+      "answer": "\\(y=\\frac{7}{6}x+7\\); y-intercept \\((0,7)\\); x-intercept \\((-6,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M03-V15",
+      "kind": "M03",
+      "answer": "\\(y=-\\frac{4}{7}x+4\\); y-intercept \\((0,4)\\); x-intercept \\((7,0)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-X02-V17",
+      "kind": "X02",
+      "answer": "(a) \\(m=-1\\); (b) \\(y=-x-2\\), through \\((-3,1)\\) and \\((1,-3)\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M02-V15",
+      "kind": "M02",
+      "answer": "\\(y=\\frac{1}{3}x-2\\); passes through \\((-6,-4)\\) with slope \\(\\frac{1}{3}\\).",
+      "graphs": 1
+    },
+    {
+      "id": "LG4A3-M02-V24",
+      "kind": "M02",
+      "answer": "\\(y=\\frac{3}{4}x+7\\); passes through \\((-8,1)\\) with slope \\(\\frac{3}{4}\\).",
+      "graphs": 1
+    }
+  ],
+  "all_earlier_families_original_content_unchanged": true,
+  "student_release_gate": "NOT_PUBLISHED",
+  "source_sha256": "a1abdf080f6da30fd53f80add10696aae4f65eb0c7a76a18e2c77553495a8893",
+  "updated_sha256": "0cfab34a62ca7e78f306587bf6d57369454dc4cf1079b990e48d5c3af1d954fe"
+}

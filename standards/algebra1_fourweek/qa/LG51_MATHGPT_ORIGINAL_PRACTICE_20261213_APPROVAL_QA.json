@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "same_origin_direct_approval_module": "verified",
+  "chapter5a_state_readback": true,
+  "atomic_reclassification_and_approval": "hard",
+  "fourteenth_version_reviewed": true,
+  "stale_source_SHA_rejected": true,
+  "archived_families_rejected": true,
+  "assessment_families_rejected": true,
+  "unrelated_families_semantically_preserved": 240,
+  "assessment_scope_sha_unchanged": true
+}

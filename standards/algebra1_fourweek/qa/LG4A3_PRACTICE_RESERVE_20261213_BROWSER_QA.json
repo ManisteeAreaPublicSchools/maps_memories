@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "browser": "Chromium",
+  "sample_families": 24,
+  "sample_student_grids": 24,
+  "sample_teacher_keys": 24,
+  "mathjax_nodes": 362,
+  "mathjax_errors": 0,
+  "browser_errors": [],
+  "desktop_overflow": [],
+  "mobile_overflow": [],
+  "mobile_width": 390,
+  "image_route_statuses": 48,
+  "all_image_routes_HTTP_200": true,
+  "production_styles": true,
+  "routing_method": "Playwright exact production server STATIC allowlist interception; Python HTTP GET checks separately"
+}

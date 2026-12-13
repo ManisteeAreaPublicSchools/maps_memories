@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "tested_goal": "ALG1-S5a.2",
+  "atomic_approval_and_level_change": true,
+  "stale_SHA_rejected": true,
+  "archived_rejected": true,
+  "assessment_rejected": true,
+  "scope_preserved": true,
+  "unrelated_families_preserved": 267
+}

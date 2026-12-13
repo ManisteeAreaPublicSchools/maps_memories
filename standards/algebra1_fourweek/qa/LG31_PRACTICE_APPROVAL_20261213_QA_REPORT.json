@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "job": "LG 3.1 Practice approval workflow correction",
+  "new_mathgpt_families_final_teacher_approved": 27,
+  "approved_question_variants_unchanged": 540,
+  "archived_historical_families_unchanged": 53,
+  "LG3_2_and_3_3_review_notes_preserved_unapplied": 81,
+  "unrelated_family_object_changes": 0,
+  "assessment_source_changes": 0,
+  "direct_review_semantics": "local same-origin approved family, selected level, current version, exact SHA-256, re-read bank; no second approval",
+  "teacher_viewer_filters": {
+    "needs": 0,
+    "approved": 27,
+    "all_archive": 80
+  },
+  "backend_regression": "PASS: real local HTTP 200/403/409, stale SHA, archived block, source preservation, no Assessment scope changes",
+  "browser_regression": "PASS: complete teacher approval preview, archive filter, one-click change of level, desktop and mobile 0 overflow; browser fixture used local route/read mocks because localhost navigation is blocked in test environment",
+  "viewer_regression_assertions": 885,
+  "math_content": "No question, answer or solution text changed in the 540 approved variants. Earlier 5,900-expression MathJax QA still applies.",
+  "only_approved_27_changed": "Yes, all older Practice/Assessment family objects untouched",
+  "delivery": "curriculum_transfer/3 local-only ZIP; no GitHub writes, no Drive uploads"
+}

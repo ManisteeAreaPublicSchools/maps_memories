@@ -1,0 +1,687 @@
+{
+  "status": "PASS",
+  "new_families": 27,
+  "new_variants": 540,
+  "active_4a2_archived": 29,
+  "existing_4a2_archives_preserved": 55,
+  "unrelated_family_changes": 0,
+  "original_assessment_variants_changed": 0,
+  "new_graph_assets": 120,
+  "assertions": 7264,
+  "per_family_assertions": {
+    "LG4A2-P-L1-01": 202,
+    "LG4A2-P-L1-02": 202,
+    "LG4A2-P-L1-03": 242,
+    "LG4A2-P-L1-04": 242,
+    "LG4A2-P-L1-05": 202,
+    "LG4A2-P-L1-06": 202,
+    "LG4A2-P-L1-07": 242,
+    "LG4A2-P-L2-01": 262,
+    "LG4A2-P-L2-02": 362,
+    "LG4A2-P-L2-03": 202,
+    "LG4A2-P-L2-04": 262,
+    "LG4A2-P-L2-05": 222,
+    "LG4A2-P-L2-06": 302,
+    "LG4A2-P-L2-07": 222,
+    "LG4A2-P-L3-01": 262,
+    "LG4A2-P-L3-02": 222,
+    "LG4A2-P-L3-03": 222,
+    "LG4A2-P-L3-04": 342,
+    "LG4A2-P-L3-05": 242,
+    "LG4A2-P-L3-06": 222,
+    "LG4A2-P-L3-07": 262,
+    "LG4A2-P-EXP-01": 282,
+    "LG4A2-P-EXP-02": 222,
+    "LG4A2-P-EXP-03": 202,
+    "LG4A2-P-EXT-01": 222,
+    "LG4A2-P-EXT-02": 242,
+    "LG4A2-P-EXT-03": 242
+  },
+  "spot_sample_size": 107,
+  "spot_samples": [
+    {
+      "family_id": "LG4A2-P-L1-01",
+      "version": 5,
+      "prompt_text": "Write the equation of the line with slope \\(2\\) and \\(y\\)-intercept \\(1\\). Write your answer in slope-intercept form.",
+      "answer": "\\(y=2x+1\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-01",
+      "version": 10,
+      "prompt_text": "Write the equation of the line with slope \\(1\\) and \\(y\\)-intercept \\(-4\\). Write your answer in slope-intercept form.",
+      "answer": "\\(y=x-4\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-02",
+      "version": 1,
+      "prompt_text": "For the equation \\(y=-\\frac{4}{5}x+6\\): Identify the rate of change. Identify the starting value. Explain what each value tells you about the graph.",
+      "answer": "Slope \\(-\\frac{4}{5}\\); starting value \\(6\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-02",
+      "version": 2,
+      "prompt_text": "For the equation \\(y=\\frac{1}{3}x+9\\): Identify the rate of change. Identify the starting value. Explain what each value tells you about the graph.",
+      "answer": "Slope \\(\\frac{1}{3}\\); starting value \\(9\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-02",
+      "version": 12,
+      "prompt_text": "For the equation \\(y=-\\frac{1}{2}x-1\\): Identify the rate of change. Identify the starting value. Explain what each value tells you about the graph.",
+      "answer": "Slope \\(-\\frac{1}{2}\\); starting value \\(-1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-02",
+      "version": 14,
+      "prompt_text": "For the equation \\(y=-\\frac{1}{2}x+2\\): Identify the rate of change. Identify the starting value. Explain what each value tells you about the graph.",
+      "answer": "Slope \\(-\\frac{1}{2}\\); starting value \\(2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-02",
+      "version": 20,
+      "prompt_text": "For the equation \\(y=\\frac{1}{3}x-3\\): Identify the rate of change. Identify the starting value. Explain what each value tells you about the graph.",
+      "answer": "Slope \\(\\frac{1}{3}\\); starting value \\(-3\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 2,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(7\\) \\(10\\) \\(13\\) \\(16\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=3x+7\\); check \\(y(2)=13\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 6,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(3\\) \\(0\\) \\(-3\\) \\(-6\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=-3x+3\\); check \\(y(2)=-3\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 10,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(-5\\) \\(-7\\) \\(-9\\) \\(-11\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=-2x-5\\); check \\(y(2)=-9\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 13,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(-5\\) \\(-3\\) \\(-1\\) \\(1\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=2x-5\\); check \\(y(2)=-1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 19,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(8\\) \\(6\\) \\(4\\) \\(2\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=-2x+8\\); check \\(y(2)=4\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-03",
+      "version": 20,
+      "prompt_text": "Write an equation for the linear relationship in the table. x \\(0\\) \\(1\\) \\(2\\) \\(3\\) y \\(-4\\) \\(-2\\) \\(0\\) \\(2\\) Then verify your equation using the row with \\(x=2\\).",
+      "answer": "\\(y=2x-4\\); check \\(y(2)=0\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 1,
+      "prompt_text": "A line passes through \\((0,-2)\\) and \\((1,0)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(2\\); intercept \\(-2\\); \\(y=2x-2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 2,
+      "prompt_text": "A line passes through \\((0,-2)\\) and \\((1,-4)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(-2\\); intercept \\(-2\\); \\(y=-2x-2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 3,
+      "prompt_text": "A line passes through \\((0,4)\\) and \\((1,2)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(-2\\); intercept \\(4\\); \\(y=-2x+4\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 11,
+      "prompt_text": "A line passes through \\((0,6)\\) and \\((1,8)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(2\\); intercept \\(6\\); \\(y=2x+6\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 12,
+      "prompt_text": "A line passes through \\((0,4)\\) and \\((1,6)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(2\\); intercept \\(4\\); \\(y=2x+4\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-04",
+      "version": 18,
+      "prompt_text": "A line passes through \\((0,-2)\\) and \\((1,-5)\\). Find the slope. Identify the \\(y\\)-intercept. Write the equation in slope-intercept form.",
+      "answer": "Slope \\(-3\\); intercept \\(-2\\); \\(y=-3x-2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-05",
+      "version": 4,
+      "prompt_text": "A music club account starts with \\(14\\) dollars and increases by \\(13\\) dollars each week. Let \\(x\\) count the weeks and \\(y\\) represent the total. Write the equation for \\(y\\) in terms of \\(x\\). Identify the slope and starting value, including their meanings.",
+      "answer": "\\(y=13x+14\\); rate \\(13\\) per week; starting amount \\(14\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-05",
+      "version": 8,
+      "prompt_text": "A music club account starts with \\(54\\) dollars and increases by \\(6\\) dollars each month. Let \\(x\\) count the months and \\(y\\) represent the total. Write the equation for \\(y\\) in terms of \\(x\\). Identify the slope and starting value, including their meanings.",
+      "answer": "\\(y=6x+54\\); rate \\(6\\) per month; starting amount \\(54\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-05",
+      "version": 12,
+      "prompt_text": "A club participation fund starts with \\(20\\) dollars and increases by \\(3\\) dollars each week. Let \\(x\\) count the weeks and \\(y\\) represent the total. Write the equation for \\(y\\) in terms of \\(x\\). Identify the slope and starting value, including their meanings.",
+      "answer": "\\(y=3x+20\\); rate \\(3\\) per week; starting amount \\(20\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-05",
+      "version": 18,
+      "prompt_text": "A community garden fund starts with \\(24\\) dollars and increases by \\(8\\) dollars each day. Let \\(x\\) count the days and \\(y\\) represent the total. Write the equation for \\(y\\) in terms of \\(x\\). Identify the slope and starting value, including their meanings.",
+      "answer": "\\(y=8x+24\\); rate \\(8\\) per day; starting amount \\(24\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-06",
+      "version": 4,
+      "prompt_text": "A line crosses the \\(y\\)-axis at \\(-4\\) and falls \\(3\\) units for every 1 unit it moves to the right. Write its equation in slope-intercept form.",
+      "answer": "\\(y=-3x-4\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-06",
+      "version": 5,
+      "prompt_text": "A line crosses the \\(y\\)-axis at \\(-4\\) and falls \\(1\\) unit for every 1 unit it moves to the right. Write its equation in slope-intercept form.",
+      "answer": "\\(y=-x-4\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-06",
+      "version": 10,
+      "prompt_text": "A line crosses the \\(y\\)-axis at \\(1\\) and falls \\(2\\) units for every 1 unit it moves to the right. Write its equation in slope-intercept form.",
+      "answer": "\\(y=-2x+1\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-06",
+      "version": 13,
+      "prompt_text": "A line crosses the \\(y\\)-axis at \\(1\\) and falls \\(4\\) units for every 1 unit it moves to the right. Write its equation in slope-intercept form.",
+      "answer": "\\(y=-4x+1\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L1-07",
+      "version": 3,
+      "prompt_text": "A line is supposed to pass through \\((3,-1)\\) and have slope \\(-2\\). Two possible equations are \\(y=-2x+5\\) and \\(y=-2x+7\\). Substitute the point into each equation. Determine which is correct and explain why.",
+      "answer": "The first equation, \\(y=-2x+5\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-07",
+      "version": 6,
+      "prompt_text": "A line is supposed to pass through \\((3,-8)\\) and have slope \\(-3\\). Two possible equations are \\(y=-3x-2\\) and \\(y=-3x+1\\). Substitute the point into each equation. Determine which is correct and explain why.",
+      "answer": "The second equation, \\(y=-3x+1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-07",
+      "version": 7,
+      "prompt_text": "A line is supposed to pass through \\((-2,9)\\) and have slope \\(-1\\). Two possible equations are \\(y=-x+7\\) and \\(y=-x+9\\). Substitute the point into each equation. Determine which is correct and explain why.",
+      "answer": "The first equation, \\(y=-x+7\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-07",
+      "version": 12,
+      "prompt_text": "A line is supposed to pass through \\((1,8)\\) and have slope \\(1\\). Two possible equations are \\(y=x+3\\) and \\(y=x+7\\). Substitute the point into each equation. Determine which is correct and explain why.",
+      "answer": "The second equation, \\(y=x+7\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L1-07",
+      "version": 16,
+      "prompt_text": "A line is supposed to pass through \\((-1,0)\\) and have slope \\(1\\). Two possible equations are \\(y=x-1\\) and \\(y=x+1\\). Substitute the point into each equation. Determine which is correct and explain why.",
+      "answer": "The second equation, \\(y=x+1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-01",
+      "version": 16,
+      "prompt_text": "Write an equation for the table. x \\(-5\\) \\(-1\\) \\(3\\) \\(7\\) y \\(14\\) \\(-2\\) \\(-18\\) \\(-34\\) Calculate the slope using two rows. Find the \\(y\\)-intercept. Write the equation. Verify it using one table point.",
+      "answer": "\\(y=-4x-6\\); slope \\(-4\\); intercept \\(-6\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-01",
+      "version": 17,
+      "prompt_text": "Write an equation for the table. x \\(-5\\) \\(-2\\) \\(1\\) \\(4\\) y \\(-11\\) \\(-2\\) \\(7\\) \\(16\\) Calculate the slope using two rows. Find the \\(y\\)-intercept. Write the equation. Verify it using one table point.",
+      "answer": "\\(y=3x+4\\); slope \\(3\\); intercept \\(4\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-01",
+      "version": 18,
+      "prompt_text": "Write an equation for the table. x \\(-3\\) \\(1\\) \\(5\\) \\(9\\) y \\(5\\) \\(-11\\) \\(-27\\) \\(-43\\) Calculate the slope using two rows. Find the \\(y\\)-intercept. Write the equation. Verify it using one table point.",
+      "answer": "\\(y=-4x-7\\); slope \\(-4\\); intercept \\(-7\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-01",
+      "version": 20,
+      "prompt_text": "Write an equation for the table. x \\(-2\\) \\(1\\) \\(4\\) \\(7\\) y \\(4\\) \\(7\\) \\(10\\) \\(13\\) Calculate the slope using two rows. Find the \\(y\\)-intercept. Write the equation. Verify it using one table point.",
+      "answer": "\\(y=x+6\\); slope \\(1\\); intercept \\(6\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-02",
+      "version": 3,
+      "prompt_text": "The graph shows a line through \\((0,4)\\) and \\((4,-8)\\). Use the two points to calculate the slope, then write the equation in slope-intercept form.",
+      "answer": "\\(y=-3x+4\\)"
+    },
+    {
+      "family_id": "LG4A2-P-L2-03",
+      "version": 7,
+      "prompt_text": "Write an equation of the line with slope \\(-4\\) through \\((-1,3)\\). Write point-slope form. Convert to slope-intercept form. Verify that the point satisfies both forms.",
+      "answer": "\\(y-3=-4(x+1)\\); \\(y=-4x-1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-03",
+      "version": 12,
+      "prompt_text": "Write an equation of the line with slope \\(-2\\) through \\((3,-5)\\). Write point-slope form. Convert to slope-intercept form. Verify that the point satisfies both forms.",
+      "answer": "\\(y+5=-2(x-3)\\); \\(y=-2x+1\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-03",
+      "version": 14,
+      "prompt_text": "Write an equation of the line with slope \\(4\\) through \\((1,-5)\\). Write point-slope form. Convert to slope-intercept form. Verify that the point satisfies both forms.",
+      "answer": "\\(y+5=4(x-1)\\); \\(y=4x-9\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-03",
+      "version": 18,
+      "prompt_text": "Write an equation of the line with slope \\(1\\) through \\((-2,-7)\\). Write point-slope form. Convert to slope-intercept form. Verify that the point satisfies both forms.",
+      "answer": "\\(y+7=(x+2)\\); \\(y=x-5\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-04",
+      "version": 1,
+      "prompt_text": "Find the equation of the line through \\((-10,13)\\) and \\((0,5)\\). Calculate the slope. Find the \\(y\\)-intercept. Write the equation in slope-intercept form. Check both points.",
+      "answer": "\\(y=-\\frac{4}{5}x+5\\); slope \\(-\\frac{4}{5}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-04",
+      "version": 2,
+      "prompt_text": "Find the equation of the line through \\((-4,-1)\\) and \\((0,-3)\\). Calculate the slope. Find the \\(y\\)-intercept. Write the equation in slope-intercept form. Check both points.",
+      "answer": "\\(y=-\\frac{1}{2}x-3\\); slope \\(-\\frac{1}{2}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-04",
+      "version": 15,
+      "prompt_text": "Find the equation of the line through \\((-10,8)\\) and \\((5,-1)\\). Calculate the slope. Find the \\(y\\)-intercept. Write the equation in slope-intercept form. Check both points.",
+      "answer": "\\(y=-\\frac{3}{5}x+2\\); slope \\(-\\frac{3}{5}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-04",
+      "version": 20,
+      "prompt_text": "Find the equation of the line through \\((-8,-6)\\) and \\((-4,-1)\\). Calculate the slope. Find the \\(y\\)-intercept. Write the equation in slope-intercept form. Check both points.",
+      "answer": "\\(y=\\frac{5}{4}x+4\\); slope \\(\\frac{5}{4}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-05",
+      "version": 6,
+      "prompt_text": "A water tank contains \\(264\\) liters and decreases at a constant rate of \\(11\\) liters per minute. Let \\(x\\) be time in minutes and \\(y\\) be the amount remaining. Write a linear equation for \\(y\\). Interpret the slope. Interpret the starting value. State a reasonable real-world d",
+      "answer": "\\(y=-11x+264\\); domain \\(0\\le x\\le 24\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-05",
+      "version": 14,
+      "prompt_text": "A water tank contains \\(276\\) liters and decreases at a constant rate of \\(12\\) liters per minute. Let \\(x\\) be time in minutes and \\(y\\) be the amount remaining. Write a linear equation for \\(y\\). Interpret the slope. Interpret the starting value. State a reasonable real-world d",
+      "answer": "\\(y=-12x+276\\); domain \\(0\\le x\\le 23\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-05",
+      "version": 15,
+      "prompt_text": "A supply container contains \\(198\\) units and decreases at a constant rate of \\(9\\) units per day. Let \\(x\\) be time in days and \\(y\\) be the amount remaining. Write a linear equation for \\(y\\). Interpret the slope. Interpret the starting value. State a reasonable real-world doma",
+      "answer": "\\(y=-9x+198\\); domain \\(0\\le x\\le 22\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-05",
+      "version": 20,
+      "prompt_text": "A supply container contains \\(44\\) units and decreases at a constant rate of \\(4\\) units per day. Let \\(x\\) be time in days and \\(y\\) be the amount remaining. Write a linear equation for \\(y\\). Interpret the slope. Interpret the starting value. State a reasonable real-world domai",
+      "answer": "\\(y=-4x+44\\); domain \\(0\\le x\\le 11\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-06",
+      "version": 6,
+      "prompt_text": "Relationship A is \\(y=-2x-8\\). Relationship B is shown in this table. x \\(0\\) \\(2\\) \\(4\\) y \\(7\\) \\(5\\) \\(3\\) Write an equation for Relationship B. Compare slopes. Compare starting values. Which relationship has the greater output at \\(x=5\\)?",
+      "answer": "B: \\(y=-x+7\\); greater at \\(x=5\\): B."
+    },
+    {
+      "family_id": "LG4A2-P-L2-06",
+      "version": 11,
+      "prompt_text": "Relationship A is \\(y=-3x-6\\). Relationship B is shown in this table. x \\(0\\) \\(2\\) \\(4\\) y \\(9\\) \\(11\\) \\(13\\) Write an equation for Relationship B. Compare slopes. Compare starting values. Which relationship has the greater output at \\(x=3\\)?",
+      "answer": "B: \\(y=x+9\\); greater at \\(x=3\\): B."
+    },
+    {
+      "family_id": "LG4A2-P-L2-07",
+      "version": 16,
+      "prompt_text": "Convert the equation \\(y-3=\\frac{1}{3}(x+3)\\) from point-slope to slope-intercept form. Then identify its original point and slope.",
+      "answer": "\\(y=\\frac{1}{3}x+4\\); point \\((-3,3)\\); slope \\(\\frac{1}{3}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L2-07",
+      "version": 19,
+      "prompt_text": "Convert the equation \\(y+8=\\frac{5}{2}(x+2)\\) from point-slope to slope-intercept form. Then identify its original point and slope.",
+      "answer": "\\(y=\\frac{5}{2}x-3\\); point \\((-2,-8)\\); slope \\(\\frac{5}{2}\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-01",
+      "version": 11,
+      "prompt_text": "Find the equation of the line through \\((-4,10)\\) and \\((-2,8)\\). Use the slope formula, write point-slope form, convert to slope-intercept form, and verify both points.",
+      "answer": "\\(y-10=-(x+4)\\); \\(y=-x+6\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-01",
+      "version": 18,
+      "prompt_text": "Find the equation of the line through \\((3,-1)\\) and \\((1,5)\\). Use the slope formula, write point-slope form, convert to slope-intercept form, and verify both points.",
+      "answer": "\\(y+1=-3(x-3)\\); \\(y=-3x+8\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-02",
+      "version": 2,
+      "prompt_text": "A line has equation \\(y=-\\frac{3}{4}x+13\\). A point \\(A(-8,k)\\) lies on the line. Find \\(k\\). Use point A and the slope to write point-slope form. Explain why both forms describe the same line.",
+      "answer": "\\(k=19\\); \\(y-19=-\\frac{3}{4}(x+8)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-02",
+      "version": 9,
+      "prompt_text": "A line has equation \\(y=-\\frac{3}{4}x+4\\). A point \\(A(-12,k)\\) lies on the line. Find \\(k\\). Use point A and the slope to write point-slope form. Explain why both forms describe the same line.",
+      "answer": "\\(k=13\\); \\(y-13=-\\frac{3}{4}(x+12)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-03",
+      "version": 9,
+      "prompt_text": "A club fundraising total starts at \\(53\\) dollars when \\(x=0\\). After \\(5\\) weeks, it has \\(143\\) dollars. Assume constant change. Calculate the rate per week. Write an equation for \\(y\\) after \\(x\\) weeks. Interpret the slope and starting value. Verify both measurements.",
+      "answer": "\\(y=18x+53\\); rate \\(18\\) dollars per week."
+    },
+    {
+      "family_id": "LG4A2-P-L3-03",
+      "version": 10,
+      "prompt_text": "A club fundraising total starts at \\(40\\) dollars when \\(x=0\\). After \\(7\\) weeks, it has \\(152\\) dollars. Assume constant change. Calculate the rate per week. Write an equation for \\(y\\) after \\(x\\) weeks. Interpret the slope and starting value. Verify both measurements.",
+      "answer": "\\(y=16x+40\\); rate \\(16\\) dollars per week."
+    },
+    {
+      "family_id": "LG4A2-P-L3-03",
+      "version": 19,
+      "prompt_text": "A club fundraising total starts at \\(67\\) dollars when \\(x=0\\). After \\(5\\) weeks, it has \\(182\\) dollars. Assume constant change. Calculate the rate per week. Write an equation for \\(y\\) after \\(x\\) weeks. Interpret the slope and starting value. Verify both measurements.",
+      "answer": "\\(y=23x+67\\); rate \\(23\\) dollars per week."
+    },
+    {
+      "family_id": "LG4A2-P-L3-03",
+      "version": 20,
+      "prompt_text": "A savings balance starts at \\(73\\) dollars when \\(x=0\\). After \\(4\\) weeks, it has \\(117\\) dollars. Assume constant change. Calculate the rate per week. Write an equation for \\(y\\) after \\(x\\) weeks. Interpret the slope and starting value. Verify both measurements.",
+      "answer": "\\(y=11x+73\\); rate \\(11\\) dollars per week."
+    },
+    {
+      "family_id": "LG4A2-P-L3-04",
+      "version": 8,
+      "prompt_text": "The coordinate graph shows a line through \\((-3,3)\\) and \\((2,-2)\\); neither given point is the intercept. Calculate the slope. Write a point-slope equation. Convert to slope-intercept form. State the \\(y\\)-intercept.",
+      "answer": "\\(y-3=-(x+3)\\); \\(y=-x\\); intercept \\(0\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-04",
+      "version": 9,
+      "prompt_text": "The coordinate graph shows a line through \\((2,2)\\) and \\((3,4)\\); neither given point is the intercept. Calculate the slope. Write a point-slope equation. Convert to slope-intercept form. State the \\(y\\)-intercept.",
+      "answer": "\\(y-2=2(x-2)\\); \\(y=2x-2\\); intercept \\(-2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-04",
+      "version": 15,
+      "prompt_text": "The coordinate graph shows a line through \\((-1,3)\\) and \\((2,0)\\); neither given point is the intercept. Calculate the slope. Write a point-slope equation. Convert to slope-intercept form. State the \\(y\\)-intercept.",
+      "answer": "\\(y-3=-(x+1)\\); \\(y=-x+2\\); intercept \\(2\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-04",
+      "version": 17,
+      "prompt_text": "The coordinate graph shows a line through \\((3,-3)\\) and \\((-3,3)\\); neither given point is the intercept. Calculate the slope. Write a point-slope equation. Convert to slope-intercept form. State the \\(y\\)-intercept.",
+      "answer": "\\(y+3=-(x-3)\\); \\(y=-x\\); intercept \\(0\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-05",
+      "version": 4,
+      "prompt_text": "Line A passes through \\((-3,10)\\) and \\((1,2)\\). Line B has equation \\(y=-2x+7\\). Find an equation for Line A. Compare the slopes. Explain whether the lines are parallel. Compare their starting values.",
+      "answer": "A: \\(y=-2x+4\\); B: \\(y=-2x+7\\); parallel."
+    },
+    {
+      "family_id": "LG4A2-P-L3-05",
+      "version": 10,
+      "prompt_text": "Line A passes through \\((-2,7)\\) and \\((1,-2)\\). Line B has equation \\(y=-3x-8\\). Find an equation for Line A. Compare the slopes. Explain whether the lines are parallel. Compare their starting values.",
+      "answer": "A: \\(y=-3x+1\\); B: \\(y=-3x-8\\); parallel."
+    },
+    {
+      "family_id": "LG4A2-P-L3-05",
+      "version": 16,
+      "prompt_text": "Line A passes through \\((-2,-10)\\) and \\((1,-4)\\). Line B has equation \\(y=2x-3\\). Find an equation for Line A. Compare the slopes. Explain whether the lines are parallel. Compare their starting values.",
+      "answer": "A: \\(y=2x-6\\); B: \\(y=2x-3\\); parallel."
+    },
+    {
+      "family_id": "LG4A2-P-L3-06",
+      "version": 7,
+      "prompt_text": "A linear relationship has these table entries. x \\(-3\\) \\(0\\) \\(3\\) \\(6\\) y \\(9\\) \\(0\\) \\(-9\\) \\(-18\\) Calculate the slope. Find the \\(y\\)-intercept. Write the equation. Predict \\(y\\) when \\(x=7\\).",
+      "answer": "\\(y=-3x\\); \\(y(7)=-21\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-06",
+      "version": 9,
+      "prompt_text": "A linear relationship has these table entries. x \\(-4\\) \\(0\\) \\(4\\) \\(8\\) y \\(-21\\) \\(-9\\) \\(3\\) \\(15\\) Calculate the slope. Find the \\(y\\)-intercept. Write the equation. Predict \\(y\\) when \\(x=7\\).",
+      "answer": "\\(y=3x-9\\); \\(y(7)=12\\)."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 1,
+      "prompt_text": "A line has slope \\(-2\\) and passes through \\((3,2)\\). A student writes \\(y=-2x+2\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=-2x+8\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 2,
+      "prompt_text": "A line has slope \\(3\\) and passes through \\((-4,-7)\\). A student writes \\(y=3x-7\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=3x+5\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 6,
+      "prompt_text": "A line has slope \\(4\\) and passes through \\((3,13)\\). A student writes \\(y=4x+13\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=4x+1\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 7,
+      "prompt_text": "A line has slope \\(-3\\) and passes through \\((-3,-1)\\). A student writes \\(y=-3x-1\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=-3x-10\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 13,
+      "prompt_text": "A line has slope \\(4\\) and passes through \\((-4,-11)\\). A student writes \\(y=4x-11\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=4x+5\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 16,
+      "prompt_text": "A line has slope \\(-2\\) and passes through \\((-1,10)\\). A student writes \\(y=-2x+10\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=-2x+8\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-L3-07",
+      "version": 20,
+      "prompt_text": "A line has slope \\(-1\\) and passes through \\((-2,2)\\). A student writes \\(y=-x+2\\). Substitute the given point into the student's equation. Explain why it is incorrect. Find the correct equation. Verify it using the given point.",
+      "answer": "\\(y=-x\\); the student used the point's \\(y\\)-value as the intercept."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-01",
+      "version": 8,
+      "prompt_text": "Create a linear relationship with slope \\(-2\\) and starting value \\(-7\\). Write its equation. Make a table containing at least five points. Graph the relationship on the coordinate plane. Explain how the slope and starting value appear in all three representations.",
+      "answer": "\\(y=-2x-7\\); sample table: \\((-2,-3)\\), \\((-1,-5)\\), \\((0,-7)\\), \\((1,-9)\\), \\((2,-11)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-01",
+      "version": 9,
+      "prompt_text": "Create a linear relationship with slope \\(4\\) and starting value \\(-3\\). Write its equation. Make a table containing at least five points. Graph the relationship on the coordinate plane. Explain how the slope and starting value appear in all three representations.",
+      "answer": "\\(y=4x-3\\); sample table: \\((-2,-11)\\), \\((-1,-7)\\), \\((0,-3)\\), \\((1,1)\\), \\((2,5)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-01",
+      "version": 11,
+      "prompt_text": "Create a linear relationship with slope \\(-3\\) and starting value \\(-7\\). Write its equation. Make a table containing at least five points. Graph the relationship on the coordinate plane. Explain how the slope and starting value appear in all three representations.",
+      "answer": "\\(y=-3x-7\\); sample table: \\((-2,-1)\\), \\((-1,-4)\\), \\((0,-7)\\), \\((1,-10)\\), \\((2,-13)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-01",
+      "version": 18,
+      "prompt_text": "Create a linear relationship with slope \\(-1\\) and starting value \\(-4\\). Write its equation. Make a table containing at least five points. Graph the relationship on the coordinate plane. Explain how the slope and starting value appear in all three representations.",
+      "answer": "\\(y=-x-4\\); sample table: \\((-2,-2)\\), \\((-1,-3)\\), \\((0,-4)\\), \\((1,-5)\\), \\((2,-6)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-02",
+      "version": 16,
+      "prompt_text": "Use the line \\(y=2x-1\\). Choose two different points on the line. Write a point-slope equation using each point. Convert both to slope-intercept form. Explain why the point-slope equations look different but represent the same line.",
+      "answer": "One example: \\(y+1=2(x)\\) and \\(y+3=2(x+1)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-02",
+      "version": 17,
+      "prompt_text": "Use the line \\(y=x-4\\). Choose two different points on the line. Write a point-slope equation using each point. Convert both to slope-intercept form. Explain why the point-slope equations look different but represent the same line.",
+      "answer": "One example: \\(y+5=(x+1)\\) and \\(y+3=(x-1)\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-03",
+      "version": 10,
+      "prompt_text": "A equipment rental charges a fixed fee of \\(15\\) dollars plus \\(9\\) dollars for each hour. Let \\(x\\) count hours and \\(y\\) be total cost. Write an equation. Identify the slope and starting value. Create a table for \\(x=0,1,2,3\\). Explain why the model is linear.",
+      "answer": "\\(y=9x+15\\); slope \\(9\\); start \\(15\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-03",
+      "version": 13,
+      "prompt_text": "A printing service charges a fixed fee of \\(13\\) dollars plus \\(14\\) dollars for each page. Let \\(x\\) count pages and \\(y\\) be total cost. Write an equation. Identify the slope and starting value. Create a table for \\(x=0,1,2,3\\). Explain why the model is linear.",
+      "answer": "\\(y=14x+13\\); slope \\(14\\); start \\(13\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXP-03",
+      "version": 20,
+      "prompt_text": "A club membership charges a fixed fee of \\(12\\) dollars plus \\(8\\) dollars for each visit. Let \\(x\\) count visits and \\(y\\) be total cost. Write an equation. Identify the slope and starting value. Create a table for \\(x=0,1,2,3\\). Explain why the model is linear.",
+      "answer": "\\(y=8x+12\\); slope \\(8\\); start \\(12\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 1,
+      "prompt_text": "Find the equation of the line through \\((-12,8)\\) that has the same slope as \\(y=-\\frac{1}{4}x+4\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y-8=-\\frac{1}{4}(x+12)\\); \\(y=-\\frac{1}{4}x+5\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 2,
+      "prompt_text": "Find the equation of the line through \\((8,1)\\) that has the same slope as \\(y=-\\frac{5}{2}x-7\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y-1=-\\frac{5}{2}(x-8)\\); \\(y=-\\frac{5}{2}x+21\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 3,
+      "prompt_text": "Find the equation of the line through \\((-8,-4)\\) that has the same slope as \\(y=\\frac{5}{2}x+6\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+4=\\frac{5}{2}(x+8)\\); \\(y=\\frac{5}{2}x+16\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 7,
+      "prompt_text": "Find the equation of the line through \\((4,7)\\) that has the same slope as \\(y=-x-3\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y-7=-(x-4)\\); \\(y=-x+11\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 10,
+      "prompt_text": "Find the equation of the line through \\((-9,-5)\\) that has the same slope as \\(y=-\\frac{4}{3}x+4\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+5=-\\frac{4}{3}(x+9)\\); \\(y=-\\frac{4}{3}x-17\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 12,
+      "prompt_text": "Find the equation of the line through \\((2,-3)\\) that has the same slope as \\(y=\\frac{5}{2}x+5\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+3=\\frac{5}{2}(x-2)\\); \\(y=\\frac{5}{2}x-8\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 15,
+      "prompt_text": "Find the equation of the line through \\((6,-2)\\) that has the same slope as \\(y=x-8\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+2=(x-6)\\); \\(y=x-8\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 17,
+      "prompt_text": "Find the equation of the line through \\((16,-10)\\) that has the same slope as \\(y=x+6\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+10=(x-16)\\); \\(y=x-26\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-01",
+      "version": 18,
+      "prompt_text": "Find the equation of the line through \\((-6,-7)\\) that has the same slope as \\(y=-\\frac{2}{3}x+4\\). Write both point-slope and slope-intercept forms, and verify the point.",
+      "answer": "\\(y+7=-\\frac{2}{3}(x+6)\\); \\(y=-\\frac{2}{3}x-11\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 1,
+      "prompt_text": "Points A\\((-4,4)\\) and B\\((2,-2)\\) lie on a line. A third point is C\\((5,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=-x\\); \\(k=-5\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 5,
+      "prompt_text": "Points A\\((-3,10)\\) and B\\((3,-14)\\) lie on a line. A third point is C\\((6,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=-4x-2\\); \\(k=-26\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 10,
+      "prompt_text": "Points A\\((-4,1)\\) and B\\((1,-9)\\) lie on a line. A third point is C\\((6,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=-2x-7\\); \\(k=-19\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 13,
+      "prompt_text": "Points A\\((-3,-17)\\) and B\\((3,1)\\) lie on a line. A third point is C\\((7,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=3x-8\\); \\(k=13\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 14,
+      "prompt_text": "Points A\\((-4,-4)\\) and B\\((3,-11)\\) lie on a line. A third point is C\\((4,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=-x-8\\); \\(k=-12\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 15,
+      "prompt_text": "Points A\\((-4,11)\\) and B\\((1,1)\\) lie on a line. A third point is C\\((6,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=-2x+3\\); \\(k=-9\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 16,
+      "prompt_text": "Points A\\((-1,-3)\\) and B\\((3,1)\\) lie on a line. A third point is C\\((5,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=x-2\\); \\(k=3\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-02",
+      "version": 17,
+      "prompt_text": "Points A\\((-2,-3)\\) and B\\((2,9)\\) lie on a line. A third point is C\\((4,k)\\). Find the equation through A and B. Find \\(k\\) so that C lies on the same line. Verify all three points.",
+      "answer": "\\(y=3x+3\\); \\(k=15\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-03",
+      "version": 8,
+      "prompt_text": "Create two real-world linear situations subject to these conditions: Both situations have slope \\(16\\). One has a positive starting value; the other has a negative starting value. Use different quantities and units. For each situation, write the equation, define \\(x\\) and \\(y\\), ",
+      "answer": "Sample models: \\(y=16x+43\\) and \\(y=16x-23\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-03",
+      "version": 10,
+      "prompt_text": "Create two real-world linear situations subject to these conditions: Both situations have slope \\(2\\). One has a positive starting value; the other has a negative starting value. Use different quantities and units. For each situation, write the equation, define \\(x\\) and \\(y\\), a",
+      "answer": "Sample models: \\(y=2x+25\\) and \\(y=2x-45\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-03",
+      "version": 15,
+      "prompt_text": "Create two real-world linear situations subject to these conditions: Both situations have slope \\(9\\). One has a positive starting value; the other has a negative starting value. Use different quantities and units. For each situation, write the equation, define \\(x\\) and \\(y\\), a",
+      "answer": "Sample models: \\(y=9x+28\\) and \\(y=9x-44\\)."
+    },
+    {
+      "family_id": "LG4A2-P-EXT-03",
+      "version": 17,
+      "prompt_text": "Create two real-world linear situations subject to these conditions: Both situations have slope \\(7\\). One has a positive starting value; the other has a negative starting value. Use different quantities and units. For each situation, write the equation, define \\(x\\) and \\(y\\), a",
+      "answer": "Sample models: \\(y=7x+20\\) and \\(y=7x-38\\)."
+    }
+  ],
+  "source_sha256": "d78b53e467d0266e06c8d7a7746d14a4019a4f32d7d26cf8e1ff9475363dada6",
+  "teacher_approvals": "ALL PENDING"
+}

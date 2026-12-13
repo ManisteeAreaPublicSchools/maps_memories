@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "registered_graph_urls": 240,
+  "HTTP_200_svg_responses": 240,
+  "unregistered_path_returns_404": true,
+  "district_graph_code_sha256": "a90a2e01552a940aec579a09d41cf6d5ae11fb2e59efe2a0bc286dfefea52e25"
+}

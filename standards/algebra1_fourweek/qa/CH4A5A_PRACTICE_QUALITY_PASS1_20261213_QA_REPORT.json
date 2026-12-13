@@ -1,0 +1,89 @@
+{
+  "schema": "algebra1-fourweek-ch4a5a-practice-quality-pass/1",
+  "date": "2026-12-13",
+  "status": "QA_PASSED",
+  "scope": "Two bank replacements; teacher-approved Practice-only editorial corrections",
+  "chapters": {
+    "4A": {
+      "changed_families": [
+        "LG4A1-P-L3-02",
+        "LG4A1-P-L3-06",
+        "LG4A2-P-L3-06",
+        "LG4A2-P-EXP-03",
+        "LG4A3-P-L3-01",
+        "LG4A3-P-L3-02",
+        "LG4A3-P-EXT-01"
+      ],
+      "changed_family_count": 7,
+      "total_family_count": 441,
+      "unchanged_family_count": 434,
+      "assessment_records_preserved_exactly": 191,
+      "source_sha256": "283c8f22e6f72462cb441f5f16ebd6a65dfe6f95989a075995cabe66cde7e109",
+      "output_sha256": "c0982b0bc02da60acbea5b643ed9c3514d441dd4401e04232d7149960c7ca65b",
+      "reclassified_families": 2,
+      "revised_visible_versions": 86
+    },
+    "5A": {
+      "changed_families": [
+        "LG5A1-P-L3-02",
+        "LG5A1-P-L3-03",
+        "LG5A1-P-L3-04",
+        "LG5A1-P-L3-05",
+        "LG5A1-P-EXP-03",
+        "LG5A2-P-L3-01",
+        "LG5A2-P-L3-03",
+        "LG5A2-P-L3-05"
+      ],
+      "changed_family_count": 8,
+      "total_family_count": 268,
+      "unchanged_family_count": 260,
+      "assessment_records_preserved_exactly": 128,
+      "source_sha256": "4f1db1998001fbce633981c9fa6610125c1ee13df3cf76f19e22dfda0862e808",
+      "output_sha256": "fe73a6fb96aad4ed7d8fe215bbbb5f7d51dbbc35aed408db1c50f17b8f31b783",
+      "revised_visible_versions": 123,
+      "reclassified_families": 1
+    }
+  },
+  "summary": {
+    "active_families": 135,
+    "active_versions": 2700,
+    "affected_families": 15,
+    "revised_question_or_solution_versions": 209,
+    "reclassified_families": 3,
+    "teacher_approvals_preserved": true,
+    "unchanged_family_records": 694
+  },
+  "review_decisions": {
+    "4a": [
+      "LG4A1-P-L3-06: 10 linear and 10 nonlinear tables",
+      "LG4A1-P-L3-02: Level 3 to 2",
+      "LG4A2-P-L3-06: Level 3 to 2",
+      "LG4A3-P-L3-01: verify two graphing methods and off-grid intercept contingencies",
+      "LG4A3-P-L3-02: true/false alternative-point checks",
+      "LG4A3-P-EXT-01: two different valid open-construction equations",
+      "LG4A2-P-EXP-03: six grammar corrections"
+    ],
+    "5a": [
+      "LG5A1-P-L3-02: approximate inputs from graph with clear tolerance, exact roots teacher reference",
+      "LG5A2-P-L3-03: approximate inputs, still classify 0/1/multiple",
+      "LG5A1-P-L3-04: distinguish quadratic vs absolute, linear vs exponential",
+      "LG5A2-P-L3-05: test one-to-one claim and infer data limitations",
+      "LG5A1-P-EXP-03: qualitative sine graph behavior, not radian calculations",
+      "LG5A1-P-L3-05: Level 3 to optional Extension",
+      "LG5A1-P-L3-03: complete intercept keys",
+      "LG5A2-P-L3-01: 1x to x in three versions"
+    ]
+  },
+  "tests": {
+    "suite": "banks/tests/test_ch4a5a_practice_quality_20261213.py",
+    "result": "10 tests passed",
+    "coverage": "Structural integrity, independently computed rates/intercepts, claim truth, graph roots and estimates, graph source preservation, no Assessment mutations, approved status, unique IDs, MathJax balancing"
+  },
+  "limitations": {
+    "browser_or_print_visual_qa": "Not run against installed local app; teacher should visually check after transfer.",
+    "graph_svg_files": "Original registered district SVGs reused unchanged, as graph geometry was not altered.",
+    "practice_builder_publication": "Unchanged.",
+    "assessment_reserves_and_M_E": "Unchanged."
+  },
+  "install": "Use local Curriculum Transfer schema 3; expected_existing_sha256 is mandatory on both REPLACE actions. Never auto-write Git or Drive."
+}

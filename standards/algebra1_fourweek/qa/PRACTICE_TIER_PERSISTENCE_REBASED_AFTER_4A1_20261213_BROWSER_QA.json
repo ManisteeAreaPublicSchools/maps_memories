@@ -1,0 +1,40 @@
+{
+  "chapter3": {
+    "approval_family": "LG31-P-L2-01",
+    "level2_open_after_approval": true,
+    "level2_open_after_filter_switch": true,
+    "no_lg_wrapper": true
+  },
+  "chapter4a": {
+    "approval_family": "LG4A1-P-L3-01",
+    "level3_open_after_approval": true,
+    "explore_open_after_approval": true,
+    "desktop": {
+      "overflow": 0,
+      "open": [
+        "easy",
+        "hard",
+        "explore"
+      ]
+    },
+    "mobile": {
+      "overflow": 0,
+      "open": [
+        "easy",
+        "hard",
+        "explore"
+      ]
+    },
+    "no_lg_wrapper": true
+  },
+  "page_errors": [],
+  "status": "PASS",
+  "rebase": {
+    "base_installed_sha256": "85f9c4bb690de676fb4af3904899c4fa621f267bffe74691fdc9b6b6ca8f2d67",
+    "source": "recovered from 20261213 LG4a1 MathGPT Practice ZIP payload; matches SHA in teacher terminal error",
+    "new_js_sha256": "21ab3e162e56c6872544ddb28f785e2493bb9ae47c9ed810b9e09a1c6a92beb1",
+    "lg4a1_graph_keys_preserved": true,
+    "source_reconciliation": "complete, no blind SHA bypass",
+    "bank_content_changes": 0
+  }
+}

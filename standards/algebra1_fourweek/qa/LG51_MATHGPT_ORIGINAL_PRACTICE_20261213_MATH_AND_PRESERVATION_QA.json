@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": 4281,
+  "issues": [],
+  "error_count": 0,
+  "source_bank_sha256": "b849fd829b3f351201d7881447b1ffc3f4fa766b6cf6a55272c233dafbca2fee",
+  "original_families_preserved": 214,
+  "old_practice_archived": 44,
+  "new_families": 27,
+  "new_versions": 540,
+  "registered_graph_assets": 340,
+  "other_goal_families_identical": 170,
+  "assessment_families_unchanged": 128
+}

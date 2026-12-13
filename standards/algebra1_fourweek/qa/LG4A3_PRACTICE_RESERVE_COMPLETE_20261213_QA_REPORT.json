@@ -1,0 +1,64 @@
+{
+  "status": "PASS_COMPLETE_288_OF_288",
+  "scope": "LG4a.3 24 teacher-approved Assessment families: 7 Easy, 7 Medium, 7 Hard, 3 Extensions; graphing target in every new question",
+  "original_bank_sha256": "a1abdf080f6da30fd53f80add10696aae4f65eb0c7a76a18e2c77553495a8893",
+  "new_bank_sha256": "0cfab34a62ca7e78f306587bf6d57369454dc4cf1079b990e48d5c3af1d954fe",
+  "replacement_source_SHA256_preconditions": {
+    "banks/data/ALG1_CH4A_FAMILY_SETS_V1.json": "a1abdf080f6da30fd53f80add10696aae4f65eb0c7a76a18e2c77553495a8893",
+    "banks/bank_v2.js": "175ca87a16de1772122a916a84ab5bac824fdc210375d621ad560a689839f346",
+    "banks/assessment.html": "9d1f9ac9021f32cb99e7229b40e2a3f9e846a5b1ede8e0c1833a3e0d03802014",
+    "app/server.py": "84e203de2e7c2069dbde4d9770dea3432de73bcbccf22b3eb15349506ab78c34"
+  },
+  "built": {
+    "teacher_approved_families": 24,
+    "original_assessment_V01_12_preserved": 288,
+    "new_reserved_practice_V13_24": 288,
+    "total_teacher_preview_versions": 576,
+    "new_student_blank_coordinate_grids": 288,
+    "new_teacher_answer_graphs": 288,
+    "new_graph_assets_total": 576,
+    "existing_graph_assets_changed": 0,
+    "new_SVG_routes": 576,
+    "all_new_graphs_registry": "Tools/MANIFEST.json -> Tools/graph_tool.py",
+    "graph_tool_sha256": "a90a2e01552a940aec579a09d41cf6d5ae11fb2e59efe2a0bc286dfefea52e25",
+    "graph_tool_version": "district-graph-tool/1.1-unified",
+    "filled_markers": true,
+    "coordinate_axes": "x,y",
+    "new_quick_check_eligibility": 0,
+    "new_student_practice_release": 0
+  },
+  "preservation": {
+    "all_non_LG4a3_families_semantically_identical": true,
+    "all_original_LG4a3_V01_12_questions_answers_keys_graphs_approvals_unchanged": true,
+    "teacher_difficulty_reclassifications_unchanged": true,
+    "all_prior_LG4a1_LG4a2_practice_reserves_unchanged": true,
+    "no_student_identifiers_or_evidence_packaged": true
+  },
+  "verification": {
+    "independent_mathematics_preservation_assertions": 9157,
+    "randomly_sampled_versions": 72,
+    "graph_assets_XML_anti_leak_validated": 576,
+    "compiled_MathJax_expressions": 2177,
+    "MathJax_errors": 0,
+    "viewer_regression_assertions": 390,
+    "browser_test_cards": 24,
+    "browser_loaded_student_grids": 24,
+    "browser_loaded_teacher_keys": 24,
+    "browser_rendered_MathJax_nodes": 362,
+    "desktop_and_mobile_overflow": false,
+    "targeted_unit_tests": 6,
+    "actual_HTTP_GET_graph_checks": "96 images return 200; arbitrary asset returns 404",
+    "server_new_4a3_routes": 576
+  },
+  "visual_provenance": {
+    "random_key_graph_contact_sheet": "CONTACT_SHEET_RANDOM_KEYS.png",
+    "all_graphs": "GRAPH_SHA256_AND_SIZES.json"
+  },
+  "limits": [
+    "Existing original Assessment V01-12 is preserved byte-for-byte at the object level and was not independently regraded in this task.",
+    "Student Practice Builder not yet enabled for reserved forms.",
+    "Browser graphic images use the exact production STATIC allowlist, intercepted to deliver the same local SVG bytes; the unit suite separately verifies real HTTP GET status codes.",
+    "Older original LG4a.3 H07 family contains two preexisting repeated answer-line graphs, left untouched under the no-modification rule; all twelve new H07 graphs are distinct from one another and from originals."
+  ],
+  "transfer": "curriculum_transfer/3 local only; teacher installs and manages GitHub Desktop; no remote writes"
+}

@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "work": "LG 3.1 original MathGPT Practice bank one-anchor-one-family, twenty parallels, old families archived read-only",
+  "date": "2026-12-13",
+  "source_mathgpt_sha256": "3b95995133d64db3eee9c88390534e3d45e5ba68252d879523fbd17a257b0306",
+  "source_bank_sha256": "ed95fa8f11c1177a1131d4374495790039ce15f865f2df72636b5ffa0b9d8a87",
+  "replacement_expected_sha256": {
+    "banks/data/ALG1_CH03_FAMILY_SETS_V2.json": "ed95fa8f11c1177a1131d4374495790039ce15f865f2df72636b5ffa0b9d8a87",
+    "banks/bank_v2.js": "770d7c4d30892b0631412f67515521aed84d328f6ca725e693515184d8beed3b"
+  },
+  "new_families": 27,
+  "variants_per_family": 20,
+  "new_versions": 540,
+  "previous_practice_families_archived_without_deletion": 53,
+  "archive_prior_approved_history_preserved": true,
+  "assessment_and_other_goal_families_semantically_unchanged": true,
+  "quick_check_eligibility_for_all_new": false,
+  "practice_student_publication_for_all_new": false,
+  "teacher_review_queue": "27 PENDING; existing Chapter 3 Practice review controls and AI Request workflow reused",
+  "independent_bank_audit": {
+    "status": "PASS",
+    "independent_assertions": 8791,
+    "new_math_parameter_audits": 540,
+    "new_families": 27,
+    "new_variants": 540,
+    "archived_existing_families": 53,
+    "protected_original_families_exact": 437,
+    "original_assessment_family_count": 279,
+    "tier_counts": {
+      "easy": 7,
+      "medium": 7,
+      "hard": 7,
+      "explore": 3,
+      "extension": 3
+    },
+    "archive_original_variant_strings_unchanged": true,
+    "other_goal_records_unchanged": true,
+    "distinct_new_variant_ids": 540,
+    "issue_count": 0,
+    "issues": []
+  },
+  "mathjax_compiler": {
+    "status": "PASS",
+    "new_families": 27,
+    "versions": 540,
+    "mathjax_expressions": 5900,
+    "error_count": 0,
+    "errors": []
+  },
+  "teacher_viewer_regression": {
+    "status": "PASS",
+    "assertions": 885,
+    "teacher_review_all_new_candidates": true,
+    "archived_prior_read_only": true,
+    "five_levels_correct": true,
+    "version_20_navigation_metadata": true,
+    "assessment_preview_and_approval_unchanged": true
+  },
+  "multipart_answer_layout": {
+    "status": "PASS",
+    "checked_new_versions": 540,
+    "math_answer_parts_separate": true,
+    "other_family_renderer_unchanged": true,
+    "tag_injection_escaped": true
+  },
+  "browser": {
+    "status": "PASS",
+    "cards": 27,
+    "mathjax_elements": 590,
+    "mathjax_errors": 0,
+    "desktop_overflow": [],
+    "mobile_overflow": [],
+    "desktop_body_overflow": 0,
+    "mobile_body_overflow": 0,
+    "page_errors": [],
+    "rendered_version_sample": "alternating V01 and V20 across 27 families",
+    "production_styles_used": true
+  },
+  "approved_roots": [
+    "algebra1_fourweek_tool",
+    "maps_memories"
+  ],
+  "installation": "offline curriculum_transfer/3 local-only; teacher applies ZIP; GitHub Desktop manual sync"
+}

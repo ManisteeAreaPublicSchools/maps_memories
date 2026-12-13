@@ -1,0 +1,13 @@
+# LG 3.2 original MathGPT Practice Bank, twenty variations per anchor
+
+Source: `ALG1_LG32_Original_Practice_Bank_MathGPT.md` (SHA-256 `20b917eb4747e69f958b3d16b35ae160c2a10f2471bb4bce2c5816a5585714c3`). Each of its 27 complete original student questions is one family; multipart tasks remain together. 20 variants each (540) with audited answers and worked solutions. Level 1 7, Level 2 7, Level 3 7, Explore 3, Extension 3.
+
+The existing installed Chapter 3 source is the 2026-12-13 **27 approved LG3.1, direct-approval** bank, SHA-256 `70636fd08355ac2a5287014ba35df7b265acc862478b7e9cd0218c00cd15e332`. Its LG3.1 families and approvals remain identical. Assessment families, 3.3 Practice, scans, grading, Quick Checks, student data, and other bank contents are unchanged. Twenty variants preserve the teacher's variable-diversity rule for polynomial multiplication.
+
+Exactly 77 earlier **LG3.2** Practice family records are archived in place and made ineligible for new Practice. All existing variants, IDs, original status and teacher approvals remain attached for history; nothing is deleted. Important source-data discovery: 16 older families with lesson ID `3.2.1` actually have adaptive goal `ALG1-S3.3` (balance tiles). They **belong to LG3.3, not LG3.2**, so are deliberately left unchanged. The previous assumption that all 93 were LG3.2 was incorrect. LG3.2 teacher All/archive count is 104 = 27 new + 77 archived.
+
+The new 27 families start `PENDING_TEACHER_REVIEW`, practice eligible `false`, assessment eligible `false`. They use the ALREADY INSTALLED `/api/banks/practice-approve` atomic, same-origin direct-save endpoint, and the same Needs approval / Approved / All/archive filters. No export, return, or second approval is needed for ordinary teacher Approve. Needs changes and Reject remain AI-change requests. No existing UI or CSS is reinvented; `bank_v2.js` receives a two-line scoped adjustment so multipart LG3.2 answer parts use the already approved LG3.1 answer styling.
+
+QA: 8235 independent preservation/math assertions, including independently recomputed expanded polynomials across 540 versions; 162 selected variant reviews; 4480 MathJax expressions compiled with zero errors; Chromium teacher approval and 20-version navigation passed; all 27 family samples visually rendered with 448 MathJax nodes, desktop/mobile overflow zero; runtime standard-library regression passed. All operations were local; no GitHub or Drive writes.
+
+Install using the local `curriculum_transfer/3` installer. The precondition hashes must match installed mirror bytes. If the teacher saves a new live approval before installation, the transfer will fail closed until rebased. Do not bypass the SHA preflight.

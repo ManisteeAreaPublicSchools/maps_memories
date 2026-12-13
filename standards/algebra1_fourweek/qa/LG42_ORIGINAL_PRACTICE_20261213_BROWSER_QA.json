@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "review_filters": [
+    "Needs approval (27)",
+    "Approved (0)",
+    "All / archive (111)"
+  ],
+  "start_all_collapsed": [
+    {
+      "level": "easy",
+      "open": false
+    },
+    {
+      "level": "medium",
+      "open": false
+    },
+    {
+      "level": "hard",
+      "open": false
+    },
+    {
+      "level": "explore",
+      "open": false
+    },
+    {
+      "level": "extension",
+      "open": false
+    }
+  ],
+  "opened_after_level2_approval": [
+    "medium",
+    "hard",
+    "explore"
+  ],
+  "desktop": {
+    "overflow": 0,
+    "mathjax": 340,
+    "merror": 0,
+    "graph_loaded": 3
+  },
+  "mobile": {
+    "overflow": 0,
+    "mathjax": 340,
+    "merror": 0
+  },
+  "page_errors": [],
+  "graph_loaded_through_exact_question_and_key_urls": true,
+  "browser_model": "production bank JS/CSS, local SVG routes, reduced per-family variant samples; approval is mock API in browser, separately tested against real approval module"
+}

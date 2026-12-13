@@ -1,0 +1,1215 @@
+{
+  "status": "PASS",
+  "all_new_versions": 288,
+  "teacher_approved_families": 24,
+  "generated_graph_assets": 84,
+  "independent_structural_math_and_provenance_assertions": 2508,
+  "random_spot_checks": 72,
+  "original_family_and_approval_preservation": "PASS",
+  "Quick_Check_and_student_practice_eligibility": "NO_CHANGE",
+  "samples": [
+    {
+      "family_id": "LG5A1-E01",
+      "version": 21,
+      "question_excerpt": "Determine whether the relation is a function.     x  \\(3\\)  \\(5\\)  \\(6\\)  \\(7\\)    y  \\(0\\)  \\(8\\)  \\(6\\)  \\(0\\)",
+      "answer": "Yes, this relation is a function.",
+      "math_parameters": {
+        "xs": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "ys": [
+          0,
+          8,
+          6,
+          0
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E01",
+      "version": 14,
+      "question_excerpt": "Determine whether the relation is a function.     x  \\(-8\\)  \\(-4\\)  \\(-3\\)  \\(7\\)    y  \\(7\\)  \\(-3\\)  \\(-9\\)  \\(-9\\)",
+      "answer": "Yes, this relation is a function.",
+      "math_parameters": {
+        "xs": [
+          -8,
+          -4,
+          -3,
+          7
+        ],
+        "ys": [
+          7,
+          -3,
+          -9,
+          -9
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E01",
+      "version": 24,
+      "question_excerpt": "Determine whether the relation is a function.     x  \\(-3\\)  \\(-1\\)  \\(1\\)  \\(6\\)    y  \\(-1\\)  \\(4\\)  \\(-7\\)  \\(-7\\)",
+      "answer": "Yes, this relation is a function.",
+      "math_parameters": {
+        "xs": [
+          -3,
+          -1,
+          1,
+          6
+        ],
+        "ys": [
+          -1,
+          4,
+          -7,
+          -7
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E02",
+      "version": 23,
+      "question_excerpt": "Determine whether the mapping is a function. Explain using the inputs and outputs.  \\(-8\\longrightarrow 5\\) \\(-5\\longrightarrow 5\\) \\(2\\longrightarrow 0\\)",
+      "answer": "Yes; every input maps to exactly one output.",
+      "math_parameters": {
+        "xs": [
+          -8,
+          -5,
+          2,
+          8
+        ],
+        "ys": [
+          5,
+          5,
+          0,
+          -4
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E02",
+      "version": 22,
+      "question_excerpt": "Determine whether the mapping is a function. Explain using the inputs and outputs.  \\(-8\\longrightarrow 3\\) \\(-7\\longrightarrow 5\\) \\(-4\\longrightarrow 7\\",
+      "answer": "Yes; every input maps to exactly one output.",
+      "math_parameters": {
+        "xs": [
+          -8,
+          -7,
+          -4,
+          5
+        ],
+        "ys": [
+          3,
+          5,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E02",
+      "version": 17,
+      "question_excerpt": "Determine whether the mapping is a function. Explain using the inputs and outputs.  \\(-4\\longrightarrow 5\\) \\(-1\\longrightarrow -7\\) \\(1\\longrightarrow -3",
+      "answer": "Yes; every input maps to exactly one output.",
+      "math_parameters": {
+        "xs": [
+          -4,
+          -1,
+          1,
+          3
+        ],
+        "ys": [
+          5,
+          -7,
+          -3,
+          5
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E03",
+      "version": 18,
+      "question_excerpt": "The relation is given by the ordered pairs: \\(\\{(-1,-8),\\;(0,-8),\\;(5,6),\\;(7,-7)\\}\\). State the domain and range as sets.",
+      "answer": "Domain \\(\\{-1;\\;0;\\;5;\\;7\\}\\); range \\(\\{-8;\\;-7;\\;6\\}\\).",
+      "math_parameters": {
+        "xs": [
+          -1,
+          0,
+          5,
+          7
+        ],
+        "ys": [
+          -8,
+          -8,
+          6,
+          -7
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E03",
+      "version": 14,
+      "question_excerpt": "The relation is given by the ordered pairs: \\(\\{(-6,-3),\\;(-2,0),\\;(-1,3),\\;(1,-3)\\}\\). State the domain and range as sets.",
+      "answer": "Domain \\(\\{-6;\\;-2;\\;-1;\\;1\\}\\); range \\(\\{-3;\\;0;\\;3\\}\\).",
+      "math_parameters": {
+        "xs": [
+          -6,
+          -2,
+          -1,
+          1
+        ],
+        "ys": [
+          -3,
+          0,
+          3,
+          -3
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E03",
+      "version": 19,
+      "question_excerpt": "The relation is given by the ordered pairs: \\(\\{(-9,3),\\;(-8,-3),\\;(0,-3),\\;(8,9)\\}\\). State the domain and range as sets.",
+      "answer": "Domain \\(\\{-9;\\;-8;\\;0;\\;8\\}\\); range \\(\\{-3;\\;3;\\;9\\}\\).",
+      "math_parameters": {
+        "xs": [
+          -9,
+          -8,
+          0,
+          8
+        ],
+        "ys": [
+          3,
+          -3,
+          -3,
+          9
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-E04",
+      "version": 19,
+      "question_excerpt": "Determine which relation is a function of \\(x\\).   \\(y=-x-3\\)  \\(x=y^2-4\\)  \\(y^2=x-4\\)  \\(x^2+y^2=16\\)",
+      "answer": "A only.",
+      "math_parameters": {
+        "m": -1,
+        "b": -3,
+        "shift": -4,
+        "k": -4,
+        "radius": 16
+      }
+    },
+    {
+      "family_id": "LG5A1-E04",
+      "version": 17,
+      "question_excerpt": "Determine which relation is a function of \\(x\\).   \\(y=4x-9\\)  \\(x=y^2-1\\)  \\(y^2=x+4\\)  \\(x^2+y^2=9\\)",
+      "answer": "A only.",
+      "math_parameters": {
+        "m": 4,
+        "b": -9,
+        "shift": -1,
+        "k": 4,
+        "radius": 9
+      }
+    },
+    {
+      "family_id": "LG5A1-E04",
+      "version": 13,
+      "question_excerpt": "Determine which relation is a function of \\(x\\).   \\(y=-x-3\\)  \\(x=y^2-3\\)  \\(y^2=x+6\\)  \\(x^2+y^2=9\\)",
+      "answer": "A only.",
+      "math_parameters": {
+        "m": -1,
+        "b": -3,
+        "shift": -3,
+        "k": 6,
+        "radius": 9
+      }
+    },
+    {
+      "family_id": "LG5A1-E05",
+      "version": 24,
+      "question_excerpt": "Use the graph to state the domain and range as intervals.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.655571 \n     image/svg+xml \n     \n      \n       Ma",
+      "answer": "Domain \\([-3,4]\\); range \\([-2,2]\\).",
+      "math_parameters": {
+        "x1": -3,
+        "y1": -2,
+        "x2": 4,
+        "y2": 2
+      }
+    },
+    {
+      "family_id": "LG5A1-E05",
+      "version": 16,
+      "question_excerpt": "Use the graph to state the domain and range as intervals.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.425764 \n     image/svg+xml \n     \n      \n       Ma",
+      "answer": "Domain \\([-5,5]\\); range \\([-5,8]\\).",
+      "math_parameters": {
+        "x1": -5,
+        "y1": -5,
+        "x2": 5,
+        "y2": 8
+      }
+    },
+    {
+      "family_id": "LG5A1-E05",
+      "version": 17,
+      "question_excerpt": "Use the graph to state the domain and range as intervals.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.457341 \n     image/svg+xml \n     \n      \n       Ma",
+      "answer": "Domain \\([-7,8]\\); range \\([-4,5]\\).",
+      "math_parameters": {
+        "x1": -7,
+        "y1": -4,
+        "x2": 8,
+        "y2": 5
+      }
+    },
+    {
+      "family_id": "LG5A1-E06",
+      "version": 13,
+      "question_excerpt": "Use the graph to identify the \\(x\\)-intercept and \\(y\\)-intercept.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.684931 \n     image/svg+xml",
+      "answer": "\\(x\\)-intercept \\((2,0)\\); \\(y\\)-intercept \\((0,6)\\).",
+      "math_parameters": {
+        "m": -3,
+        "xi": 2,
+        "b": 6
+      }
+    },
+    {
+      "family_id": "LG5A1-E06",
+      "version": 19,
+      "question_excerpt": "Use the graph to identify the \\(x\\)-intercept and \\(y\\)-intercept.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.875747 \n     image/svg+xml",
+      "answer": "\\(x\\)-intercept \\((4,0)\\); \\(y\\)-intercept \\((0,-4)\\).",
+      "math_parameters": {
+        "m": 1,
+        "xi": 4,
+        "b": -4
+      }
+    },
+    {
+      "family_id": "LG5A1-E06",
+      "version": 18,
+      "question_excerpt": "Use the graph to identify the \\(x\\)-intercept and \\(y\\)-intercept.   \n  \n   \n    \n     \n     2026-12-13T04:26:01.845475 \n     image/svg+xml",
+      "answer": "\\(x\\)-intercept \\((1,0)\\); \\(y\\)-intercept \\((0,-3)\\).",
+      "math_parameters": {
+        "m": 3,
+        "xi": 1,
+        "b": -3
+      }
+    },
+    {
+      "family_id": "LG5A1-E07",
+      "version": 22,
+      "question_excerpt": "Match each equation with its function family: linear, quadratic, exponential, or absolute-value. Use each family once.     Equation  \\(y=4x+2\\)  \\(y=(x+0)",
+      "answer": "In equation order: linear; quadratic; exponential; absolute-value.",
+      "math_parameters": {
+        "m": 4,
+        "b": 2,
+        "qshift": 0,
+        "qk": -5,
+        "base": 2,
+        "ashift": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-E07",
+      "version": 13,
+      "question_excerpt": "Match each equation with its function family: linear, quadratic, exponential, or absolute-value. Use each family once.     Equation  \\(y=-3x+4\\)  \\(y=(x+2",
+      "answer": "In equation order: linear; quadratic; exponential; absolute-value.",
+      "math_parameters": {
+        "m": -3,
+        "b": 4,
+        "qshift": -2,
+        "qk": -2,
+        "base": 2,
+        "ashift": -3
+      }
+    },
+    {
+      "family_id": "LG5A1-E07",
+      "version": 23,
+      "question_excerpt": "Match each equation with its function family: linear, quadratic, exponential, or absolute-value. Use each family once.     Equation  \\(y=2x+5\\)  \\(y=(x-3)",
+      "answer": "In equation order: linear; quadratic; exponential; absolute-value.",
+      "math_parameters": {
+        "m": 2,
+        "b": 5,
+        "qshift": 3,
+        "qk": -3,
+        "base": 4,
+        "ashift": 2
+      }
+    },
+    {
+      "family_id": "LG5A1-M01",
+      "version": 24,
+      "question_excerpt": "Determine whether the relation is a function. Explain. \\(\\{(-8,-5),\\;(-2,8),\\;(0,1),\\;(3,2),\\;(-2,-3)\\}\\)",
+      "answer": "No; input \\(-2\\) has two different outputs.",
+      "math_parameters": {
+        "pairs": [
+          [
+            -8,
+            -5
+          ],
+          [
+            -2,
+            8
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            -2,
+            -3
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M01",
+      "version": 19,
+      "question_excerpt": "Determine whether the relation is a function. Explain. \\(\\{(-6,4),\\;(1,7),\\;(3,3),\\;(1,2),\\;(9,-1)\\}\\)",
+      "answer": "No; input \\(1\\) has two different outputs.",
+      "math_parameters": {
+        "pairs": [
+          [
+            -6,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            9,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M01",
+      "version": 21,
+      "question_excerpt": "Determine whether the relation is a function. Explain. \\(\\{(-5,-2),\\;(-2,5),\\;(-1,6),\\;(-5,-5),\\;(2,0)\\}\\)",
+      "answer": "No; input \\(-5\\) has two different outputs.",
+      "math_parameters": {
+        "pairs": [
+          [
+            -5,
+            -2
+          ],
+          [
+            -2,
+            5
+          ],
+          [
+            -1,
+            6
+          ],
+          [
+            -5,
+            -5
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M02",
+      "version": 16,
+      "question_excerpt": "The table shows how many books four students read. \\(s\\) is the student number, and \\(b\\) is the number of books read. State the domain and range. Use bra",
+      "answer": "Domain \\(\\{1;\\;2;\\;3;\\;4\\}\\); range \\(\\{1;\\;2;\\;9\\}\\).",
+      "math_parameters": {
+        "vals": [
+          9,
+          2,
+          9,
+          1
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M02",
+      "version": 18,
+      "question_excerpt": "The table shows how many books four students read. \\(s\\) is the student number, and \\(b\\) is the number of books read. State the domain and range. Use bra",
+      "answer": "Domain \\(\\{1;\\;2;\\;3;\\;4\\}\\); range \\(\\{2;\\;11;\\;12\\}\\).",
+      "math_parameters": {
+        "vals": [
+          12,
+          11,
+          2,
+          11
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M02",
+      "version": 24,
+      "question_excerpt": "The table shows how many books four students read. \\(s\\) is the student number, and \\(b\\) is the number of books read. State the domain and range. Use bra",
+      "answer": "Domain \\(\\{1;\\;2;\\;3;\\;4\\}\\); range \\(\\{0;\\;2;\\;8\\}\\).",
+      "math_parameters": {
+        "vals": [
+          0,
+          0,
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M03",
+      "version": 22,
+      "question_excerpt": "Use the graph to identify the intervals on which the function is increasing and decreasing.   \n  \n   \n    \n     \n     2026-12-13T04:26:02.322283 \n     ima",
+      "answer": "Increasing \\([-6,-1]\\), \\([2,4]\\); decreasing \\([-1,2]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -6,
+            -3
+          ],
+          [
+            -1,
+            8
+          ],
+          [
+            2,
+            -4
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M03",
+      "version": 21,
+      "question_excerpt": "Use the graph to identify the intervals on which the function is increasing and decreasing.   \n  \n   \n    \n     \n     2026-12-13T04:26:02.289736 \n     ima",
+      "answer": "Increasing \\([-8,-3]\\), \\([6,7]\\); decreasing \\([-3,6]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -8,
+            -5
+          ],
+          [
+            -3,
+            7
+          ],
+          [
+            6,
+            -6
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M03",
+      "version": 16,
+      "question_excerpt": "Use the graph to identify the intervals on which the function is increasing and decreasing.   \n  \n   \n    \n     \n     2026-12-13T04:26:02.151503 \n     ima",
+      "answer": "Increasing \\([-8,-7]\\), \\([-5,8]\\); decreasing \\([-7,-5]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -8,
+            -5
+          ],
+          [
+            -7,
+            3
+          ],
+          [
+            -5,
+            -3
+          ],
+          [
+            8,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M04",
+      "version": 13,
+      "question_excerpt": "A function gives the distance traveled by a car during a 2-hour trip, where \\(t\\) is time in hours and \\(d\\) is distance in miles. Should the domain be a",
+      "answer": "Continuous domain \\([0,2]\\) hours.",
+      "math_parameters": {
+        "hours": 2,
+        "context": "car"
+      }
+    },
+    {
+      "family_id": "LG5A1-M04",
+      "version": 21,
+      "question_excerpt": "A function gives the distance traveled by a bicycle during a 10-hour trip, where \\(t\\) is time in hours and \\(d\\) is distance in miles. Should the domain",
+      "answer": "Continuous domain \\([0,10]\\) hours.",
+      "math_parameters": {
+        "hours": 10,
+        "context": "bicycle"
+      }
+    },
+    {
+      "family_id": "LG5A1-M04",
+      "version": 19,
+      "question_excerpt": "A function gives the distance traveled by a bus during a 8-hour trip, where \\(t\\) is time in hours and \\(d\\) is distance in miles. Should the domain be a",
+      "answer": "Continuous domain \\([0,8]\\) hours.",
+      "math_parameters": {
+        "hours": 8,
+        "context": "bus"
+      }
+    },
+    {
+      "family_id": "LG5A1-M05",
+      "version": 19,
+      "question_excerpt": "Two functions are shown. Which function is decreasing? Which has the greater value when \\(x=0\\)?     x  \\(-2\\)  \\(0\\)  \\(2\\)  \\(4\\)    f(x)  \\(8\\)  \\(6\\)",
+      "answer": "f is decreasing; f(0)=6 is greater than g(0)=-1.",
+      "math_parameters": {
+        "xs": [
+          -2,
+          0,
+          2,
+          4
+        ],
+        "fs": [
+          8,
+          6,
+          4,
+          2
+        ],
+        "gs": [
+          -7,
+          -1,
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M05",
+      "version": 21,
+      "question_excerpt": "Two functions are shown. Which function is decreasing? Which has the greater value when \\(x=0\\)?     x  \\(-2\\)  \\(0\\)  \\(2\\)  \\(4\\)    f(x)  \\(10\\)  \\(4\\)",
+      "answer": "f is decreasing; f(0)=4 is greater than g(0)=2.",
+      "math_parameters": {
+        "xs": [
+          -2,
+          0,
+          2,
+          4
+        ],
+        "fs": [
+          10,
+          4,
+          -2,
+          -8
+        ],
+        "gs": [
+          -4,
+          2,
+          8,
+          14
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M05",
+      "version": 13,
+      "question_excerpt": "Two functions are shown. Which function is decreasing? Which has the greater value when \\(x=0\\)?     x  \\(-2\\)  \\(0\\)  \\(2\\)  \\(4\\)    f(x)  \\(4\\)  \\(2\\)",
+      "answer": "f is decreasing; f(0)=2 is greater than g(0)=0.",
+      "math_parameters": {
+        "xs": [
+          -2,
+          0,
+          2,
+          4
+        ],
+        "fs": [
+          4,
+          2,
+          0,
+          -2
+        ],
+        "gs": [
+          -6,
+          0,
+          6,
+          12
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-M06",
+      "version": 13,
+      "question_excerpt": "Match each graph panel A–D with its function family: linear, quadratic, exponential, or absolute-value.   \n  \n   \n    \n     \n     2026-12-13T04:26:02.5782",
+      "answer": "A: linear; B: quadratic; C: exponential; D: absolute-value.",
+      "math_parameters": {
+        "m": 3,
+        "b": 1,
+        "qh": 0,
+        "qk": -4,
+        "base": 2,
+        "ah": -1,
+        "ak": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-M06",
+      "version": 22,
+      "question_excerpt": "Match each graph panel A–D with its function family: linear, quadratic, exponential, or absolute-value.   \n  \n   \n    \n     \n     2026-12-13T04:26:03.7699",
+      "answer": "A: linear; B: quadratic; C: exponential; D: absolute-value.",
+      "math_parameters": {
+        "m": 3,
+        "b": 1,
+        "qh": 1,
+        "qk": -2,
+        "base": 3,
+        "ah": -1,
+        "ak": -2
+      }
+    },
+    {
+      "family_id": "LG5A1-M06",
+      "version": 14,
+      "question_excerpt": "Match each graph panel A–D with its function family: linear, quadratic, exponential, or absolute-value.   \n  \n   \n    \n     \n     2026-12-13T04:26:02.6971",
+      "answer": "A: linear; B: quadratic; C: exponential; D: absolute-value.",
+      "math_parameters": {
+        "m": -1,
+        "b": -1,
+        "qh": -2,
+        "qk": -1,
+        "base": 2,
+        "ah": 1,
+        "ak": -3
+      }
+    },
+    {
+      "family_id": "LG5A1-M07",
+      "version": 20,
+      "question_excerpt": "A bank account balance is represented by \\(B(t)\\), where \\(t\\) is the number of months after January. It starts at $618 and decreases steadily by $23 per",
+      "answer": "The balance drops by $23 per month; B(0) is the January starting balance of $618.",
+      "math_parameters": {
+        "start": 618,
+        "drop": 23
+      }
+    },
+    {
+      "family_id": "LG5A1-M07",
+      "version": 17,
+      "question_excerpt": "A bank account balance is represented by \\(B(t)\\), where \\(t\\) is the number of months after January. It starts at $305 and decreases steadily by $46 per",
+      "answer": "The balance drops by $46 per month; B(0) is the January starting balance of $305.",
+      "math_parameters": {
+        "start": 305,
+        "drop": 46
+      }
+    },
+    {
+      "family_id": "LG5A1-M07",
+      "version": 19,
+      "question_excerpt": "A bank account balance is represented by \\(B(t)\\), where \\(t\\) is the number of months after January. It starts at $324 and decreases steadily by $34 per",
+      "answer": "The balance drops by $34 per month; B(0) is the January starting balance of $324.",
+      "math_parameters": {
+        "start": 324,
+        "drop": 34
+      }
+    },
+    {
+      "family_id": "LG5A1-H01",
+      "version": 14,
+      "question_excerpt": "Determine whether the graph represents \\(y\\) as a function of \\(x\\). Use the vertical-line test.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.378848",
+      "answer": "No, the circle is not a function of x.",
+      "math_parameters": {
+        "h": 2,
+        "k": 0,
+        "radius": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H01",
+      "version": 20,
+      "question_excerpt": "Determine whether the graph represents \\(y\\) as a function of \\(x\\). Use the vertical-line test.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.544500",
+      "answer": "No, the circle is not a function of x.",
+      "math_parameters": {
+        "h": -1,
+        "k": 2,
+        "radius": 2
+      }
+    },
+    {
+      "family_id": "LG5A1-H01",
+      "version": 23,
+      "question_excerpt": "Determine whether the graph represents \\(y\\) as a function of \\(x\\). Use the vertical-line test.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.627053",
+      "answer": "No, the circle is not a function of x.",
+      "math_parameters": {
+        "h": -2,
+        "k": 2,
+        "radius": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H02",
+      "version": 19,
+      "question_excerpt": "Use the graph to state the domain and range. Pay attention to the open and closed endpoints.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.850426 \n     im",
+      "answer": "Domain \\([-7,3)\\); range \\([-8,2)\\).",
+      "math_parameters": {
+        "x1": -7,
+        "x2": 3,
+        "m": 1,
+        "b": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-H02",
+      "version": 21,
+      "question_excerpt": "Use the graph to state the domain and range. Pay attention to the open and closed endpoints.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.909622 \n     im",
+      "answer": "Domain \\([-3,3)\\); range \\((-4,2]\\).",
+      "math_parameters": {
+        "x1": -3,
+        "x2": 3,
+        "m": -1,
+        "b": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-H02",
+      "version": 18,
+      "question_excerpt": "Use the graph to state the domain and range. Pay attention to the open and closed endpoints.   \n  \n   \n    \n     \n     2026-12-13T04:26:04.822719 \n     im",
+      "answer": "Domain \\([-7,6)\\); range \\((-7,6]\\).",
+      "math_parameters": {
+        "x1": -7,
+        "x2": 6,
+        "m": -1,
+        "b": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-H03",
+      "version": 23,
+      "question_excerpt": "Use the graph to identify: a. all \\(x\\)-intercepts; b. the \\(y\\)-intercept; c. increasing intervals; d. decreasing intervals.   \n  \n   \n    \n     \n     20",
+      "answer": "a. \\((-4,0)\\) and \\((5,0)\\); b. \\((0,4)\\); c. \\([-4,2]\\); d. \\([-8,-4]\\) and \\([2,8]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -8,
+            5
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            8,
+            -6
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-H03",
+      "version": 18,
+      "question_excerpt": "Use the graph to identify: a. all \\(x\\)-intercepts; b. the \\(y\\)-intercept; c. increasing intervals; d. decreasing intervals.   \n  \n   \n    \n     \n     20",
+      "answer": "a. \\((-4,0)\\) and \\((5,0)\\); b. \\((0,4)\\); c. \\([-4,2]\\); d. \\([-8,-4]\\) and \\([2,7]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -8,
+            5
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            -4
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-H03",
+      "version": 19,
+      "question_excerpt": "Use the graph to identify: a. all \\(x\\)-intercepts; b. the \\(y\\)-intercept; c. increasing intervals; d. decreasing intervals.   \n  \n   \n    \n     \n     20",
+      "answer": "a. \\((-4,0)\\) and \\((5,0)\\); b. \\((0,4)\\); c. \\([-4,2]\\); d. \\([-8,-4]\\) and \\([2,7]\\).",
+      "math_parameters": {
+        "points": [
+          [
+            -8,
+            4
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            -4
+          ]
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-H04",
+      "version": 24,
+      "question_excerpt": "Four functions are shown. For each, identify its family. Which has a constant rate of change? Which functions have a minimum value?  \\(f(x)=(x-3)^2-2\\) \\(",
+      "answer": "f: quadratic; g: exponential; h: absolute-value; p: linear. Constant rate: p. Attained minimum values: f and h.",
+      "math_parameters": {
+        "qh": 3,
+        "qk": -2,
+        "base": 3,
+        "ah": 0,
+        "m": -1,
+        "b": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H04",
+      "version": 14,
+      "question_excerpt": "Four functions are shown. For each, identify its family. Which has a constant rate of change? Which functions have a minimum value?  \\(f(x)=(x-1)^2-5\\) \\(",
+      "answer": "f: quadratic; g: exponential; h: absolute-value; p: linear. Constant rate: p. Attained minimum values: f and h.",
+      "math_parameters": {
+        "qh": 1,
+        "qk": -5,
+        "base": 4,
+        "ah": 2,
+        "m": -4,
+        "b": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H04",
+      "version": 22,
+      "question_excerpt": "Four functions are shown. For each, identify its family. Which has a constant rate of change? Which functions have a minimum value?  \\(f(x)=(x-4)^2-5\\) \\(",
+      "answer": "f: quadratic; g: exponential; h: absolute-value; p: linear. Constant rate: p. Attained minimum values: f and h.",
+      "math_parameters": {
+        "qh": 4,
+        "qk": -5,
+        "base": 4,
+        "ah": -1,
+        "m": 4,
+        "b": -2
+      }
+    },
+    {
+      "family_id": "LG5A1-H05",
+      "version": 15,
+      "question_excerpt": "A bacteria population is measured at equally spaced hourly intervals:     Hour  \\(0\\)  \\(1\\)  \\(2\\)  \\(3\\)    Population  \\(21\\)  \\(42\\)  \\(84\\)  \\(168\\)",
+      "answer": "Exponential.",
+      "math_parameters": {
+        "start": 21,
+        "multiplier": 2,
+        "hours": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H05",
+      "version": 20,
+      "question_excerpt": "A bacteria population is measured at equally spaced hourly intervals:     Hour  \\(0\\)  \\(1\\)  \\(2\\)  \\(3\\)    Population  \\(29\\)  \\(87\\)  \\(261\\)  \\(783\\)",
+      "answer": "Exponential.",
+      "math_parameters": {
+        "start": 29,
+        "multiplier": 3,
+        "hours": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H05",
+      "version": 17,
+      "question_excerpt": "A bacteria population is measured at equally spaced hourly intervals:     Hour  \\(0\\)  \\(1\\)  \\(2\\)  \\(3\\)    Population  \\(7\\)  \\(14\\)  \\(28\\)  \\(56\\)",
+      "answer": "Exponential.",
+      "math_parameters": {
+        "start": 7,
+        "multiplier": 2,
+        "hours": 3
+      }
+    },
+    {
+      "family_id": "LG5A1-H06",
+      "version": 17,
+      "question_excerpt": "The function is defined by \\(f(x)=-(x-1)^2+8\\) with restricted domain \\(-1\\le x\\le 3\\). State the domain and range of the restricted function. Then state",
+      "answer": "Domain \\([-1,3]\\); range \\([4,8]\\); increasing \\([-1,1]\\) and decreasing \\([1,3]\\).",
+      "math_parameters": {
+        "h": 1,
+        "k": 8,
+        "d": 2,
+        "a": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H06",
+      "version": 23,
+      "question_excerpt": "The function is defined by \\(f(x)=-(x-3)^2+9\\) with restricted domain \\(0\\le x\\le 6\\). State the domain and range of the restricted function. Then state w",
+      "answer": "Domain \\([0,6]\\); range \\([0,9]\\); increasing \\([0,3]\\) and decreasing \\([3,6]\\).",
+      "math_parameters": {
+        "h": 3,
+        "k": 9,
+        "d": 3,
+        "a": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H06",
+      "version": 18,
+      "question_excerpt": "The function is defined by \\(f(x)=-(x-2)^2+4\\) with restricted domain \\(0\\le x\\le 4\\). State the domain and range of the restricted function. Then state w",
+      "answer": "Domain \\([0,4]\\); range \\([0,4]\\); increasing \\([0,2]\\) and decreasing \\([2,4]\\).",
+      "math_parameters": {
+        "h": 2,
+        "k": 4,
+        "d": 2,
+        "a": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H07",
+      "version": 17,
+      "question_excerpt": "Match each equation with one of these six families: linear, quadratic, exponential, absolute-value, cubic, or sine. Use the usual graph shapes; no trigono",
+      "answer": "In order: linear; quadratic; exponential; absolute-value; cubic; sine.",
+      "math_parameters": {
+        "m": 2,
+        "b": 6,
+        "qh": -2,
+        "qk": 3,
+        "base": 2,
+        "scale": 5,
+        "asign": 1,
+        "ah": -3,
+        "ak": 2,
+        "cshift": 0,
+        "amp": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H07",
+      "version": 18,
+      "question_excerpt": "Match each equation with one of these six families: linear, quadratic, exponential, absolute-value, cubic, or sine. Use the usual graph shapes; no trigono",
+      "answer": "In order: linear; quadratic; exponential; absolute-value; cubic; sine.",
+      "math_parameters": {
+        "m": -2,
+        "b": -6,
+        "qh": -2,
+        "qk": 0,
+        "base": 2,
+        "scale": 3,
+        "asign": 1,
+        "ah": -5,
+        "ak": -4,
+        "cshift": -3,
+        "amp": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-H07",
+      "version": 13,
+      "question_excerpt": "Match each equation with one of these six families: linear, quadratic, exponential, absolute-value, cubic, or sine. Use the usual graph shapes; no trigono",
+      "answer": "In order: linear; quadratic; exponential; absolute-value; cubic; sine.",
+      "math_parameters": {
+        "m": -4,
+        "b": -3,
+        "qh": -3,
+        "qk": 0,
+        "base": 2,
+        "scale": 5,
+        "asign": 1,
+        "ah": 5,
+        "ak": 4,
+        "cshift": 5,
+        "amp": 1
+      }
+    },
+    {
+      "family_id": "LG5A1-X01",
+      "version": 18,
+      "question_excerpt": "Construct a relation with exactly four ordered pairs that is a function, has domain \\(\\{2;\\;3;\\;6;\\;8\\}\\), has range \\(\\{-1;\\;1;\\;3\\}\\), and uses at least",
+      "answer": "\\(\\{(2,-1),\\;(3,1),\\;(6,3),\\;(8,-1)\\}\\)",
+      "math_parameters": {
+        "xs": [
+          2,
+          3,
+          6,
+          8
+        ],
+        "ys": [
+          -1,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-X01",
+      "version": 21,
+      "question_excerpt": "Construct a relation with exactly four ordered pairs that is a function, has domain \\(\\{-7;\\;-6;\\;-1;\\;8\\}\\), has range \\(\\{-8;\\;-3;\\;-1\\}\\), and uses at",
+      "answer": "\\(\\{(-7,-8),\\;(-6,-3),\\;(-1,-1),\\;(8,-8)\\}\\)",
+      "math_parameters": {
+        "xs": [
+          -7,
+          -6,
+          -1,
+          8
+        ],
+        "ys": [
+          -8,
+          -3,
+          -1
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-X01",
+      "version": 23,
+      "question_excerpt": "Construct a relation with exactly four ordered pairs that is a function, has domain \\(\\{-8;\\;-2;\\;3;\\;4\\}\\), has range \\(\\{-3;\\;0;\\;9\\}\\), and uses at lea",
+      "answer": "\\(\\{(-8,-3),\\;(-2,0),\\;(3,9),\\;(4,-3)\\}\\)",
+      "math_parameters": {
+        "xs": [
+          -8,
+          -2,
+          3,
+          4
+        ],
+        "ys": [
+          -3,
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "family_id": "LG5A1-X02",
+      "version": 19,
+      "question_excerpt": "A quadratic function opens downward, has vertex \\((-3,6)\\), and passes through \\((-2,4)\\). Write one possible equation.",
+      "answer": "\\(y=-2(x+3)^2+6\\)",
+      "math_parameters": {
+        "h": -3,
+        "k": 6,
+        "dx": 1,
+        "a": -2
+      }
+    },
+    {
+      "family_id": "LG5A1-X02",
+      "version": 21,
+      "question_excerpt": "A quadratic function opens downward, has vertex \\((-3,7)\\), and passes through \\((-1,3)\\). Write one possible equation.",
+      "answer": "\\(y=-(x+3)^2+7\\)",
+      "math_parameters": {
+        "h": -3,
+        "k": 7,
+        "dx": 2,
+        "a": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-X02",
+      "version": 22,
+      "question_excerpt": "A quadratic function opens downward, has vertex \\((-4,9)\\), and passes through \\((-6,5)\\). Write one possible equation.",
+      "answer": "\\(y=-(x+4)^2+9\\)",
+      "math_parameters": {
+        "h": -4,
+        "k": 9,
+        "dx": -2,
+        "a": -1
+      }
+    },
+    {
+      "family_id": "LG5A1-X03",
+      "version": 15,
+      "question_excerpt": "A quantity is measured at equally spaced times. Model A starts at 22 and increases by 5 each interval. Model B starts at 22 and is multiplied by 4 each in",
+      "answer": "A is linear; B is exponential.",
+      "math_parameters": {
+        "add": 5,
+        "multiple": 4,
+        "initial": 22
+      }
+    },
+    {
+      "family_id": "LG5A1-X03",
+      "version": 21,
+      "question_excerpt": "A quantity is measured at equally spaced times. Model A starts at 38 and increases by 11 each interval. Model B starts at 38 and is multiplied by 3 each i",
+      "answer": "A is linear; B is exponential.",
+      "math_parameters": {
+        "add": 11,
+        "multiple": 3,
+        "initial": 38
+      }
+    },
+    {
+      "family_id": "LG5A1-X03",
+      "version": 23,
+      "question_excerpt": "A quantity is measured at equally spaced times. Model A starts at 48 and increases by 3 each interval. Model B starts at 48 and is multiplied by 2 each in",
+      "answer": "A is linear; B is exponential.",
+      "math_parameters": {
+        "add": 3,
+        "multiple": 2,
+        "initial": 48
+      }
+    }
+  ],
+  "mathjax_compilation": {
+    "status": "PASS",
+    "records": 288,
+    "compiled_mathjax_expressions": 1392,
+    "errors": [],
+    "error_count": 0
+  },
+  "viewer_regression": {
+    "status": "PASS",
+    "assertions": 245,
+    "lg51_families": 24,
+    "lg51_variants_visible_per_family": 24,
+    "lg52_unchanged": true,
+    "original_assessment_approval_source": true,
+    "unapproved_not_previewed": true
+  },
+  "browser_render": {
+    "status": "PASS",
+    "sample_families": 24,
+    "inline_graphs_loaded": 7,
+    "exact_static_routes_verified_HTTP_200": 7,
+    "route_whitelist_total_new": 84,
+    "mathjax_nodes": 232,
+    "mathjax_errors": 0,
+    "desktop_overflow": [],
+    "mobile_overflow": [],
+    "browser_errors": []
+  },
+  "source_sha256_preconditions": {
+    "banks/data/ALG1_CH5A_FAMILY_SETS_V1.json": "9cf735ffd0d631885b8ac7cea7f73432f09909ed2c6e0fc11f3cc5d24ca0720b",
+    "banks/bank_v2.js": "59a9b491118658ec5af70c923732b0b356ca9d10c790ad8011876934a681c397",
+    "banks/assessment.html": "d6eb531e126ba86a694e008292c7f1348e71f53fa1a9f2d3b8f57cfa410386b6",
+    "app/server.py": "23ed2a60f38b6606e4151647ac9e7da480eb9448ea85ee400490632a08724d34"
+  },
+  "published_student_practice_builder": "NOT_CHANGED",
+  "existing_teacher_approvals": "PRESERVED",
+  "current_graph_tool": "Tools/MANIFEST.json -> tools.graph_tool; make_window_graph (unaltered)",
+  "original_graph_assets": "UNCHANGED",
+  "new_graph_assets_count": 84
+}

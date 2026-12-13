@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "review_filter_counts": [
+    "Needs approval (27)",
+    "Approved (0)",
+    "All / archive (112)"
+  ],
+  "desktop": {
+    "mathjax": 428,
+    "errors": 0,
+    "overflow": 0,
+    "images": [
+      {
+        "loaded": true,
+        "src": "data:image/svg+xml;base64,PD94bWwgd"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": true,
+        "src": "data:image/svg+xml;base64,PD94bWwgd"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": false,
+        "src": "data:image/svg+xml;base64,PD94bWwgd"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": false,
+        "src": "data:image/svg+xml;base64,PD94bWwgd"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      },
+      {
+        "loaded": false,
+        "src": "data:image/svg+xml;base64,PD94bWwgd"
+      },
+      {
+        "loaded": false,
+        "src": "/banks/assets/review_graphs/LG4A1-P"
+      }
+    ]
+  },
+  "mobile": {
+    "mathjax": 428,
+    "errors": 0,
+    "overflow": 0
+  },
+  "page_errors": [],
+  "verification": "Real installed Practice Bank JS with faithful data model and embedded SVGs; browser network access unavailable"
+}

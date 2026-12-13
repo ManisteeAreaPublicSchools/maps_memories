@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": 3817,
+  "issues": [],
+  "error_count": 0,
+  "previous_records": 241,
+  "old_practice_archived": 42,
+  "new_families": 27,
+  "new_versions": 540,
+  "graphs": 340,
+  "prior_LG5a1_and_assessment_preserved": true,
+  "source_sha": "21a48a6bedce5ea616d654ea2755f50ae3e007d1b3f795e11cae6adff23b5050"
+}
