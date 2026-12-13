@@ -1,0 +1,89 @@
+{
+  "status": "PASS_PARTIAL_21_OF_25_FAMILIES_CANONICAL_GRAPH_BLOCKED",
+  "source_sha256": "ad26c6ddbbb71828a3b16843c76573e02c8f346d3f8131fc000020537795f3da",
+  "source_viewer_sha256": "5552eab937e4be363d8bdf340375ab4e473c60d6b32d52d3c3f1c5bd80894cc9",
+  "source_html_sha256": "34efaea90cd580b60da02f211521a38e38c402d1fc61a95c26a48032a1b93beb",
+  "approved_source_family_count": 25,
+  "approved_original_variant_count": 300,
+  "expanded_non_graph_families": 21,
+  "new_practice_variants_mathematically_audited": 252,
+  "blocked_graph_families": [
+    "LG4A1-E03",
+    "LG4A1-E04",
+    "LG4A1-M05",
+    "LG4A1-H05"
+  ],
+  "unmet_versions_due_to_registered_graph_tool_unavailable": 48,
+  "reason": "Registered Tools/MANIFEST.json and its Tools/graph_tool.py are not accessible in connected source mirror. District contract forbids substitute SVG. Graph families deliberately untouched, NOT certified or complete.",
+  "preservation": "Every original assessment variant, family approval, and non-LG4a.1 family was compared by deep JSON equality. No original 01-12 assessment variants modified.",
+  "student_builder_changed": false,
+  "student_eligibility_changed": false,
+  "kind_counts": {
+    "linearity": 12,
+    "identify_linear_equation": 12,
+    "context_start": 12,
+    "proportional": 12,
+    "description_mc": 12,
+    "slope_unequal": 12,
+    "nonzero_start": 12,
+    "negative_rate": 12,
+    "match_three": 12,
+    "fixed_fee": 12,
+    "missing_outputs": 12,
+    "linearity_unequal": 12,
+    "compare_context_table": 12,
+    "phone_comparison": 12,
+    "reconstruct": 12,
+    "temperature_models": 12,
+    "compare_linear_nonlinear": 12,
+    "extension_construct": 12,
+    "extension_missing_coordinate": 12,
+    "extension_crossing": 12,
+    "interpret_slope_context": 12
+  },
+  "new_variable_counts": {
+    "z": 42,
+    "m": 21,
+    "n": 21,
+    "a": 21,
+    "b": 21,
+    "c": 21,
+    "k": 21,
+    "r": 21,
+    "w": 21,
+    "v": 21,
+    "u": 21
+  },
+  "errors": [],
+  "viewer_regression": {
+    "status": "PASS",
+    "tests": 110,
+    "chapter_3_existing_24_preview": "PASS",
+    "chapter_4a_1_partial_preview_21": "PASS",
+    "chapter_4a_2_and_4a_3": "UNCHANGED",
+    "approval_variant_references": "ASSESSMENT_01_12_ONLY"
+  },
+  "mathjax_compiler": {
+    "status": "PASS",
+    "MathJax_full_expressions_compiled": 2112,
+    "formula_errors": 0
+  },
+  "browser_sampling": {
+    "status": "PASS_SAMPLED",
+    "browser": "Chromium headless",
+    "sampled_cards": 5,
+    "mathjax_nodes": 126,
+    "render_errors": 0,
+    "horizontal_overflow_cards": 0,
+    "production_css_verified": false,
+    "comment": "Sample used a local QA stylesheet because bank_v2.css was not discoverable in the accessible mirror; this does not constitute production CSS QA."
+  },
+  "limitations": [
+    "PARTIAL ONLY: 21 of 25 approved families, 252 of 300 new versions.",
+    "The district Graph Tool manifest and self-contained graph_tool.py are missing from accessible mirror. No substitute Cartesian SVGs were generated.",
+    "Graph families E03, E04, M05, H05 remain on original 01-12. This does NOT fulfill the complete 300-version task.",
+    "Full production bank_v2.css could not be fetched; sampled layout did not test live stylesheet.",
+    "No live application or Quick Check was modified or run; eligibility and viewer guards were tested locally."
+  ],
+  "overall_result": "SAFE_PARTIAL_DELIVERABLE_NOT_FULL_USER_REQUEST"
+}
