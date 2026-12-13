@@ -1,0 +1,2029 @@
+{
+  "schema": "algebra1-fourweek-ch03-chapterwide-math-pass2-evidence/1",
+  "date": "2026-12-13",
+  "pass": "Chapter-wide Pass 2 — independent mathematical accuracy, solutions, all numerical versions",
+  "scope": "Chapter 3 all nine actual lessons: Warm-Ups & linked extensions; Launch; Notes; EX/YTI; all active Practice, Assessment, test-only MC and approved Assessment Practice-reserved versions; Smarty Pants; original CPM R&P provenance",
+  "sources": {
+    "Algebra1_FourWeek_Tool/banks/data/ALG1_CH03_FAMILY_SETS_V2.json": "1091a8fde43fe6f7732a66fb908825eead964bf2de94643cbac894bd36a2027d",
+    "Algebra1_FourWeek_Tool/banks/algebra1/launches/chapter3.json": "a7f33517c0f03a833aabaaf058fd67375f9615f694ffd71d2f775339f89f4796",
+    "Algebra1_FourWeek_Tool/banks/algebra1/ex_yti/chapter3.json": "d964e16c6f7462a9987d89f22d800ceac197c5f31d67d0c824003c11427069c4",
+    "Algebra1_FourWeek_Tool/banks/algebra1/smarty_pants/chapter3.json": "2c26d435915ced4adf9664aba9af97bf4b537400a9cc5a36bb14a17113eae771",
+    "Algebra1_FourWeek_Tool/banks/algebra1/warmups/spiral_families.json": "1d6fa2bae8b7a6d3df9cd38c19d9c441dd7ae0d478503b6cb20ebac74646d81d",
+    "Algebra1_FourWeek_Tool/banks/algebra1/warmups/data.json": "f60c83dba83dac0b08e8141d3df033417ae3196b208d1ba48f31bc21da3aab8a",
+    "Algebra1_FourWeek_Tool/banks/component.html": "3c81555f178cf0ff02df7efa76d8857c402bc855b6d797c74b101e5ccf19f0dd",
+    "CPM_Tools/banks/component.html": "e8d96f1a6fcb39940c88b4af2721d2ea868610239969efeb06e1ea73d785a609",
+    "Algebra1_FourWeek_Tool/banks/data/CH03.json": "7ab5bf6fab76f176d9cc2e8cc2af6b628c35ab23065b4cfd4cfb7d75a550ebf2",
+    "Algebra1_FourWeek_Tool/data/fourweek_assessment_plans.json": "e91f7a3bd435683fbdafc9dd0ffaa679c10432d808f4742aedf267d9093a04c6"
+  },
+  "result_source_sha256": "43628ba7b8f6e75b659a515f1e335b121df11c592a3f8c04cdffef3899b0399f",
+  "actual_math_checks": {
+    "active_practice": {
+      "families": 81,
+      "variants": 1620,
+      "independent_math_pass": 1620,
+      "unresolved": 0,
+      "methods": "Family-aware from displayed prompts; exponent properties, distributions, solutions, equivalence/error-analysis tasks."
+    },
+    "assessment_core_and_approved_extensions": {
+      "families": 86,
+      "variants": 1032,
+      "independent_math_pass": 1032,
+      "unresolved": 0
+    },
+    "assessment_practice_reserves_v13_24": {
+      "families_with_reserves": 78,
+      "versions": 936,
+      "independent_math_pass": 936,
+      "unresolved": 0,
+      "publication_unchanged": true
+    },
+    "test_only_multiple_choice": {
+      "families": 18,
+      "variants": 216,
+      "unique_correct_key_pass": 216,
+      "unresolved": 0
+    },
+    "warmup_source": {
+      "families": 18,
+      "versions": 144,
+      "independent_math_pass": 144
+    },
+    "warmup_optional_extensions": {
+      "families": 72,
+      "versions": 288,
+      "parent_link_and_unique_prompt_checked": 288,
+      "symbolic_solution_identities_pass": 192,
+      "instances_with_at_least_one_machine_checked_identity": 144,
+      "instances_without_machine_checkable_identity": 144,
+      "manual_method": "Read all 72 family task patterns and original teacher solutions; kept draft teacher review gates."
+    },
+    "example_and_you_try_it": {
+      "pairs": 27,
+      "example_and_yti_subpart_mathematical_assertions_verified": 100,
+      "unresolved": 0
+    },
+    "launch_options": 27,
+    "notes_lessons": 9,
+    "smarty_pants_options": 27,
+    "launch_smarty_symbolic_identity_spot_checks": 70,
+    "canonical_cpm_spiral_records_preserved": 81
+  },
+  "lesson_component_coverage_matrix": [
+    {
+      "lesson": "3.1.1",
+      "i_can": "I can simplify expressions using exponent properties.",
+      "section_learning_goal_id": "ALG1-S3.1",
+      "section_learning_goal_text": "I can rewrite and simplify exponential expressions using exponent properties.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-1-1-A",
+            "ALG1-WU-SP-3-1-1-B",
+            "ALG1-WU-EX-3-1-1-A-3",
+            "ALG1-WU-EX-3-1-1-A-4",
+            "ALG1-WU-EX-3-1-1-A-1",
+            "ALG1-WU-EX-3-1-1-A-2",
+            "ALG1-WU-EX-3-1-1-B-3",
+            "ALG1-WU-EX-3-1-1-B-4",
+            "ALG1-WU-EX-3-1-1-B-1",
+            "ALG1-WU-EX-3-1-1-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.1.1-A",
+            "ALG1-LAUNCH-3.1.1-B",
+            "ALG1-LAUNCH-3.1.1-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.1.1"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.1.1-A",
+            "ALG1-EXYTI-3.1.1-B",
+            "ALG1-EXYTI-3.1.1-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-P-L1-01",
+            "LG31-P-L1-02",
+            "LG31-P-L1-03",
+            "LG31-P-L1-04",
+            "LG31-P-L1-05",
+            "LG31-P-L1-06",
+            "LG31-P-L1-07",
+            "LG31-P-L2-01",
+            "LG31-P-L2-02",
+            "LG31-P-L2-03",
+            "LG31-P-L2-04",
+            "LG31-P-L2-05",
+            "LG31-P-L2-06",
+            "LG31-P-L2-07",
+            "LG31-P-L3-01",
+            "LG31-P-L3-02",
+            "LG31-P-L3-03",
+            "LG31-P-L3-04",
+            "LG31-P-L3-05",
+            "LG31-P-L3-06",
+            "LG31-P-L3-07",
+            "LG31-P-EXP-01",
+            "LG31-P-EXP-02",
+            "LG31-P-EXP-03",
+            "LG31-P-EXT-01",
+            "LG31-P-EXT-02",
+            "LG31-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-ANCHOR-E-A01",
+            "LG31-ANCHOR-E-A02",
+            "LG31-ANCHOR-E-A03",
+            "LG31-ANCHOR-E-A04",
+            "LG31-ANCHOR-E-A05",
+            "LG31-ANCHOR-E-A06",
+            "LG31-ANCHOR-E-A07",
+            "LG31-ANCHOR-M-A01",
+            "LG31-ANCHOR-M-A02",
+            "LG31-ANCHOR-M-A03",
+            "LG31-ANCHOR-M-A04",
+            "LG31-ANCHOR-M-A05",
+            "LG31-ANCHOR-M-A06",
+            "LG31-ANCHOR-M-A07",
+            "LG31-ANCHOR-H-A01",
+            "LG31-ANCHOR-H-A02",
+            "LG31-ANCHOR-H-A03",
+            "LG31-ANCHOR-H-A04",
+            "LG31-ANCHOR-H-A06",
+            "LG31-ANCHOR-H-A07"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "NOT APPLICABLE",
+          "available": false,
+          "inspected": false,
+          "source_ids": [],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "No MC assigned to this section in the canonical current assessment scope; this is not a missing lesson component.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-ANCHOR-H-A05",
+            "LG31-ANCHOR-X01",
+            "LG31-ANCHOR-X03",
+            "LG31-ANCHOR-X04"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.1.1-A",
+            "ALG1-SMARTY-3.1.1-B",
+            "ALG1-SMARTY-3.1.1-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "Avoid pairing 3.1.1 Launch B with Smarty B: both have a design-an-impostor card structure.",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-1-1-P01",
+            "ALG1-AP2-3-1-1-P02",
+            "ALG1-AP2-3-1-1-P03",
+            "ALG1-CH03-3-1-1-P04",
+            "ALG1-CCA-CH03-RP-3-6",
+            "ALG1-CCA-CH03-RP-3-7",
+            "ALG1-CCA-CH03-RP-3-8",
+            "ALG1-CCA-CH03-RP-3-9",
+            "ALG1-CCA-CH03-RP-3-10",
+            "ALG1-CCA-CH03-RP-3-11"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.1.2",
+      "i_can": "I can explain zero and negative exponents and rewrite expressions.",
+      "section_learning_goal_id": "ALG1-S3.1",
+      "section_learning_goal_text": "I can rewrite and simplify exponential expressions using exponent properties.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-1-2-A",
+            "ALG1-WU-SP-3-1-2-B",
+            "ALG1-WU-EX-3-1-2-A-3",
+            "ALG1-WU-EX-3-1-2-A-4",
+            "ALG1-WU-EX-3-1-2-A-1",
+            "ALG1-WU-EX-3-1-2-A-2",
+            "ALG1-WU-EX-3-1-2-B-3",
+            "ALG1-WU-EX-3-1-2-B-4",
+            "ALG1-WU-EX-3-1-2-B-1",
+            "ALG1-WU-EX-3-1-2-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.1.2-A",
+            "ALG1-LAUNCH-3.1.2-B",
+            "ALG1-LAUNCH-3.1.2-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.1.2"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.1.2-A",
+            "ALG1-EXYTI-3.1.2-B",
+            "ALG1-EXYTI-3.1.2-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-P-L1-01",
+            "LG31-P-L1-02",
+            "LG31-P-L1-03",
+            "LG31-P-L1-04",
+            "LG31-P-L1-05",
+            "LG31-P-L1-06",
+            "LG31-P-L1-07",
+            "LG31-P-L2-01",
+            "LG31-P-L2-02",
+            "LG31-P-L2-03",
+            "LG31-P-L2-04",
+            "LG31-P-L2-05",
+            "LG31-P-L2-06",
+            "LG31-P-L2-07",
+            "LG31-P-L3-01",
+            "LG31-P-L3-02",
+            "LG31-P-L3-03",
+            "LG31-P-L3-04",
+            "LG31-P-L3-05",
+            "LG31-P-L3-06",
+            "LG31-P-L3-07",
+            "LG31-P-EXP-01",
+            "LG31-P-EXP-02",
+            "LG31-P-EXP-03",
+            "LG31-P-EXT-01",
+            "LG31-P-EXT-02",
+            "LG31-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-ANCHOR-E-A01",
+            "LG31-ANCHOR-E-A02",
+            "LG31-ANCHOR-E-A03",
+            "LG31-ANCHOR-E-A04",
+            "LG31-ANCHOR-E-A05",
+            "LG31-ANCHOR-E-A06",
+            "LG31-ANCHOR-E-A07",
+            "LG31-ANCHOR-M-A01",
+            "LG31-ANCHOR-M-A02",
+            "LG31-ANCHOR-M-A03",
+            "LG31-ANCHOR-M-A04",
+            "LG31-ANCHOR-M-A05",
+            "LG31-ANCHOR-M-A06",
+            "LG31-ANCHOR-M-A07",
+            "LG31-ANCHOR-H-A01",
+            "LG31-ANCHOR-H-A02",
+            "LG31-ANCHOR-H-A03",
+            "LG31-ANCHOR-H-A04",
+            "LG31-ANCHOR-H-A06",
+            "LG31-ANCHOR-H-A07"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "NOT APPLICABLE",
+          "available": false,
+          "inspected": false,
+          "source_ids": [],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "No MC assigned to this section in the canonical current assessment scope; this is not a missing lesson component.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG31-ANCHOR-H-A05",
+            "LG31-ANCHOR-X01",
+            "LG31-ANCHOR-X03",
+            "LG31-ANCHOR-X04"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.1.2-A",
+            "ALG1-SMARTY-3.1.2-B",
+            "ALG1-SMARTY-3.1.2-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-1-2-P01",
+            "ALG1-AP2-3-1-2-P02",
+            "ALG1-AP2-3-1-2-P03",
+            "ALG1-CH03-3-1-2-P04",
+            "ALG1-CCA-CH03-RP-3-19",
+            "ALG1-CCA-CH03-RP-3-20",
+            "ALG1-CCA-CH03-RP-3-21",
+            "ALG1-CCA-CH03-RP-3-22",
+            "ALG1-CCA-CH03-RP-3-23",
+            "ALG1-CCA-CH03-RP-3-24"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.2.1",
+      "i_can": "I can model equations with algebra tiles and maintain equality.",
+      "section_learning_goal_id": "ALG1-S3.2",
+      "section_learning_goal_text": "I can multiply and simplify algebraic expressions using the distributive property.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-2-1-A",
+            "ALG1-WU-SP-3-2-1-B",
+            "ALG1-WU-EX-3-2-1-A-3",
+            "ALG1-WU-EX-3-2-1-A-4",
+            "ALG1-WU-EX-3-2-1-A-1",
+            "ALG1-WU-EX-3-2-1-A-2",
+            "ALG1-WU-EX-3-2-1-B-3",
+            "ALG1-WU-EX-3-2-1-B-4",
+            "ALG1-WU-EX-3-2-1-B-1",
+            "ALG1-WU-EX-3-2-1-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.2.1-A",
+            "ALG1-LAUNCH-3.2.1-B",
+            "ALG1-LAUNCH-3.2.1-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.2.1"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.2.1-A",
+            "ALG1-EXYTI-3.2.1-B",
+            "ALG1-EXYTI-3.2.1-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-P-L1-01",
+            "LG32-P-L1-02",
+            "LG32-P-L1-03",
+            "LG32-P-L1-04",
+            "LG32-P-L1-05",
+            "LG32-P-L1-06",
+            "LG32-P-L1-07",
+            "LG32-P-L2-01",
+            "LG32-P-L2-02",
+            "LG32-P-L2-03",
+            "LG32-P-L2-04",
+            "LG32-P-L2-05",
+            "LG32-P-L2-06",
+            "LG32-P-L2-07",
+            "LG32-P-L3-01",
+            "LG32-P-L3-02",
+            "LG32-P-L3-03",
+            "LG32-P-L3-04",
+            "LG32-P-L3-05",
+            "LG32-P-L3-06",
+            "LG32-P-L3-07",
+            "LG32-P-EXP-01",
+            "LG32-P-EXP-02",
+            "LG32-P-EXP-03",
+            "LG32-P-EXT-01",
+            "LG32-P-EXT-02",
+            "LG32-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-E02",
+            "LG32-MATHGPT-E03",
+            "LG32-MATHGPT-E04",
+            "LG32-MATHGPT-E06",
+            "LG32-MATHGPT-E07",
+            "LG32-MATHGPT-M02",
+            "LG32-MATHGPT-M03",
+            "LG32-MATHGPT-M04",
+            "LG32-MATHGPT-M05",
+            "LG32-MATHGPT-M06",
+            "LG32-MATHGPT-M07",
+            "LG32-MATHGPT-H01",
+            "LG32-MATHGPT-H02",
+            "LG32-MATHGPT-H03",
+            "LG32-MATHGPT-H04",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+            "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.2.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F12",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-H05",
+            "LG32-MATHGPT-H06",
+            "LG32-MATHGPT-H07",
+            "LG32-MATHGPT-X01",
+            "LG32-MATHGPT-X02",
+            "LG32-MATHGPT-X03"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.2.1-A",
+            "ALG1-SMARTY-3.2.1-B",
+            "ALG1-SMARTY-3.2.1-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "BLOCKED",
+          "available": false,
+          "inspected": false,
+          "source_ids": [],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Original CPM source has no spiral/R&P family indexed for this lesson; do not invent a textbook original.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "SOURCE_GAP_UNCHANGED"
+        }
+      }
+    },
+    {
+      "lesson": "3.2.2",
+      "i_can": "I can use an area model to represent multiplication of expressions.",
+      "section_learning_goal_id": "ALG1-S3.2",
+      "section_learning_goal_text": "I can multiply and simplify algebraic expressions using the distributive property.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-2-2-A",
+            "ALG1-WU-SP-3-2-2-B",
+            "ALG1-WU-EX-3-2-2-A-3",
+            "ALG1-WU-EX-3-2-2-A-4",
+            "ALG1-WU-EX-3-2-2-A-1",
+            "ALG1-WU-EX-3-2-2-A-2",
+            "ALG1-WU-EX-3-2-2-B-3",
+            "ALG1-WU-EX-3-2-2-B-4",
+            "ALG1-WU-EX-3-2-2-B-1",
+            "ALG1-WU-EX-3-2-2-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.2.2-A",
+            "ALG1-LAUNCH-3.2.2-B",
+            "ALG1-LAUNCH-3.2.2-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.2.2"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.2.2-A",
+            "ALG1-EXYTI-3.2.2-B",
+            "ALG1-EXYTI-3.2.2-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-P-L1-01",
+            "LG32-P-L1-02",
+            "LG32-P-L1-03",
+            "LG32-P-L1-04",
+            "LG32-P-L1-05",
+            "LG32-P-L1-06",
+            "LG32-P-L1-07",
+            "LG32-P-L2-01",
+            "LG32-P-L2-02",
+            "LG32-P-L2-03",
+            "LG32-P-L2-04",
+            "LG32-P-L2-05",
+            "LG32-P-L2-06",
+            "LG32-P-L2-07",
+            "LG32-P-L3-01",
+            "LG32-P-L3-02",
+            "LG32-P-L3-03",
+            "LG32-P-L3-04",
+            "LG32-P-L3-05",
+            "LG32-P-L3-06",
+            "LG32-P-L3-07",
+            "LG32-P-EXP-01",
+            "LG32-P-EXP-02",
+            "LG32-P-EXP-03",
+            "LG32-P-EXT-01",
+            "LG32-P-EXT-02",
+            "LG32-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-E02",
+            "LG32-MATHGPT-E03",
+            "LG32-MATHGPT-E04",
+            "LG32-MATHGPT-E06",
+            "LG32-MATHGPT-E07",
+            "LG32-MATHGPT-M02",
+            "LG32-MATHGPT-M03",
+            "LG32-MATHGPT-M04",
+            "LG32-MATHGPT-M05",
+            "LG32-MATHGPT-M06",
+            "LG32-MATHGPT-M07",
+            "LG32-MATHGPT-H01",
+            "LG32-MATHGPT-H02",
+            "LG32-MATHGPT-H03",
+            "LG32-MATHGPT-H04",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+            "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.2.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F12",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-H05",
+            "LG32-MATHGPT-H06",
+            "LG32-MATHGPT-H07",
+            "LG32-MATHGPT-X01",
+            "LG32-MATHGPT-X02",
+            "LG32-MATHGPT-X03"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.2.2-A",
+            "ALG1-SMARTY-3.2.2-B",
+            "ALG1-SMARTY-3.2.2-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-2-2-P01",
+            "ALG1-AP2-3-2-2-P02",
+            "ALG1-AP2-3-2-2-P03",
+            "ALG1-CCA-CH03-RP-3-48",
+            "ALG1-CCA-CH03-RP-3-49",
+            "ALG1-CCA-CH03-RP-3-50",
+            "ALG1-CCA-CH03-RP-3-51",
+            "ALG1-CCA-CH03-RP-3-52",
+            "ALG1-CCA-CH03-RP-3-53"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.2.3",
+      "i_can": "I can multiply a trinomial by a binomial using a generic rectangle and combine like terms.",
+      "section_learning_goal_id": "ALG1-S3.2",
+      "section_learning_goal_text": "I can multiply and simplify algebraic expressions using the distributive property.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-2-3-A",
+            "ALG1-WU-SP-3-2-3-B",
+            "ALG1-WU-EX-3-2-3-A-3",
+            "ALG1-WU-EX-3-2-3-A-4",
+            "ALG1-WU-EX-3-2-3-A-1",
+            "ALG1-WU-EX-3-2-3-A-2",
+            "ALG1-WU-EX-3-2-3-B-3",
+            "ALG1-WU-EX-3-2-3-B-4",
+            "ALG1-WU-EX-3-2-3-B-1",
+            "ALG1-WU-EX-3-2-3-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.2.3-A",
+            "ALG1-LAUNCH-3.2.3-B",
+            "ALG1-LAUNCH-3.2.3-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.2.3"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.2.3-A",
+            "ALG1-EXYTI-3.2.3-B",
+            "ALG1-EXYTI-3.2.3-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-P-L1-01",
+            "LG32-P-L1-02",
+            "LG32-P-L1-03",
+            "LG32-P-L1-04",
+            "LG32-P-L1-05",
+            "LG32-P-L1-06",
+            "LG32-P-L1-07",
+            "LG32-P-L2-01",
+            "LG32-P-L2-02",
+            "LG32-P-L2-03",
+            "LG32-P-L2-04",
+            "LG32-P-L2-05",
+            "LG32-P-L2-06",
+            "LG32-P-L2-07",
+            "LG32-P-L3-01",
+            "LG32-P-L3-02",
+            "LG32-P-L3-03",
+            "LG32-P-L3-04",
+            "LG32-P-L3-05",
+            "LG32-P-L3-06",
+            "LG32-P-L3-07",
+            "LG32-P-EXP-01",
+            "LG32-P-EXP-02",
+            "LG32-P-EXP-03",
+            "LG32-P-EXT-01",
+            "LG32-P-EXT-02",
+            "LG32-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-E02",
+            "LG32-MATHGPT-E03",
+            "LG32-MATHGPT-E04",
+            "LG32-MATHGPT-E06",
+            "LG32-MATHGPT-E07",
+            "LG32-MATHGPT-M02",
+            "LG32-MATHGPT-M03",
+            "LG32-MATHGPT-M04",
+            "LG32-MATHGPT-M05",
+            "LG32-MATHGPT-M06",
+            "LG32-MATHGPT-M07",
+            "LG32-MATHGPT-H01",
+            "LG32-MATHGPT-H02",
+            "LG32-MATHGPT-H03",
+            "LG32-MATHGPT-H04",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+            "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.2.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F12",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-H05",
+            "LG32-MATHGPT-H06",
+            "LG32-MATHGPT-H07",
+            "LG32-MATHGPT-X01",
+            "LG32-MATHGPT-X02",
+            "LG32-MATHGPT-X03"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.2.3-A",
+            "ALG1-SMARTY-3.2.3-B",
+            "ALG1-SMARTY-3.2.3-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-2-3-P01",
+            "ALG1-AP2-3-2-3-P02",
+            "ALG1-AP2-3-2-3-P03",
+            "ALG1-CCA-CH03-RP-3-58",
+            "ALG1-CCA-CH03-RP-3-59",
+            "ALG1-CCA-CH03-RP-3-60",
+            "ALG1-CCA-CH03-RP-3-61",
+            "ALG1-CCA-CH03-RP-3-62",
+            "ALG1-CCA-CH03-RP-3-63"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.2.4",
+      "i_can": "I can multiply two trinomials using a generic rectangle and combine like terms.",
+      "section_learning_goal_id": "ALG1-S3.2",
+      "section_learning_goal_text": "I can multiply and simplify algebraic expressions using the distributive property.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-2-4-A",
+            "ALG1-WU-SP-3-2-4-B",
+            "ALG1-WU-EX-3-2-4-A-3",
+            "ALG1-WU-EX-3-2-4-A-4",
+            "ALG1-WU-EX-3-2-4-A-1",
+            "ALG1-WU-EX-3-2-4-A-2",
+            "ALG1-WU-EX-3-2-4-B-3",
+            "ALG1-WU-EX-3-2-4-B-4",
+            "ALG1-WU-EX-3-2-4-B-1",
+            "ALG1-WU-EX-3-2-4-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.2.4-A",
+            "ALG1-LAUNCH-3.2.4-B",
+            "ALG1-LAUNCH-3.2.4-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.2.4"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.2.4-A",
+            "ALG1-EXYTI-3.2.4-B",
+            "ALG1-EXYTI-3.2.4-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-P-L1-01",
+            "LG32-P-L1-02",
+            "LG32-P-L1-03",
+            "LG32-P-L1-04",
+            "LG32-P-L1-05",
+            "LG32-P-L1-06",
+            "LG32-P-L1-07",
+            "LG32-P-L2-01",
+            "LG32-P-L2-02",
+            "LG32-P-L2-03",
+            "LG32-P-L2-04",
+            "LG32-P-L2-05",
+            "LG32-P-L2-06",
+            "LG32-P-L2-07",
+            "LG32-P-L3-01",
+            "LG32-P-L3-02",
+            "LG32-P-L3-03",
+            "LG32-P-L3-04",
+            "LG32-P-L3-05",
+            "LG32-P-L3-06",
+            "LG32-P-L3-07",
+            "LG32-P-EXP-01",
+            "LG32-P-EXP-02",
+            "LG32-P-EXP-03",
+            "LG32-P-EXT-01",
+            "LG32-P-EXT-02",
+            "LG32-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-E02",
+            "LG32-MATHGPT-E03",
+            "LG32-MATHGPT-E04",
+            "LG32-MATHGPT-E06",
+            "LG32-MATHGPT-E07",
+            "LG32-MATHGPT-M02",
+            "LG32-MATHGPT-M03",
+            "LG32-MATHGPT-M04",
+            "LG32-MATHGPT-M05",
+            "LG32-MATHGPT-M06",
+            "LG32-MATHGPT-M07",
+            "LG32-MATHGPT-H01",
+            "LG32-MATHGPT-H02",
+            "LG32-MATHGPT-H03",
+            "LG32-MATHGPT-H04",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F05-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-01-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.2-02-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-03-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-DIST-3.2.3-04-WIDE-NZ10-20261212",
+            "ALG1-FOURWEEK-CH03-32-ASSESSMENT-MONODIST-3.2.2-05-WIDE-NZ10-20261212",
+            "ALG1-FW3-TEACHER-AS-3.2-MED-GENERAL-BINOMIAL-F01-WIDE-NZ10-20261212"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.2.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.3-F12",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F11",
+            "ALG1-NEW-ASSESSMENT-3.2.4-F12",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-32-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG32-MATHGPT-H05",
+            "LG32-MATHGPT-H06",
+            "LG32-MATHGPT-H07",
+            "LG32-MATHGPT-X01",
+            "LG32-MATHGPT-X02",
+            "LG32-MATHGPT-X03"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.2.4-A",
+            "ALG1-SMARTY-3.2.4-B",
+            "ALG1-SMARTY-3.2.4-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-2-4-P01",
+            "ALG1-AP2-3-2-4-P02",
+            "ALG1-AP2-3-2-4-P03",
+            "ALG1-CCA-CH03-RP-3-70",
+            "ALG1-CCA-CH03-RP-3-71",
+            "ALG1-CCA-CH03-RP-3-72",
+            "ALG1-CCA-CH03-RP-3-73",
+            "ALG1-CCA-CH03-RP-3-74",
+            "ALG1-CCA-CH03-RP-3-75"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.3.1",
+      "i_can": "I can solve equations involving multiplication and absolute value.",
+      "section_learning_goal_id": "ALG1-S3.3",
+      "section_learning_goal_text": "I can solve and rearrange equations using equivalent steps.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-3-1-A",
+            "ALG1-WU-SP-3-3-1-B",
+            "ALG1-WU-EX-3-3-1-A-3",
+            "ALG1-WU-EX-3-3-1-A-4",
+            "ALG1-WU-EX-3-3-1-A-1",
+            "ALG1-WU-EX-3-3-1-A-2",
+            "ALG1-WU-EX-3-3-1-B-3",
+            "ALG1-WU-EX-3-3-1-B-4",
+            "ALG1-WU-EX-3-3-1-B-1",
+            "ALG1-WU-EX-3-3-1-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.3.1-A",
+            "ALG1-LAUNCH-3.3.1-B",
+            "ALG1-LAUNCH-3.3.1-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.3.1"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.3.1-A",
+            "ALG1-EXYTI-3.3.1-B",
+            "ALG1-EXYTI-3.3.1-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-P-L1-01",
+            "LG33-P-L1-02",
+            "LG33-P-L1-03",
+            "LG33-P-L1-04",
+            "LG33-P-L1-05",
+            "LG33-P-L1-06",
+            "LG33-P-L1-07",
+            "LG33-P-L2-01",
+            "LG33-P-L2-02",
+            "LG33-P-L2-03",
+            "LG33-P-L2-04",
+            "LG33-P-L2-05",
+            "LG33-P-L2-06",
+            "LG33-P-L2-07",
+            "LG33-P-L3-01",
+            "LG33-P-L3-02",
+            "LG33-P-L3-03",
+            "LG33-P-L3-04",
+            "LG33-P-L3-05",
+            "LG33-P-L3-06",
+            "LG33-P-L3-07",
+            "LG33-P-EXP-01",
+            "LG33-P-EXP-02",
+            "LG33-P-EXP-03",
+            "LG33-P-EXT-01",
+            "LG33-P-EXT-02",
+            "LG33-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-E01",
+            "LG33-MATHGPT-E02",
+            "LG33-MATHGPT-E03",
+            "LG33-MATHGPT-E04",
+            "LG33-MATHGPT-E05",
+            "LG33-MATHGPT-E06",
+            "LG33-MATHGPT-E07",
+            "LG33-MATHGPT-M01",
+            "LG33-MATHGPT-M02",
+            "LG33-MATHGPT-M03",
+            "LG33-MATHGPT-M04",
+            "LG33-MATHGPT-M05",
+            "LG33-MATHGPT-M06",
+            "LG33-MATHGPT-M07",
+            "LG33-MATHGPT-M08",
+            "LG33-MATHGPT-H01",
+            "LG33-MATHGPT-H02",
+            "LG33-MATHGPT-H03",
+            "LG33-MATHGPT-H04",
+            "LG33-MATHGPT-H05",
+            "LG33-MATHGPT-H06",
+            "LG33-MATHGPT-H07"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.3.1-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.1-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F12",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-X01",
+            "LG33-MATHGPT-X02",
+            "LG33-MATHGPT-X03",
+            "LG33-MATHGPT-X04"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.3.1-A",
+            "ALG1-SMARTY-3.3.1-B",
+            "ALG1-SMARTY-3.3.1-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-3-1-P01",
+            "ALG1-AP2-3-3-1-P02",
+            "ALG1-AP2-3-3-1-P03",
+            "ALG1-CCA-CH03-RP-3-81",
+            "ALG1-CCA-CH03-RP-3-82",
+            "ALG1-CCA-CH03-RP-3-83",
+            "ALG1-CCA-CH03-RP-3-84",
+            "ALG1-CCA-CH03-RP-3-85",
+            "ALG1-CCA-CH03-RP-3-86"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.3.2",
+      "i_can": "I can rearrange formulas to isolate a specified variable.",
+      "section_learning_goal_id": "ALG1-S3.3",
+      "section_learning_goal_text": "I can solve and rearrange equations using equivalent steps.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-3-2-A",
+            "ALG1-WU-SP-3-3-2-B",
+            "ALG1-WU-EX-3-3-2-A-3",
+            "ALG1-WU-EX-3-3-2-A-4",
+            "ALG1-WU-EX-3-3-2-A-1",
+            "ALG1-WU-EX-3-3-2-A-2",
+            "ALG1-WU-EX-3-3-2-B-3",
+            "ALG1-WU-EX-3-3-2-B-4",
+            "ALG1-WU-EX-3-3-2-B-1",
+            "ALG1-WU-EX-3-3-2-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "REPAIRED",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.3.2-A",
+            "ALG1-LAUNCH-3.3.2-B",
+            "ALG1-LAUNCH-3.3.2-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.3.2"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.3.2-A",
+            "ALG1-EXYTI-3.3.2-B",
+            "ALG1-EXYTI-3.3.2-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-P-L1-01",
+            "LG33-P-L1-02",
+            "LG33-P-L1-03",
+            "LG33-P-L1-04",
+            "LG33-P-L1-05",
+            "LG33-P-L1-06",
+            "LG33-P-L1-07",
+            "LG33-P-L2-01",
+            "LG33-P-L2-02",
+            "LG33-P-L2-03",
+            "LG33-P-L2-04",
+            "LG33-P-L2-05",
+            "LG33-P-L2-06",
+            "LG33-P-L2-07",
+            "LG33-P-L3-01",
+            "LG33-P-L3-02",
+            "LG33-P-L3-03",
+            "LG33-P-L3-04",
+            "LG33-P-L3-05",
+            "LG33-P-L3-06",
+            "LG33-P-L3-07",
+            "LG33-P-EXP-01",
+            "LG33-P-EXP-02",
+            "LG33-P-EXP-03",
+            "LG33-P-EXT-01",
+            "LG33-P-EXT-02",
+            "LG33-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-E01",
+            "LG33-MATHGPT-E02",
+            "LG33-MATHGPT-E03",
+            "LG33-MATHGPT-E04",
+            "LG33-MATHGPT-E05",
+            "LG33-MATHGPT-E06",
+            "LG33-MATHGPT-E07",
+            "LG33-MATHGPT-M01",
+            "LG33-MATHGPT-M02",
+            "LG33-MATHGPT-M03",
+            "LG33-MATHGPT-M04",
+            "LG33-MATHGPT-M05",
+            "LG33-MATHGPT-M06",
+            "LG33-MATHGPT-M07",
+            "LG33-MATHGPT-M08",
+            "LG33-MATHGPT-H01",
+            "LG33-MATHGPT-H02",
+            "LG33-MATHGPT-H03",
+            "LG33-MATHGPT-H04",
+            "LG33-MATHGPT-H05",
+            "LG33-MATHGPT-H06",
+            "LG33-MATHGPT-H07"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.3.1-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.1-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F12",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-X01",
+            "LG33-MATHGPT-X02",
+            "LG33-MATHGPT-X03",
+            "LG33-MATHGPT-X04"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.3.2-A",
+            "ALG1-SMARTY-3.3.2-B",
+            "ALG1-SMARTY-3.3.2-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-3-2-P01",
+            "ALG1-AP2-3-3-2-P02",
+            "ALG1-AP2-3-3-2-P03",
+            "ALG1-CCA-CH03-RP-3-93",
+            "ALG1-CCA-CH03-RP-3-94",
+            "ALG1-CCA-CH03-RP-3-95",
+            "ALG1-CCA-CH03-RP-3-96",
+            "ALG1-CCA-CH03-RP-3-97",
+            "ALG1-CCA-CH03-RP-3-98",
+            "ALG1-CCA-CH03-RP-3-99",
+            "ALG1-CCA-CH03-RP-3-100",
+            "ALG1-CCA-CH03-RP-3-101",
+            "ALG1-CCA-CH03-RP-3-102",
+            "ALG1-CCA-CH03-RP-3-103",
+            "ALG1-CCA-CH03-RP-3-104"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    },
+    {
+      "lesson": "3.3.3",
+      "i_can": "I can choose and justify steps for solving equations.",
+      "section_learning_goal_id": "ALG1-S3.3",
+      "section_learning_goal_text": "I can solve and rearrange equations using equivalent steps.",
+      "components": {
+        "warmup_and_spirals": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-WU-SP-3-3-3-A",
+            "ALG1-WU-SP-3-3-3-B",
+            "ALG1-WU-EX-3-3-3-A-3",
+            "ALG1-WU-EX-3-3-3-A-4",
+            "ALG1-WU-EX-3-3-3-A-1",
+            "ALG1-WU-EX-3-3-3-A-2",
+            "ALG1-WU-EX-3-3-3-B-3",
+            "ALG1-WU-EX-3-3-3-B-4",
+            "ALG1-WU-EX-3-3-3-B-1",
+            "ALG1-WU-EX-3-3-3-B-2"
+          ],
+          "inspection_method": "Source prompt/answer/linked parent and predecessor-selection review; 2 sources, 8 linked optional extensions; Q3/Q4 from earlier lessons, not same-day source label.",
+          "notes": "",
+          "pass2_method": "Independent from displayed text: 18 source families x 8 = 144/144 correct; 72 extension families x 4 = 288/288 structurally complete and linked; 192 verified solution identities across 144 instances; open-ended variants reviewed by family pattern.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "launch_explore": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-LAUNCH-3.3.3-A",
+            "ALG1-LAUNCH-3.3.3-B",
+            "ALG1-LAUNCH-3.3.3-C"
+          ],
+          "inspection_method": "Read all three option student phases/visuals and teacher conclusions; compare to same-lesson EX/YTI and target LG.",
+          "notes": "",
+          "pass2_method": "All 27 option student prompts and teacher mathematical conclusions reviewed; cross-component symbolic identity probes (shared with Smarty) 70 verified exact equalities; solved-claim and deliberate false-claim cases separately reviewed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "learning_focus_notes": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "3.3.3"
+          ],
+          "inspection_method": "Parsed actual embedded notes record; inspected concept, vocabulary, steps, meaning, visual, watch and accepted lesson order.",
+          "notes": "",
+          "pass2_method": "Nine installed Notes records inspected in both mirrors; formulas, repeated-factor laws, distribution and equality representations checked for consistency with EX/YTI and teacher explanations.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "worked_example_and_you_try_it": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-EXYTI-3.3.3-A",
+            "ALG1-EXYTI-3.3.3-B",
+            "ALG1-EXYTI-3.3.3-C"
+          ],
+          "inspection_method": "Reviewed all three distinct worked-example/YTI math prompts and source visual models; checked independence of example and YTI.",
+          "notes": "",
+          "pass2_method": "27 independent options x2 sides, 100 independently resolved worked example/YTI subpart comparisons; 78 general parser and 22 special multivariable/absolute-value/classification cases; zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "practice_bank": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-P-L1-01",
+            "LG33-P-L1-02",
+            "LG33-P-L1-03",
+            "LG33-P-L1-04",
+            "LG33-P-L1-05",
+            "LG33-P-L1-06",
+            "LG33-P-L1-07",
+            "LG33-P-L2-01",
+            "LG33-P-L2-02",
+            "LG33-P-L2-03",
+            "LG33-P-L2-04",
+            "LG33-P-L2-05",
+            "LG33-P-L2-06",
+            "LG33-P-L2-07",
+            "LG33-P-L3-01",
+            "LG33-P-L3-02",
+            "LG33-P-L3-03",
+            "LG33-P-L3-04",
+            "LG33-P-L3-05",
+            "LG33-P-L3-06",
+            "LG33-P-L3-07",
+            "LG33-P-EXP-01",
+            "LG33-P-EXP-02",
+            "LG33-P-EXP-03",
+            "LG33-P-EXT-01",
+            "LG33-P-EXT-02",
+            "LG33-P-EXT-03"
+          ],
+          "inspection_method": "Reviewed active question anchors, difficulty family distribution and task-job variety. Bank recently repaired; not reedited.",
+          "notes": "Learning-goal-wide bank referenced from this lesson; family IDs not independently lesson assigned.",
+          "pass2_method": "81 teacher-approved families x20=1620: 540/540 LG3.1, 540/540 LG3.2, 540/540 LG3.3; multipart, construction/diagnostic conditions checked as whole tasks.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_core": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-E01",
+            "LG33-MATHGPT-E02",
+            "LG33-MATHGPT-E03",
+            "LG33-MATHGPT-E04",
+            "LG33-MATHGPT-E05",
+            "LG33-MATHGPT-E06",
+            "LG33-MATHGPT-E07",
+            "LG33-MATHGPT-M01",
+            "LG33-MATHGPT-M02",
+            "LG33-MATHGPT-M03",
+            "LG33-MATHGPT-M04",
+            "LG33-MATHGPT-M05",
+            "LG33-MATHGPT-M06",
+            "LG33-MATHGPT-M07",
+            "LG33-MATHGPT-M08",
+            "LG33-MATHGPT-H01",
+            "LG33-MATHGPT-H02",
+            "LG33-MATHGPT-H03",
+            "LG33-MATHGPT-H04",
+            "LG33-MATHGPT-H05",
+            "LG33-MATHGPT-H06",
+            "LG33-MATHGPT-H07"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "64 approved core families x12 plus 22 approved extension families x12: 1032/1032 displayed prompt-to-answer checks by SymPy and family-aware constructions; 108 weak explanatory solutions expanded.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "test_only_multiple_choice": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-NEW-ASSESSMENT-3.3.1-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.1-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.2-F12",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F11",
+            "ALG1-NEW-ASSESSMENT-3.3.3-F12",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-07",
+            "ALG1-CH03-V5-33-MULTIPLE_CHOICE-08"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section-level test-only MC listed in current scope and source; source validity and assignment reviewed, not printed tests.",
+          "pass2_method": "18 test-only MC families x12=216: all four choices solved independently; exactly one correct displayed option matching stored letter, zero mismatches.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "assessment_extensions": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "LG33-MATHGPT-X01",
+            "LG33-MATHGPT-X02",
+            "LG33-MATHGPT-X03",
+            "LG33-MATHGPT-X04"
+          ],
+          "inspection_method": "Reviewed live anchor structures, goals/teacher approval/eligibility; section-level reference, not an assigned lesson item.",
+          "notes": "Section bank referenced from every lesson, not duplicated in instruction.",
+          "pass2_method": "All 22 approved extension families with 12 assessment variants verified as part of 1032; additional 78 approved families with V13-V24 reserves total 936/936 verified and kept separate from Assessment.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        },
+        "smarty_pants": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-SMARTY-3.3.3-A",
+            "ALG1-SMARTY-3.3.3-B",
+            "ALG1-SMARTY-3.3.3-C"
+          ],
+          "inspection_method": "Read three distinct optional enrichment scenarios, mathematical response jobs, model teacher conclusions; checked overlap against Launch.",
+          "notes": "",
+          "pass2_method": "All 27 optional enrichment option/student/teacher scenarios reviewed; sampled counterexamples, identities, absolute-value branch reasoning and area/perimeter claims verified; open-ended tasks not treated as unique single-key exercises.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR",
+          "teacher_review_gate_preserved": true
+        },
+        "authentic_cpm_review_preview": {
+          "status": "PASS",
+          "available": true,
+          "inspected": true,
+          "source_ids": [
+            "ALG1-AP2-3-3-3-P01",
+            "ALG1-AP2-3-3-3-P02",
+            "ALG1-AP2-3-3-3-P03",
+            "ALG1-CH03-3-3-3-P05",
+            "ALG1-CCA-CH03-RP-3-107",
+            "ALG1-CCA-CH03-RP-3-108",
+            "ALG1-CCA-CH03-RP-3-109",
+            "ALG1-CCA-CH03-RP-3-110",
+            "ALG1-CCA-CH03-RP-3-111",
+            "ALG1-CCA-CH03-RP-3-112"
+          ],
+          "inspection_method": "Inspected exact canonical source identifiers, source category and student original content availability; did not rewrite publisher material.",
+          "notes": "Identity/provenance only; external textbook print comparison not visually verified.",
+          "pass2_method": "81 canonical Chapter3 spiral/R&P records checked for identity/provenance and preserved byte-for-byte in CH03.json; external textbook facsimile and visual print comparison not claimed.",
+          "pass2_result": "NO_CONFIRMED_MATH_ERROR"
+        }
+      }
+    }
+  ],
+  "confirmed_corrections": [
+    {
+      "id": "CH03-MATH-P2-01",
+      "category": "assessment_worked_solutions",
+      "status": "REPAIRED",
+      "family_ids": [
+        "LG33-MATHGPT-E06",
+        "LG33-MATHGPT-E07",
+        "LG33-MATHGPT-H06",
+        "LG33-MATHGPT-H07",
+        "LG33-MATHGPT-M07",
+        "LG33-MATHGPT-M08",
+        "LG33-MATHGPT-X01",
+        "LG33-MATHGPT-X03",
+        "LG33-MATHGPT-X04"
+      ],
+      "variants_edited": 108,
+      "scope": "Assessment V01-V12 worked solutions only; originals saved losslessly in pass2_original_solution",
+      "finding": "Nine families had correct answers but overly abbreviated or incomplete worked solution reasoning.",
+      "repair": "Full equation model, grouping and equivalent transformations, two branches for absolute values, parameter matching for identities and explicit angle-sum substitutions; verified algebraically against every original problem.",
+      "question_answer_and_eligibility": "Unchanged"
+    },
+    {
+      "id": "CH03-MATH-P2-02",
+      "category": "practice_reserve_parallelism",
+      "status": "REPAIRED",
+      "family_id": "LG32-MATHGPT-E04",
+      "variant_id": "LG32-MATHGPT-E04-V14",
+      "finding": "The unpublished V14 Practice-reserved conjugate question was an exact duplicate of LG32-MATHGPT-E03-V24.",
+      "repair": "Changed conjugate 6 to 9 for the same variable v, rebuilt and verified answer and complete signed partial-product solution; original V14 saved in pass2_previous_reserve_content.",
+      "practice_publication": "Still ineligible for Quick Check and unpublished to student Practice Builder."
+    }
+  ],
+  "semantic_diff_protection": {
+    "families_in_bank": 571,
+    "changed_families": 10,
+    "unchanged_families": 561,
+    "original_assessment_question_html_unchanged": true,
+    "original_assessment_answer_strings_unchanged": true,
+    "original_assessment_variant_ids_unchanged": true,
+    "original_worked_solutions_saved_losslessly": 108,
+    "preserved_approvals_flags_and_bank_levels": true,
+    "retired_archive_records_unchanged": true,
+    "other_chapters_untouched": true,
+    "published_quick_check_maps_history_scans_unchanged": true
+  },
+  "mathematical_findings": {
+    "confirmed_incorrect_final_answer_keys": 0,
+    "verified_solution_quality_improvements": 108,
+    "confirmed_exact_cross_family_question_collisions_before": 1,
+    "remaining_exact_question_collisions_after": 0,
+    "unresolved_automatable_verifications": 0,
+    "manual_nonuniquely_keyed_open_ended_extension_reasoning": 144
+  },
+  "pass1_preservation": {
+    "installed_launch_pass1_sha256": "a7f33517c0f03a833aabaaf058fd67375f9615f694ffd71d2f775339f89f4796",
+    "installed_warmup_pass1_sha256": "1d6fa2bae8b7a6d3df9cd38c19d9c441dd7ae0d478503b6cb20ebac74646d81d",
+    "installed_notes_fourweek_pass1_sha256": "3c81555f178cf0ff02df7efa76d8857c402bc855b6d797c74b101e5ccf19f0dd",
+    "installed_notes_cpm_pass1_sha256": "e8d96f1a6fcb39940c88b4af2721d2ea868610239969efeb06e1ea73d785a609"
+  },
+  "limitations_and_deferred": [
+    "144 open-ended Warm-Up optional-extension variants do not yield a single safely automatically checkable equation; every prompt, key, steps and parent linkage inspected, and the 72 family patterns reviewed, but no claim of a formal symbolic proof of every free-response explanation.",
+    "Launch and Smarty Pants include intentionally false mathematical claims for diagnosis; those are not answer-key errors. Their teacher reasoning and counterexamples were reviewed rather than mechanically requiring all visible equations to be identities.",
+    "The canonical CPM R&P source for lesson 3.2.1 was already missing at Pass1; no fabricated publisher question created. Original textbook PDF not re-compared visually.",
+    "Pass3 MathJax actual renderer, graph fidelity, duplex and browser layout verification intentionally not run."
+  ],
+  "regression_tests": {
+    "count": 13,
+    "result": "PASS",
+    "executor": "Python standard library unittest against simulated installed directory with updated bank"
+  },
+  "teacher_gates": "All existing teacher approvals unchanged; Launch/EX-YTI/Smarty drafts remain pending; no Practice reserve is Quick Check or student-published eligible."
+}
