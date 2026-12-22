@@ -1,0 +1,15 @@
+Read COMPLETELY from my connected Google Drive mirror:
+
+`maps_memories/standards/algebra1_fourweek/ALGEBRA1_FOURWEEK_POWERSCHOOL_IMPORTER_COMPARISON_NEXT_CHAT_HANDOFF_20261220.md`
+
+**Our next task is to IMPLEMENT the PowerSchool importer repair and spreadsheet-style grade comparison together, inside the existing Algebra 1 Portfolio > PowerSchool tab.**
+
+Perform a fresh full deep dive into the current Curriculum Philosophy and amendments, relevant Algebra 1 Four-Week memories and actual Assessment Plans/Demonstrations of Mastery, the complete December 9 master task ledger, the current Portfolio Visual Contract, existing PowerSchool library handoff, latest installed app Python/JavaScript/CSS/tests through my connected Google Drive mirror, and the `curriculum_transfer/3` contract. Do NOT rely on previous transfer ZIPs or older conversation summaries.
+
+**Importer repair must be PERMANENT, not a nine-file rename patch.** Inspect the nine genuine PowerTeacher Pro Chapter 4a CSVs already uploaded in our project conversation (`4a1Lg_pst.csv`, `4a1Lg_pst (1).csv`, etc., likewise LG 4a.2 and 4a.3). Their filenames and assignment titles are authentic, but the current importer rejects them because of rigid naming rules. Identify LG and class from verified CSV content and current private roster, preserve PowerSchool assignment metadata and due dates, support future equivalent PST exports, and keep strict collision/identity checking, score-clearing, preview/confirmation and private history. Preserve all nine already installed LG 3.1-3.3 templates.
+
+**Grade comparison screen:** In the existing PowerSchool tab, make a spreadsheet-style teacher-only view showing the current posted PowerSchool assignment grade side by side with the proposed approved M&E grade for each student/LG, plus current semester grade versus projected semester grade and delta. The nine uploaded Chapter 4a assignment templates have blank score cells and are NOT a current-gradebook snapshot. Inspect what verified current PowerSchool gradebook export and category/semester weighting rules are necessary; import/validate them safely. Never invent or display an unverified semester projection. Allow filtering by period and LG and a changed-only view. Review before export, then export one PowerSchool-compatible ZIP for manual import; do NOT post to PowerSchool.
+
+Preserve approved 0-5/N rolling-eight calculations, evidence/teacher corrections, Too Soon = blank, N excluded, Level 3 record-only, student privacy and all existing publishing safeguards. Do not modify Quick Check selection here; our separate draft is SIX total questions, not four.
+
+Develop and test against the actual nine CSV structures with synthetic student fixtures only in transfers, and return the finished application changes **solely as one curriculum_transfer/3 GitHub Transfer ZIP**. No GitHub commits/pushes/pulls; I install locally and sync manually through GitHub Desktop. Distinguish simulated verification from real-on-Mac results and show any limitations clearly.
